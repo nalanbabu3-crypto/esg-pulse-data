@@ -1,1 +1,911 @@
-{"asof":"2026-12-02T16:01:00+05:30","market":{"asof":"2026-12-02T16:01:00+05:30","source":"INDmoney Nifty 50 index page (NSE close, last updated 4:01 pm IST)","index":{"v":25670.0,"chg":-0.86},"items":{"RELIANCE":{"p":1349.1,"prev":1369.09,"chg":-1.46},"HDFCBANK":{"p":858.15,"prev":868.05,"chg":-1.14},"BHARTIARTL":{"p":2050.0,"prev":2097.4,"chg":-2.26},"ICICIBANK":{"p":1650.0,"prev":1646.05,"chg":0.24},"SBIN":{"p":1133.5,"prev":1135.66,"chg":-0.19},"TCS":{"p":2522.3,"prev":2625.21,"chg":-3.92},"BAJFINANCE":{"p":1084.8,"prev":1085.99,"chg":-0.11},"LT":{"p":4110.0,"prev":4132.31,"chg":-0.54},"KOTAKBANK":{"p":519.35,"prev":519.71,"chg":-0.07},"HINDUNILVR":{"p":2150.3,"prev":2175.98,"chg":-1.18},"INFY":{"p":1156.0,"prev":1176.71,"chg":-1.76},"SUNPHARMA":{"p":1895.5,"prev":1913.49,"chg":-0.94},"AXISBANK":{"p":1408.8,"prev":1410.35,"chg":-0.11},"ADANIPORTS":{"p":1904.0,"prev":1867.58,"chg":1.95},"MARUTI":{"p":13640.0,"prev":13600.56,"chg":0.29},"M&M":{"p":3428.2,"prev":3422.04,"chg":0.18},"TITAN":{"p":4600.7,"prev":4709.97,"chg":-2.32},"HCLTECH":{"p":1395.0,"prev":1433.56,"chg":-2.69},"ITC":{"p":303.5,"prev":308.25,"chg":-1.54},"ULTRACEMCO":{"p":12400.0,"prev":12605.47,"chg":-1.63},"ETERNAL":{"p":373.6,"prev":373.6,"chg":0.0},"ADANIENT":{"p":2610.0,"prev":2618.12,"chg":-0.31},"JSWSTEEL":{"p":1322.5,"prev":1333.43,"chg":-0.82},"NTPC":{"p":325.0,"prev":327.36,"chg":-0.72},"BEL":{"p":417.5,"prev":419.56,"chg":-0.49},"BAJAJFINSV":{"p":1813.0,"prev":1839.12,"chg":-1.42},"BAJAJ-AUTO":{"p":10293.0,"prev":10233.64,"chg":0.58},"ONGC":{"p":221.0,"prev":223.19,"chg":-0.98},"POWERGRID":{"p":266.0,"prev":271.54,"chg":-2.04},"NESTLEIND":{"p":1286.6,"prev":1302.62,"chg":-1.23},"ASIANPAINT":{"p":2573.8,"prev":2586.47,"chg":-0.49},"COALINDIA":{"p":392.1,"prev":393.79,"chg":-0.43},"EICHERMOT":{"p":8100.0,"prev":8070.14,"chg":0.37},"INDIGO":{"p":5470.0,"prev":5643.83,"chg":-3.08},"SHRIRAMFIN":{"p":920.9,"prev":920.62,"chg":0.03},"GRASIM":{"p":3112.0,"prev":3153.63,"chg":-1.32},"HINDALCO":{"p":921.4,"prev":910.29,"chg":1.22},"TATASTEEL":{"p":161.4,"prev":163.01,"chg":-0.99},"SBILIFE":{"p":1842.4,"prev":1885.0,"chg":-2.26},"TECHM":{"p":906.5,"prev":924.43,"chg":-1.94},"TRENT":{"p":3450.0,"prev":3324.98,"chg":3.76},"BSE":{"p":3970.0,"prev":4080.16,"chg":-2.7},"JIOFIN":{"p":219.3,"prev":223.37,"chg":-1.82},"APOLLOHOSP":{"p":9108.0,"prev":9109.82,"chg":-0.02},"HDFCLIFE":{"p":585.45,"prev":592.26,"chg":-1.15},"CIPLA":{"p":1433.2,"prev":1455.62,"chg":-1.54},"DRREDDY":{"p":1365.8,"prev":1378.34,"chg":-0.91},"TATACONSUM":{"p":1112.0,"prev":1133.42,"chg":-1.89},"MAXHEALTH":{"p":1048.0,"prev":1034.76,"chg":1.28},"TMPV":{"p":262.85,"prev":269.84,"chg":-2.59}}},"events":[{"id":"bf20260701maxhealthincometaxpenalty","data":{"amount":0.33,"by":"agent","cut":0,"headline":"Income Tax Department penalises Max Healthcare Rs 32.81 lakh","over1":false,"project":"Income tax penalty non-prescribed mode","repeat":false,"severity":"minor","stage":"operational","summary":"Tax authority levied a Rs 32.81 lakh penalty, treating journal-entry settlements of deposits and vendor dues as loans repaid through non-prescribed modes; company plans to appeal.","sym":"MAXHEALTH","ts":1782887400000,"type":"violation","url":"https://scanx.trade/stock-market-news/companies/max-healthcare-institute-penalised-11-33-lakh-by-income-tax-department/44040484"}},{"id":"bf20260702coalindiajalaun600mwsolar","data":{"amount":2831,"by":"agent","cut":0,"headline":"Coal India wins Rs 2,831 crore order for 600 MW solar plant","over1":false,"project":"Jalaun 600 MW solar park","repeat":false,"severity":"","stage":"construction","summary":"Coal India received a letter of award to build a 600 MW solar plant at Jalaun Solar Park in Uttar Pradesh, to be executed within eighteen months.","sym":"COALINDIA","ts":1782973800000,"type":"green_investment","url":"https://www.outlookbusiness.com/news/coal-india-bags-2831-cr-solar-power-project"}},{"id":"bf20260703jswsteelrayalaseemagreen","data":{"amount":16350,"by":"agent","cut":0,"headline":"JSW begins Rs 16,350 crore green steel project in Andhra","over1":false,"project":"Rayalaseema green steel plant","repeat":false,"severity":"","stage":"construction","summary":"JSW Steel started phased development of an electric-arc-furnace based plant in Andhra Pradesh, with one million tonnes of lower-carbon structural steel planned in the first phase.","sym":"JSWSTEEL","ts":1783060200000,"type":"green_investment","url":"https://www.aist.org/jsw-steel-commences-steel-plant-project"}},{"id":"bf20260708marutikharkhodabattery","data":{"amount":0,"by":"agent","cut":54,"headline":"Maruti commissions 1 MWh battery storage at Kharkhoda plant","over1":false,"project":"Kharkhoda battery energy storage system","repeat":false,"severity":"","stage":"operational","summary":"The battery system stores surplus solar power generated on plant holidays and is expected to avoid around 54 tonnes of CO2 each year.","sym":"MARUTI","ts":1783492200000,"type":"emission_cut","url":"https://www.marutisuzuki.com/corporate/media/press-releases/2026/july/maruti-suzuki-strengthens-green-energy-push-with-battery-energy-storage-system-at-kharkhoda-plant"}},{"id":"bf20260713grasimsprngenergyacqui","data":{"amount":17200,"by":"agent","cut":0,"headline":"Grasim arm agrees to buy Shell's Sprng Energy platform","over1":false,"project":"Sprng Energy acquisition","repeat":false,"severity":"","stage":"announced","summary":"Aditya Birla Renewables, a Grasim subsidiary, signed a definitive deal to acquire Sprng Energy at a Rs 17,200 crore enterprise value, adding about 5 GWp of solar and wind.","sym":"GRASIM","ts":1783924200000,"type":"green_investment","url":"https://www.businesstoday.in/industry/story/aditya-birla-group-strikes-rs17200-crore-deal-to-buy-shells-sprng-energy-542660-2026-07-13"}},{"id":"bf20260714titanincometaxunderre","data":{"amount":0,"by":"agent","cut":0,"headline":"Titan hit with Rs 4.27 crore income tax penalty orders","over1":false,"project":"Income tax under-reporting penalty","repeat":false,"severity":"serious","stage":"announced","summary":"Titan told the exchanges it had received penalty orders from the income tax department over alleged under-reporting for two assessment years, and said it is appealing them.","sym":"TITAN","ts":1784010600000,"type":"violation","url":"https://a2ztaxcorp.net/?p=34963"}},{"id":"bf20260721tatasteelhisarnalowcarbon","data":{"amount":7000,"by":"agent","cut":0,"headline":"Tata Steel pledges Rs 7,000 crore for HIsarna low-carbon technology","over1":false,"project":"HIsarna low-carbon steelmaking Jharkhand","repeat":false,"severity":"","stage":"announced","summary":"Within a Rs 10,000 crore Jharkhand commitment by 2028, the bulk goes to the company's own HIsarna ironmaking route, which emits about a fifth less carbon than blast furnaces.","sym":"TATASTEEL","ts":1784615400000,"type":"green_investment","url":"https://www.kotakneo.com/news/stocks/tata-steel-10000-crore-jharkhand-hisarna-low-carbon-steel-2028/"}},{"id":"bf20260723ntpcapngelharitamrit","data":{"amount":0.2878,"by":"agent","cut":0,"headline":"NTPC Green to raise stake in Andhra renewable joint venture","over1":false,"project":"AP NGEL Harit Amrit renewable JV","repeat":false,"severity":"","stage":"announced","summary":"NTPC Green Energy's board gave in-principle approval to invest up to Rs 28.78 lakh in AP NGEL Harit Amrit, taking its holding to 51% and making it a subsidiary.","sym":"NTPC","ts":1784788200000,"type":"green_investment","url":"https://www.businesstoday.in/markets/stocks/story/ntpc-green-energy-q1-earnings-key-details-on-financial-show-and-expansion-plan-544635-2026-07-23"}},{"id":"bf20260724bhartiartldotsubscriberver","data":{"amount":0.0206,"by":"agent","cut":0,"headline":"Telecom department fines Airtel over verification lapses","over1":false,"project":"DoT subscriber verification penalty Karnataka","repeat":false,"severity":"minor","stage":"operational","summary":"The telecom department's Karnataka unit imposed a Rs 2.06 lakh penalty after a May 2026 customer form audit found subscriber verification breaches; Airtel chose to pay.","sym":"BHARTIARTL","ts":1784874600000,"type":"violation","url":"https://www.psuconnect.in/corporate-news/airtel-to-pay-2-06-lakh-dot-penalty-over-subscriber-verification-norms"}},{"id":"bf20260727infyfranceworkingtim","data":{"amount":2,"by":"agent","cut":0,"headline":"French labour authority fines Infosys 175,000 euro over time records","over1":false,"project":"France working-time recording fine","repeat":false,"severity":"serious","stage":"operational","summary":"DRIEETS Ile-de-France found Infosys' employee working-time recording system non-compliant on reliability, auditability and monitoring; fine of about Rs 2 crore, no material impact claimed.","sym":"INFY","ts":1785133800000,"type":"violation","url":"https://www.businesstoday.in/amp/markets/stocks/story/infosys-fined-eu175000-by-french-authority-over-employee-time-tracking-system-says-no-material-business-impact-545394-2026-07-27"}},{"id":"bf20260806belre100manufacturi","data":{"amount":0,"by":"agent","cut":19020,"headline":"BEL cuts Scope 1 and 2 emissions after reaching RE100","over1":false,"project":"RE100 manufacturing transition","repeat":false,"severity":"","stage":"operational","summary":"BEL's FY26 sustainability report shows Scope 2 emissions from production at zero and combined Scope 1 and 2 emissions falling from 27,130 to 8,110 tonnes CO2e.","sym":"BEL","ts":1785997800000,"type":"emission_cut","url":"https://www.psuconnect.in/psu-news/bel-achieves-re100-all-manufacturing-now-runs-on-renewable-energy"}},{"id":"bf20260806indigoccpadarkpatterns","data":{"amount":0,"by":"agent","cut":0,"headline":"Consumer regulator penalises IndiGo over misleading app design","over1":false,"project":"CCPA dark patterns penalty","repeat":false,"severity":"minor","stage":"operational","summary":"India's Central Consumer Protection Authority penalised IndiGo and eight other platforms for dark patterns; IndiGo's opt-out wording in its app was flagged and later changed.","sym":"INDIGO","ts":1785997800000,"type":"violation","url":"https://www.business-standard.com/industry/news/ccpa-fines-indigo-zepto-bookmyshow-dark-patterns-quick-commerce-penalty-126080600580_1.html"}},{"id":"bf20260810marutiagriwastebiogasp","data":{"amount":561,"by":"agent","cut":0,"headline":"Maruti Suzuki commits Rs 561 crore to four biogas plants","over1":false,"project":"Agri-waste biogas plants phase 1","repeat":false,"severity":"","stage":"announced","summary":"Chairman told shareholders the first phase of its biogas push will cover four plants using agricultural and organic waste, costing about Rs 561 crore.","sym":"MARUTI","ts":1786343400000,"type":"green_investment","url":"https://en.channeliam.com/2026/08/10/maruti-suzuki-biogas-plants-investment-india/"}},{"id":"bf20260811eternalblinkitmaladdark","data":{"amount":0,"by":"agent","cut":0,"headline":"Mumbai Blinkit dark store licence suspended over hygiene failures","over1":false,"project":"Blinkit Malad dark store suspension","repeat":false,"severity":"very_serious","stage":"announced","summary":"Maharashtra's food regulator suspended the licence of a Blinkit facility in Malad West after inspectors found cockroach infestation, rusted racks and expired packaged food in storage.","sym":"ETERNAL","ts":1786429800000,"type":"violation","url":"https://www.businesstoday.in/india/story/expired-food-products-cockroaches-rusty-racks-licence-of-blinkit-store-suspended-in-mumbai-after-inspection-548421-2026-08-11"}},{"id":"bf20260812ultracemcosolarishorizon65","data":{"amount":27.75,"by":"agent","cut":0,"headline":"UltraTech to buy 26% of 65 MW captive solar venture","over1":false,"project":"Solaris Horizon 65 MW captive solar","repeat":false,"severity":"","stage":"announced","summary":"UltraTech will invest up to Rs 27.75 crore for a 26% stake in Solaris Horizon Energy, which is building a 65 MW solar plant to supply its Chhattisgarh cement plants.","sym":"ULTRACEMCO","ts":1786516200000,"type":"green_investment","url":"https://www.businesstoday.in/latest/corporate/story/ultratech-cement-to-acquire-26-stake-in-solar-power-spv-for-rs27-75-crore-548868-2026-08-12"}},{"id":"bf20260814eternalmaharashtradarks","data":{"amount":0,"by":"agent","cut":0,"headline":"Five more Blinkit dark stores lose licences in state drive","over1":false,"project":"Maharashtra dark store enforcement drive","repeat":true,"severity":"very_serious","stage":"announced","summary":"After inspecting eighty-six quick commerce warehouses, the state regulator suspended fourteen licences, five of them Blinkit sites, days after a similar suspension in Mumbai.","sym":"ETERNAL","ts":1786689000000,"type":"violation","url":"https://inc42.com/buzz/maharashtra-fda-suspends-licences-of-14-dark-stores-of-blinkit-zepto-instamart/"}},{"id":"bf20260821powergridbarmerhvdctransm","data":{"amount":26000,"by":"agent","cut":0,"headline":"Power Grid wins Rs 26,000 crore Barmer transmission project","over1":false,"project":"Barmer HVDC transmission system","repeat":false,"severity":"","stage":"construction","summary":"Power Grid secured the Barmer HVDC transmission system, estimated at Rs 26,000 crore, alongside a Gujarat renewable-integration line, lifting its order backlog to about Rs 2.2 lakh crore.","sym":"POWERGRID","ts":1787293800000,"type":"green_investment","url":"https://www.sahi.com/news/powergrid-secures-26-000-crore-contract-order-book-set-to-reach-2-2-trillion-2195-PE1_COR"}},{"id":"bf20260821tmpvrbifemacompoundi","data":{"amount":0.02,"by":"agent","cut":0,"headline":"RBI compounds Tata Motors PV foreign-exchange breach for Rs 2 lakh","over1":false,"project":"RBI FEMA compounding ODI-FDI structure","repeat":false,"severity":"minor","stage":"announced","summary":"RBI order compounded a 2015 overseas investment structure created without prior approval, in breach of FEMA rules; company to pay Rs 2 lakh, no material impact.","sym":"TMPV","ts":1787293800000,"type":"violation","url":"https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_21082026201336_NSEBSERBICompounding.pdf"}},{"id":"bf20260822hindunilvrnaagstprofiteeri","data":{"amount":383.35,"by":"agent","cut":0,"headline":"Anti-profiteering authority finds HUL withheld GST cut benefits","over1":false,"project":"NAA GST profiteering order","repeat":false,"severity":"serious","stage":"operational","summary":"NAA held HUL guilty of profiteering on 2017 GST rate cuts, ordering Rs 383.35 crore deposited into consumer welfare funds and a show-cause notice on penalty.","sym":"HINDUNILVR","ts":1787380200000,"type":"violation","url":"https://studycafe.in/hindustan-unilever-held-guilty-of-gst-profiteering-by-national-anti-profiteering-authority-426642.html"}},{"id":"bf20260825bhartiartldotsubscriberver","data":{"amount":0.0105,"by":"agent","cut":0,"headline":"Airtel penalised again over subscriber verification in UP","over1":false,"project":"DoT subscriber verification penalty UP East","repeat":true,"severity":"minor","stage":"operational","summary":"The telecom department's Uttar Pradesh East unit fined Airtel Rs 1.05 lakh for alleged subscriber verification violations found in a June 2026 audit; the company will pay.","sym":"BHARTIARTL","ts":1787639400000,"type":"violation","url":"https://www.psuconnect.in/corporate-news/airtel-gets-1-05-lakh-dot-penalty-for-subscriber-verification-norms-violation"}},{"id":"bf20260826hcltechhcltechscope12de","data":{"amount":0,"by":"agent","cut":23026,"headline":"HCLTech cuts Scope 1 and 2 emissions, meets 2030 target early","over1":false,"project":"HCLTech Scope 1+2 decarbonisation","repeat":false,"severity":"","stage":"operational","summary":"FY26 Scope 1+2 emissions fell to 98,949 tCO2e from 121,975 in FY25, a 55.84% drop versus FY20, with renewables at 49.79% of energy.","sym":"HCLTECH","ts":1787725800000,"type":"emission_cut","url":"https://www.hcltech.com/sustainability/sustainability-report-2025-26"}},{"id":"bf20260829nestleindradiancekacaptiv","data":{"amount":7.61,"by":"agent","cut":0,"headline":"Nestle India buys 26% stake in Karnataka solar plant","over1":false,"project":"Radiance KA captive solar Koppal","repeat":false,"severity":"","stage":"construction","summary":"Nestle India signed an agreement to invest Rs 7.61 crore for 26% of a 17.5 MW AC Koppal solar SPV, enabling captive renewable power for a factory.","sym":"NESTLEIND","ts":1787985000000,"type":"green_investment","url":"https://solarquarter.com/2026/08/29/nestle-india-to-acquire-26-stake-in-radiance-renewables-solar-power-entity/"}},{"id":"bf20260902eternalblinkitakolastor","data":{"amount":0,"by":"agent","cut":0,"headline":"Akola Blinkit operator loses food licence after re-inspection","over1":false,"project":"Blinkit Akola store suspension","repeat":true,"severity":"serious","stage":"announced","summary":"The state regulator suspended the food licence of Blinkit's Akola operator, citing poor storage and no regular cleaning schedule, continuing a wider sweep of quick commerce sites.","sym":"ETERNAL","ts":1788330600000,"type":"violation","url":"https://www.businesstoday.in/india/story/poor-storage-no-regular-cleaning-schedule-tukaram-mundhes-fda-suspends-akola-blinkit-operators-license-552704-2026-09-02"}},{"id":"bf20260902mmswarajpunjab42mw","data":{"amount":0,"by":"agent","cut":42000,"headline":"Swaraj Tractors captive 42 MWp solar plant commissioned in Punjab","over1":false,"project":"Swaraj Punjab 42 MWp captive solar","repeat":false,"severity":"","stage":"operational","summary":"Group captive solar project built by Mahindra Susten for M&M's Swaraj division should supply about half its power and offset over 42,000 tonnes CO2 yearly.","sym":"M&M","ts":1788330600000,"type":"emission_cut","url":"https://www.mahindra.com/news-room/press-release/en/swaraj-tractors-and-mahindra-susten-commission-one-of-punjabs-largest-group-captive-solar-projects"}},{"id":"bf20260918nestleindfssaiinfantnutri","data":{"amount":0,"by":"agent","cut":0,"headline":"FSSAI files three cases against Nestle India infant foods","over1":false,"project":"FSSAI infant nutrition cases","repeat":false,"severity":"serious","stage":"operational","summary":"Food regulator initiated adjudication over allegedly misleading promotional claims on NAN Excella Pro and Lactogen Pro and a substandard biotin finding; Nestle disputes non-compliance.","sym":"NESTLEIND","ts":1789713000000,"type":"violation","url":"https://www.businesstoday.in/india/story/nestle-faces-fssai-crackdown-over-over-baby-food-formula-claims-what-the-regulator-found-556416-2026-09-18"}},{"id":"bf20260924marutimanufacturingdec","data":{"amount":0,"by":"agent","cut":349000,"headline":"Maruti targets cutting manufacturing CO2 from 615,000 to 266,000 tonnes","over1":false,"project":"Manufacturing decarbonisation target FY31","repeat":false,"severity":"","stage":"announced","summary":"Alongside commissioning a 300 kW green hydrogen pilot at Manesar, the company restated its goal to reduce manufacturing emissions by about 349,000 tonnes by FY2030-31.","sym":"MARUTI","ts":1790231400000,"type":"emission_cut","url":"https://www.marutisuzuki.com/corporate/media/press-releases/2026/september/maruti-suzuki-commissions-its-first-green-hydrogen-plant-at-its-manesar-facility-in-haryana"}},{"id":"bf20260930shriramfinincometaxpenalty","data":{"amount":67.9,"by":"agent","cut":0,"headline":"Income Tax Department levies Rs 67.9 crore penalty on Shriram Finance","over1":false,"project":"Income tax penalty AY2009-10","repeat":false,"severity":"serious","stage":"announced","summary":"Tax assessment unit imposed a Section 271(1)(c) penalty for an incorrect deduction claim in AY 2009-10; company says no material impact and will appeal.","sym":"SHRIRAMFIN","ts":1790749800000,"type":"violation","url":"https://nsearchives.nseindia.com/corporate/Mathew_30092026193113_NSEBSEReg30PenaltySept302026.pdf"}},{"id":"bf20261001bhartiartldotsubscriberver","data":{"amount":0.0863,"by":"agent","cut":0,"headline":"Two more verification penalties land on Airtel","over1":false,"project":"DoT subscriber verification penalty Assam Maharashtra","repeat":true,"severity":"minor","stage":"operational","summary":"Two telecom department notices from Assam and Maharashtra imposed a combined Rs 8.63 lakh penalty on Airtel for alleged breaches of subscriber verification rules.","sym":"BHARTIARTL","ts":1790836200000,"type":"violation","url":"https://www.psuconnect.in/corporate-news/bharti-airtel-faces-8-63-lakh-dot-penalty-over-subscriber-verification-norms"}},{"id":"bf20261002relianceandhrapradeshcom","data":{"amount":100000,"by":"agent","cut":0,"headline":"Reliance plans Rs 1 lakh crore biogas investment in Andhra","over1":false,"project":"Andhra Pradesh compressed biogas programme","repeat":false,"severity":"","stage":"announced","summary":"Reliance said it would build compressed biogas capacity in Andhra Pradesh, linking its bio-energy research at Jamnagar to farm feedstock and promising more than three lakh jobs.","sym":"RELIANCE","ts":1790922600000,"type":"green_investment","url":"https://www.businesstoday.in/latest/corporate/story/reliance-plans-rs1-lakh-crore-cbg-investment-in-andhra-pradesh-eyes-3-lakh-jobs-559243-2026-10-02"}},{"id":"bf20261008hindalcobayminettealumin","data":{"amount":44000,"by":"agent","cut":0,"headline":"Novelis rolls first coil at 5 billion dollar recycling mill","over1":false,"project":"Bay Minette aluminium recycling mill","repeat":false,"severity":"","stage":"operational","summary":"Hindalco unit Novelis produced its first aluminium coil at the Bay Minette mill in Alabama, the first integrated recycling and rolling plant built in the US in four decades.","sym":"HINDALCO","ts":1791441000000,"type":"green_investment","url":"https://news.metal.com/newscontent/104145535-novelis-produces-first-aluminum-coil-at-5b-alabama-recycling-plant"}},{"id":"bf20261028axisbanksojoinfotelncdce","data":{"amount":0,"by":"agent","cut":0,"headline":"SEBI censures Axis Capital over disguised guarantee in bond issue","over1":false,"project":"Sojo Infotel NCD censure","repeat":false,"severity":"minor","stage":"announced","summary":"Regulator found the bank's wholly owned merchant banking arm guaranteed repayment on a Rs 260 crore debenture issue beyond permitted activity; censure only, no fine.","sym":"AXISBANK","ts":1793169000000,"type":"violation","url":"https://www.moneylife.in/article/sebi-censures-axis-capital-for-guarantee-disguised-as-underwriting-in-260-crore-sojo-infotel-ncd-issue/82050.html"}},{"id":"bf20261030sunpharmaassamophthalmicp","data":{"amount":0,"by":"agent","cut":0,"headline":"Regulators halt Sun Pharma eye-drop production at Assam plant","over1":false,"project":"Assam ophthalmic plant halt","repeat":true,"severity":"very_serious","stage":"operational","summary":"CDSCO and Assam drugs controller ordered manufacturing, sale and distribution of ophthalmic products stopped after quality-system failures and recall of 332 batches; follows 2025 US FDA Halol action.","sym":"SUNPHARMA","ts":1793341800000,"type":"violation","url":"https://arynews.tv/india-orders-sun-pharma-to-halt-eye-care-drug-production-at-assam-plant"}},{"id":"bf20261106ongcmori5wellblowout","data":{"amount":0,"by":"agent","cut":0,"headline":"Regulator seeks Rs 36 crore compensation for Mori-5 blowout","over1":false,"project":"Mori-5 well blowout","repeat":false,"severity":"very_serious","stage":"announced","summary":"Andhra Pradesh's pollution board issued a show-cause notice proposing environmental compensation over the January gas blowout and fire at the Mori-5 well, having earlier halted production there.","sym":"ONGC","ts":1793946600000,"type":"violation","url":"https://indianpsu.com/?p=41971"}},{"id":"emx5nlj37k051","data":{"amount":6500,"by":"ai","cut":0,"headline":"NTPC begins ₹6,500 crore, 1,200 MW Rajasthan solar park construction","over1":false,"owner":"u_QjiFWyWQwPSMhf_czfQF0Q","project":"1,200 MW solar park in Rajasthan","repeat":false,"severity":"minor","stage":"construction","summary":"NTPC has started construction of a 1,200 MW solar park in Rajasthan with a ₹6,500 crore investment, expected to run by 2028.","sym":"NTPC","ts":1796187393763,"type":"green_investment"}}]}
+{
+ "asof": "2026-12-03T15:17:00+05:30",
+ "market": {
+  "asof": "2026-12-03T15:17:00+05:30",
+  "index": {
+   "chg": -0.22,
+   "v": 25613.65
+  },
+  "items": {
+   "ADANIENT": {
+    "chg": -0.49,
+    "p": 2597.1,
+    "prev": 2609.89
+   },
+   "ADANIPORTS": {
+    "chg": 0.63,
+    "p": 1916,
+    "prev": 1904
+   },
+   "APOLLOHOSP": {
+    "chg": 2.59,
+    "p": 9343.5,
+    "prev": 9107.61
+   },
+   "ASIANPAINT": {
+    "chg": 0.36,
+    "p": 2583,
+    "prev": 2573.73
+   },
+   "AXISBANK": {
+    "chg": -0.07,
+    "p": 1407.8,
+    "prev": 1408.79
+   },
+   "BAJAJ-AUTO": {
+    "chg": -1.33,
+    "p": 10156,
+    "prev": 10292.9
+   },
+   "BAJAJFINSV": {
+    "chg": -0.11,
+    "p": 1811,
+    "prev": 1812.99
+   },
+   "BAJFINANCE": {
+    "chg": 0.29,
+    "p": 1087.9,
+    "prev": 1084.75
+   },
+   "BEL": {
+    "chg": 1.2,
+    "p": 422.5,
+    "prev": 417.49
+   },
+   "BHARTIARTL": {
+    "chg": -0.15,
+    "p": 2047,
+    "prev": 2050.08
+   },
+   "BSE": {
+    "chg": 2.62,
+    "p": 4074,
+    "prev": 3969.99
+   },
+   "CIPLA": {
+    "chg": 1.87,
+    "p": 1460,
+    "prev": 1433.2
+   },
+   "COALINDIA": {
+    "chg": -0.59,
+    "p": 389.8,
+    "prev": 392.11
+   },
+   "DRREDDY": {
+    "chg": 2.23,
+    "p": 1396.3,
+    "prev": 1365.84
+   },
+   "EICHERMOT": {
+    "chg": 0.59,
+    "p": 8147.5,
+    "prev": 8099.71
+   },
+   "ETERNAL": {
+    "chg": 0.07,
+    "p": 373.85,
+    "prev": 373.59
+   },
+   "GRASIM": {
+    "chg": -2.09,
+    "p": 3047,
+    "prev": 3112.04
+   },
+   "HCLTECH": {
+    "chg": -1.18,
+    "p": 1378.6,
+    "prev": 1395.06
+   },
+   "HDFCBANK": {
+    "chg": 0.35,
+    "p": 861.15,
+    "prev": 858.15
+   },
+   "HDFCLIFE": {
+    "chg": -1.87,
+    "p": 574.5,
+    "prev": 585.45
+   },
+   "HINDALCO": {
+    "chg": -0.91,
+    "p": 913,
+    "prev": 921.38
+   },
+   "HINDUNILVR": {
+    "chg": 0.4,
+    "p": 2159,
+    "prev": 2150.4
+   },
+   "ICICIBANK": {
+    "chg": -0.86,
+    "p": 1635.8,
+    "prev": 1649.99
+   },
+   "INDIGO": {
+    "chg": -0.06,
+    "p": 5466.5,
+    "prev": 5469.78
+   },
+   "INFY": {
+    "chg": -0.26,
+    "p": 1153,
+    "prev": 1156.01
+   },
+   "ITC": {
+    "chg": -1.43,
+    "p": 299.15,
+    "prev": 303.49
+   },
+   "JIOFIN": {
+    "chg": -0.44,
+    "p": 218.34,
+    "prev": 219.3
+   },
+   "JSWSTEEL": {
+    "chg": -0.72,
+    "p": 1313,
+    "prev": 1322.52
+   },
+   "KOTAKBANK": {
+    "chg": -0.49,
+    "p": 516.8,
+    "prev": 519.34
+   },
+   "LT": {
+    "chg": 0.48,
+    "p": 4129.9,
+    "prev": 4110.17
+   },
+   "M&M": {
+    "chg": -0.82,
+    "p": 3400,
+    "prev": 3428.11
+   },
+   "MARUTI": {
+    "chg": -0.44,
+    "p": 13580,
+    "prev": 13640.02
+   },
+   "MAXHEALTH": {
+    "chg": 5.53,
+    "p": 1106,
+    "prev": 1048.04
+   },
+   "NESTLEIND": {
+    "chg": 0.28,
+    "p": 1290.2,
+    "prev": 1286.6
+   },
+   "NTPC": {
+    "chg": 0.15,
+    "p": 325.5,
+    "prev": 325.01
+   },
+   "ONGC": {
+    "chg": 0.97,
+    "p": 223.15,
+    "prev": 221.01
+   },
+   "POWERGRID": {
+    "chg": -0.23,
+    "p": 265.4,
+    "prev": 266.01
+   },
+   "RELIANCE": {
+    "chg": -0.83,
+    "p": 1337.9,
+    "prev": 1349.1
+   },
+   "SBILIFE": {
+    "chg": -0.36,
+    "p": 1835.8,
+    "prev": 1842.43
+   },
+   "SBIN": {
+    "chg": -1.57,
+    "p": 1115.7,
+    "prev": 1133.5
+   },
+   "SHRIRAMFIN": {
+    "chg": -0.92,
+    "p": 912.4,
+    "prev": 920.87
+   },
+   "SUNPHARMA": {
+    "chg": 0.5,
+    "p": 1904.9,
+    "prev": 1895.42
+   },
+   "TATACONSUM": {
+    "chg": 0.91,
+    "p": 1122.1,
+    "prev": 1111.98
+   },
+   "TATASTEEL": {
+    "chg": -0.37,
+    "p": 160.8,
+    "prev": 161.4
+   },
+   "TCS": {
+    "chg": -0.88,
+    "p": 2500,
+    "prev": 2522.2
+   },
+   "TECHM": {
+    "chg": -1.14,
+    "p": 896.2,
+    "prev": 906.53
+   },
+   "TITAN": {
+    "chg": 0.82,
+    "p": 4638.5,
+    "prev": 4600.77
+   },
+   "TMPV": {
+    "chg": -1.12,
+    "p": 259.9,
+    "prev": 262.84
+   },
+   "TRENT": {
+    "chg": -0.9,
+    "p": 3419,
+    "prev": 3450.05
+   },
+   "ULTRACEMCO": {
+    "chg": -1.94,
+    "p": 12160,
+    "prev": 12400.57
+   }
+  },
+  "source": "INDmoney Nifty 50 index page (as on 3 Dec 3:17 pm IST, 15-min delayed)"
+ },
+ "events": [
+  {
+   "id": "bf20260701maxhealthincometaxpenalty",
+   "data": {
+    "amount": 0.33,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Income Tax Department penalises Max Healthcare Rs 32.81 lakh",
+    "over1": false,
+    "project": "Income tax penalty non-prescribed mode",
+    "repeat": false,
+    "severity": "minor",
+    "stage": "operational",
+    "summary": "Tax authority levied a Rs 32.81 lakh penalty, treating journal-entry settlements of deposits and vendor dues as loans repaid through non-prescribed modes; company plans to appeal.",
+    "sym": "MAXHEALTH",
+    "ts": 1782887400000,
+    "type": "violation",
+    "url": "https://scanx.trade/stock-market-news/companies/max-healthcare-institute-penalised-11-33-lakh-by-income-tax-department/44040484"
+   }
+  },
+  {
+   "id": "bf20260702coalindiajalaun600mwsolar",
+   "data": {
+    "amount": 2831,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Coal India wins Rs 2,831 crore order for 600 MW solar plant",
+    "over1": false,
+    "project": "Jalaun 600 MW solar park",
+    "repeat": false,
+    "severity": "",
+    "stage": "construction",
+    "summary": "Coal India received a letter of award to build a 600 MW solar plant at Jalaun Solar Park in Uttar Pradesh, to be executed within eighteen months.",
+    "sym": "COALINDIA",
+    "ts": 1782973800000,
+    "type": "green_investment",
+    "url": "https://www.outlookbusiness.com/news/coal-india-bags-2831-cr-solar-power-project"
+   }
+  },
+  {
+   "id": "bf20260703jswsteelrayalaseemagreen",
+   "data": {
+    "amount": 16350,
+    "by": "agent",
+    "cut": 0,
+    "headline": "JSW begins Rs 16,350 crore green steel project in Andhra",
+    "over1": false,
+    "project": "Rayalaseema green steel plant",
+    "repeat": false,
+    "severity": "",
+    "stage": "construction",
+    "summary": "JSW Steel started phased development of an electric-arc-furnace based plant in Andhra Pradesh, with one million tonnes of lower-carbon structural steel planned in the first phase.",
+    "sym": "JSWSTEEL",
+    "ts": 1783060200000,
+    "type": "green_investment",
+    "url": "https://www.aist.org/jsw-steel-commences-steel-plant-project"
+   }
+  },
+  {
+   "id": "bf20260708marutikharkhodabattery",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 54,
+    "headline": "Maruti commissions 1 MWh battery storage at Kharkhoda plant",
+    "over1": false,
+    "project": "Kharkhoda battery energy storage system",
+    "repeat": false,
+    "severity": "",
+    "stage": "operational",
+    "summary": "The battery system stores surplus solar power generated on plant holidays and is expected to avoid around 54 tonnes of CO2 each year.",
+    "sym": "MARUTI",
+    "ts": 1783492200000,
+    "type": "emission_cut",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/july/maruti-suzuki-strengthens-green-energy-push-with-battery-energy-storage-system-at-kharkhoda-plant"
+   }
+  },
+  {
+   "id": "bf20260713grasimsprngenergyacqui",
+   "data": {
+    "amount": 17200,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Grasim arm agrees to buy Shell's Sprng Energy platform",
+    "over1": false,
+    "project": "Sprng Energy acquisition",
+    "repeat": false,
+    "severity": "",
+    "stage": "announced",
+    "summary": "Aditya Birla Renewables, a Grasim subsidiary, signed a definitive deal to acquire Sprng Energy at a Rs 17,200 crore enterprise value, adding about 5 GWp of solar and wind.",
+    "sym": "GRASIM",
+    "ts": 1783924200000,
+    "type": "green_investment",
+    "url": "https://www.businesstoday.in/industry/story/aditya-birla-group-strikes-rs17200-crore-deal-to-buy-shells-sprng-energy-542660-2026-07-13"
+   }
+  },
+  {
+   "id": "bf20260714titanincometaxunderre",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Titan hit with Rs 4.27 crore income tax penalty orders",
+    "over1": false,
+    "project": "Income tax under-reporting penalty",
+    "repeat": false,
+    "severity": "serious",
+    "stage": "announced",
+    "summary": "Titan told the exchanges it had received penalty orders from the income tax department over alleged under-reporting for two assessment years, and said it is appealing them.",
+    "sym": "TITAN",
+    "ts": 1784010600000,
+    "type": "violation",
+    "url": "https://a2ztaxcorp.net/?p=34963"
+   }
+  },
+  {
+   "id": "bf20260721tatasteelhisarnalowcarbon",
+   "data": {
+    "amount": 7000,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Tata Steel pledges Rs 7,000 crore for HIsarna low-carbon technology",
+    "over1": false,
+    "project": "HIsarna low-carbon steelmaking Jharkhand",
+    "repeat": false,
+    "severity": "",
+    "stage": "announced",
+    "summary": "Within a Rs 10,000 crore Jharkhand commitment by 2028, the bulk goes to the company's own HIsarna ironmaking route, which emits about a fifth less carbon than blast furnaces.",
+    "sym": "TATASTEEL",
+    "ts": 1784615400000,
+    "type": "green_investment",
+    "url": "https://www.kotakneo.com/news/stocks/tata-steel-10000-crore-jharkhand-hisarna-low-carbon-steel-2028/"
+   }
+  },
+  {
+   "id": "bf20260723ntpcapngelharitamrit",
+   "data": {
+    "amount": 0.2878,
+    "by": "agent",
+    "cut": 0,
+    "headline": "NTPC Green to raise stake in Andhra renewable joint venture",
+    "over1": false,
+    "project": "AP NGEL Harit Amrit renewable JV",
+    "repeat": false,
+    "severity": "",
+    "stage": "announced",
+    "summary": "NTPC Green Energy's board gave in-principle approval to invest up to Rs 28.78 lakh in AP NGEL Harit Amrit, taking its holding to 51% and making it a subsidiary.",
+    "sym": "NTPC",
+    "ts": 1784788200000,
+    "type": "green_investment",
+    "url": "https://www.businesstoday.in/markets/stocks/story/ntpc-green-energy-q1-earnings-key-details-on-financial-show-and-expansion-plan-544635-2026-07-23"
+   }
+  },
+  {
+   "id": "bf20260724bhartiartldotsubscriberver",
+   "data": {
+    "amount": 0.0206,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Telecom department fines Airtel over verification lapses",
+    "over1": false,
+    "project": "DoT subscriber verification penalty Karnataka",
+    "repeat": false,
+    "severity": "minor",
+    "stage": "operational",
+    "summary": "The telecom department's Karnataka unit imposed a Rs 2.06 lakh penalty after a May 2026 customer form audit found subscriber verification breaches; Airtel chose to pay.",
+    "sym": "BHARTIARTL",
+    "ts": 1784874600000,
+    "type": "violation",
+    "url": "https://www.psuconnect.in/corporate-news/airtel-to-pay-2-06-lakh-dot-penalty-over-subscriber-verification-norms"
+   }
+  },
+  {
+   "id": "bf20260727infyfranceworkingtim",
+   "data": {
+    "amount": 2,
+    "by": "agent",
+    "cut": 0,
+    "headline": "French labour authority fines Infosys 175,000 euro over time records",
+    "over1": false,
+    "project": "France working-time recording fine",
+    "repeat": false,
+    "severity": "serious",
+    "stage": "operational",
+    "summary": "DRIEETS Ile-de-France found Infosys' employee working-time recording system non-compliant on reliability, auditability and monitoring; fine of about Rs 2 crore, no material impact claimed.",
+    "sym": "INFY",
+    "ts": 1785133800000,
+    "type": "violation",
+    "url": "https://www.businesstoday.in/amp/markets/stocks/story/infosys-fined-eu175000-by-french-authority-over-employee-time-tracking-system-says-no-material-business-impact-545394-2026-07-27"
+   }
+  },
+  {
+   "id": "bf20260806belre100manufacturi",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 19020,
+    "headline": "BEL cuts Scope 1 and 2 emissions after reaching RE100",
+    "over1": false,
+    "project": "RE100 manufacturing transition",
+    "repeat": false,
+    "severity": "",
+    "stage": "operational",
+    "summary": "BEL's FY26 sustainability report shows Scope 2 emissions from production at zero and combined Scope 1 and 2 emissions falling from 27,130 to 8,110 tonnes CO2e.",
+    "sym": "BEL",
+    "ts": 1785997800000,
+    "type": "emission_cut",
+    "url": "https://www.psuconnect.in/psu-news/bel-achieves-re100-all-manufacturing-now-runs-on-renewable-energy"
+   }
+  },
+  {
+   "id": "bf20260806indigoccpadarkpatterns",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Consumer regulator penalises IndiGo over misleading app design",
+    "over1": false,
+    "project": "CCPA dark patterns penalty",
+    "repeat": false,
+    "severity": "minor",
+    "stage": "operational",
+    "summary": "India's Central Consumer Protection Authority penalised IndiGo and eight other platforms for dark patterns; IndiGo's opt-out wording in its app was flagged and later changed.",
+    "sym": "INDIGO",
+    "ts": 1785997800000,
+    "type": "violation",
+    "url": "https://www.business-standard.com/industry/news/ccpa-fines-indigo-zepto-bookmyshow-dark-patterns-quick-commerce-penalty-126080600580_1.html"
+   }
+  },
+  {
+   "id": "bf20260810marutiagriwastebiogasp",
+   "data": {
+    "amount": 561,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Maruti Suzuki commits Rs 561 crore to four biogas plants",
+    "over1": false,
+    "project": "Agri-waste biogas plants phase 1",
+    "repeat": false,
+    "severity": "",
+    "stage": "announced",
+    "summary": "Chairman told shareholders the first phase of its biogas push will cover four plants using agricultural and organic waste, costing about Rs 561 crore.",
+    "sym": "MARUTI",
+    "ts": 1786343400000,
+    "type": "green_investment",
+    "url": "https://en.channeliam.com/2026/08/10/maruti-suzuki-biogas-plants-investment-india/"
+   }
+  },
+  {
+   "id": "bf20260811eternalblinkitmaladdark",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Mumbai Blinkit dark store licence suspended over hygiene failures",
+    "over1": false,
+    "project": "Blinkit Malad dark store suspension",
+    "repeat": false,
+    "severity": "very_serious",
+    "stage": "announced",
+    "summary": "Maharashtra's food regulator suspended the licence of a Blinkit facility in Malad West after inspectors found cockroach infestation, rusted racks and expired packaged food in storage.",
+    "sym": "ETERNAL",
+    "ts": 1786429800000,
+    "type": "violation",
+    "url": "https://www.businesstoday.in/india/story/expired-food-products-cockroaches-rusty-racks-licence-of-blinkit-store-suspended-in-mumbai-after-inspection-548421-2026-08-11"
+   }
+  },
+  {
+   "id": "bf20260812ultracemcosolarishorizon65",
+   "data": {
+    "amount": 27.75,
+    "by": "agent",
+    "cut": 0,
+    "headline": "UltraTech to buy 26% of 65 MW captive solar venture",
+    "over1": false,
+    "project": "Solaris Horizon 65 MW captive solar",
+    "repeat": false,
+    "severity": "",
+    "stage": "announced",
+    "summary": "UltraTech will invest up to Rs 27.75 crore for a 26% stake in Solaris Horizon Energy, which is building a 65 MW solar plant to supply its Chhattisgarh cement plants.",
+    "sym": "ULTRACEMCO",
+    "ts": 1786516200000,
+    "type": "green_investment",
+    "url": "https://www.businesstoday.in/latest/corporate/story/ultratech-cement-to-acquire-26-stake-in-solar-power-spv-for-rs27-75-crore-548868-2026-08-12"
+   }
+  },
+  {
+   "id": "bf20260814eternalmaharashtradarks",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Five more Blinkit dark stores lose licences in state drive",
+    "over1": false,
+    "project": "Maharashtra dark store enforcement drive",
+    "repeat": true,
+    "severity": "very_serious",
+    "stage": "announced",
+    "summary": "After inspecting eighty-six quick commerce warehouses, the state regulator suspended fourteen licences, five of them Blinkit sites, days after a similar suspension in Mumbai.",
+    "sym": "ETERNAL",
+    "ts": 1786689000000,
+    "type": "violation",
+    "url": "https://inc42.com/buzz/maharashtra-fda-suspends-licences-of-14-dark-stores-of-blinkit-zepto-instamart/"
+   }
+  },
+  {
+   "id": "bf20260821powergridbarmerhvdctransm",
+   "data": {
+    "amount": 26000,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Power Grid wins Rs 26,000 crore Barmer transmission project",
+    "over1": false,
+    "project": "Barmer HVDC transmission system",
+    "repeat": false,
+    "severity": "",
+    "stage": "construction",
+    "summary": "Power Grid secured the Barmer HVDC transmission system, estimated at Rs 26,000 crore, alongside a Gujarat renewable-integration line, lifting its order backlog to about Rs 2.2 lakh crore.",
+    "sym": "POWERGRID",
+    "ts": 1787293800000,
+    "type": "green_investment",
+    "url": "https://www.sahi.com/news/powergrid-secures-26-000-crore-contract-order-book-set-to-reach-2-2-trillion-2195-PE1_COR"
+   }
+  },
+  {
+   "id": "bf20260821tmpvrbifemacompoundi",
+   "data": {
+    "amount": 0.02,
+    "by": "agent",
+    "cut": 0,
+    "headline": "RBI compounds Tata Motors PV foreign-exchange breach for Rs 2 lakh",
+    "over1": false,
+    "project": "RBI FEMA compounding ODI-FDI structure",
+    "repeat": false,
+    "severity": "minor",
+    "stage": "announced",
+    "summary": "RBI order compounded a 2015 overseas investment structure created without prior approval, in breach of FEMA rules; company to pay Rs 2 lakh, no material impact.",
+    "sym": "TMPV",
+    "ts": 1787293800000,
+    "type": "violation",
+    "url": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_21082026201336_NSEBSERBICompounding.pdf"
+   }
+  },
+  {
+   "id": "bf20260822hindunilvrnaagstprofiteeri",
+   "data": {
+    "amount": 383.35,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Anti-profiteering authority finds HUL withheld GST cut benefits",
+    "over1": false,
+    "project": "NAA GST profiteering order",
+    "repeat": false,
+    "severity": "serious",
+    "stage": "operational",
+    "summary": "NAA held HUL guilty of profiteering on 2017 GST rate cuts, ordering Rs 383.35 crore deposited into consumer welfare funds and a show-cause notice on penalty.",
+    "sym": "HINDUNILVR",
+    "ts": 1787380200000,
+    "type": "violation",
+    "url": "https://studycafe.in/hindustan-unilever-held-guilty-of-gst-profiteering-by-national-anti-profiteering-authority-426642.html"
+   }
+  },
+  {
+   "id": "bf20260825bhartiartldotsubscriberver",
+   "data": {
+    "amount": 0.0105,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Airtel penalised again over subscriber verification in UP",
+    "over1": false,
+    "project": "DoT subscriber verification penalty UP East",
+    "repeat": true,
+    "severity": "minor",
+    "stage": "operational",
+    "summary": "The telecom department's Uttar Pradesh East unit fined Airtel Rs 1.05 lakh for alleged subscriber verification violations found in a June 2026 audit; the company will pay.",
+    "sym": "BHARTIARTL",
+    "ts": 1787639400000,
+    "type": "violation",
+    "url": "https://www.psuconnect.in/corporate-news/airtel-gets-1-05-lakh-dot-penalty-for-subscriber-verification-norms-violation"
+   }
+  },
+  {
+   "id": "bf20260826hcltechhcltechscope12de",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 23026,
+    "headline": "HCLTech cuts Scope 1 and 2 emissions, meets 2030 target early",
+    "over1": false,
+    "project": "HCLTech Scope 1+2 decarbonisation",
+    "repeat": false,
+    "severity": "",
+    "stage": "operational",
+    "summary": "FY26 Scope 1+2 emissions fell to 98,949 tCO2e from 121,975 in FY25, a 55.84% drop versus FY20, with renewables at 49.79% of energy.",
+    "sym": "HCLTECH",
+    "ts": 1787725800000,
+    "type": "emission_cut",
+    "url": "https://www.hcltech.com/sustainability/sustainability-report-2025-26"
+   }
+  },
+  {
+   "id": "bf20260829nestleindradiancekacaptiv",
+   "data": {
+    "amount": 7.61,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Nestle India buys 26% stake in Karnataka solar plant",
+    "over1": false,
+    "project": "Radiance KA captive solar Koppal",
+    "repeat": false,
+    "severity": "",
+    "stage": "construction",
+    "summary": "Nestle India signed an agreement to invest Rs 7.61 crore for 26% of a 17.5 MW AC Koppal solar SPV, enabling captive renewable power for a factory.",
+    "sym": "NESTLEIND",
+    "ts": 1787985000000,
+    "type": "green_investment",
+    "url": "https://solarquarter.com/2026/08/29/nestle-india-to-acquire-26-stake-in-radiance-renewables-solar-power-entity/"
+   }
+  },
+  {
+   "id": "bf20260902eternalblinkitakolastor",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Akola Blinkit operator loses food licence after re-inspection",
+    "over1": false,
+    "project": "Blinkit Akola store suspension",
+    "repeat": true,
+    "severity": "serious",
+    "stage": "announced",
+    "summary": "The state regulator suspended the food licence of Blinkit's Akola operator, citing poor storage and no regular cleaning schedule, continuing a wider sweep of quick commerce sites.",
+    "sym": "ETERNAL",
+    "ts": 1788330600000,
+    "type": "violation",
+    "url": "https://www.businesstoday.in/india/story/poor-storage-no-regular-cleaning-schedule-tukaram-mundhes-fda-suspends-akola-blinkit-operators-license-552704-2026-09-02"
+   }
+  },
+  {
+   "id": "bf20260902mmswarajpunjab42mw",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 42000,
+    "headline": "Swaraj Tractors captive 42 MWp solar plant commissioned in Punjab",
+    "over1": false,
+    "project": "Swaraj Punjab 42 MWp captive solar",
+    "repeat": false,
+    "severity": "",
+    "stage": "operational",
+    "summary": "Group captive solar project built by Mahindra Susten for M&M's Swaraj division should supply about half its power and offset over 42,000 tonnes CO2 yearly.",
+    "sym": "M&M",
+    "ts": 1788330600000,
+    "type": "emission_cut",
+    "url": "https://www.mahindra.com/news-room/press-release/en/swaraj-tractors-and-mahindra-susten-commission-one-of-punjabs-largest-group-captive-solar-projects"
+   }
+  },
+  {
+   "id": "bf20260918nestleindfssaiinfantnutri",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "FSSAI files three cases against Nestle India infant foods",
+    "over1": false,
+    "project": "FSSAI infant nutrition cases",
+    "repeat": false,
+    "severity": "serious",
+    "stage": "operational",
+    "summary": "Food regulator initiated adjudication over allegedly misleading promotional claims on NAN Excella Pro and Lactogen Pro and a substandard biotin finding; Nestle disputes non-compliance.",
+    "sym": "NESTLEIND",
+    "ts": 1789713000000,
+    "type": "violation",
+    "url": "https://www.businesstoday.in/india/story/nestle-faces-fssai-crackdown-over-over-baby-food-formula-claims-what-the-regulator-found-556416-2026-09-18"
+   }
+  },
+  {
+   "id": "bf20260924marutimanufacturingdec",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 349000,
+    "headline": "Maruti targets cutting manufacturing CO2 from 615,000 to 266,000 tonnes",
+    "over1": false,
+    "project": "Manufacturing decarbonisation target FY31",
+    "repeat": false,
+    "severity": "",
+    "stage": "announced",
+    "summary": "Alongside commissioning a 300 kW green hydrogen pilot at Manesar, the company restated its goal to reduce manufacturing emissions by about 349,000 tonnes by FY2030-31.",
+    "sym": "MARUTI",
+    "ts": 1790231400000,
+    "type": "emission_cut",
+    "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/september/maruti-suzuki-commissions-its-first-green-hydrogen-plant-at-its-manesar-facility-in-haryana"
+   }
+  },
+  {
+   "id": "bf20260930shriramfinincometaxpenalty",
+   "data": {
+    "amount": 67.9,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Income Tax Department levies Rs 67.9 crore penalty on Shriram Finance",
+    "over1": false,
+    "project": "Income tax penalty AY2009-10",
+    "repeat": false,
+    "severity": "serious",
+    "stage": "announced",
+    "summary": "Tax assessment unit imposed a Section 271(1)(c) penalty for an incorrect deduction claim in AY 2009-10; company says no material impact and will appeal.",
+    "sym": "SHRIRAMFIN",
+    "ts": 1790749800000,
+    "type": "violation",
+    "url": "https://nsearchives.nseindia.com/corporate/Mathew_30092026193113_NSEBSEReg30PenaltySept302026.pdf"
+   }
+  },
+  {
+   "id": "bf20261001bhartiartldotsubscriberver",
+   "data": {
+    "amount": 0.0863,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Two more verification penalties land on Airtel",
+    "over1": false,
+    "project": "DoT subscriber verification penalty Assam Maharashtra",
+    "repeat": true,
+    "severity": "minor",
+    "stage": "operational",
+    "summary": "Two telecom department notices from Assam and Maharashtra imposed a combined Rs 8.63 lakh penalty on Airtel for alleged breaches of subscriber verification rules.",
+    "sym": "BHARTIARTL",
+    "ts": 1790836200000,
+    "type": "violation",
+    "url": "https://www.psuconnect.in/corporate-news/bharti-airtel-faces-8-63-lakh-dot-penalty-over-subscriber-verification-norms"
+   }
+  },
+  {
+   "id": "bf20261002relianceandhrapradeshcom",
+   "data": {
+    "amount": 100000,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Reliance plans Rs 1 lakh crore biogas investment in Andhra",
+    "over1": false,
+    "project": "Andhra Pradesh compressed biogas programme",
+    "repeat": false,
+    "severity": "",
+    "stage": "announced",
+    "summary": "Reliance said it would build compressed biogas capacity in Andhra Pradesh, linking its bio-energy research at Jamnagar to farm feedstock and promising more than three lakh jobs.",
+    "sym": "RELIANCE",
+    "ts": 1790922600000,
+    "type": "green_investment",
+    "url": "https://www.businesstoday.in/latest/corporate/story/reliance-plans-rs1-lakh-crore-cbg-investment-in-andhra-pradesh-eyes-3-lakh-jobs-559243-2026-10-02"
+   }
+  },
+  {
+   "id": "bf20261008hindalcobayminettealumin",
+   "data": {
+    "amount": 44000,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Novelis rolls first coil at 5 billion dollar recycling mill",
+    "over1": false,
+    "project": "Bay Minette aluminium recycling mill",
+    "repeat": false,
+    "severity": "",
+    "stage": "operational",
+    "summary": "Hindalco unit Novelis produced its first aluminium coil at the Bay Minette mill in Alabama, the first integrated recycling and rolling plant built in the US in four decades.",
+    "sym": "HINDALCO",
+    "ts": 1791441000000,
+    "type": "green_investment",
+    "url": "https://news.metal.com/newscontent/104145535-novelis-produces-first-aluminum-coil-at-5b-alabama-recycling-plant"
+   }
+  },
+  {
+   "id": "bf20261028axisbanksojoinfotelncdce",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "SEBI censures Axis Capital over disguised guarantee in bond issue",
+    "over1": false,
+    "project": "Sojo Infotel NCD censure",
+    "repeat": false,
+    "severity": "minor",
+    "stage": "announced",
+    "summary": "Regulator found the bank's wholly owned merchant banking arm guaranteed repayment on a Rs 260 crore debenture issue beyond permitted activity; censure only, no fine.",
+    "sym": "AXISBANK",
+    "ts": 1793169000000,
+    "type": "violation",
+    "url": "https://www.moneylife.in/article/sebi-censures-axis-capital-for-guarantee-disguised-as-underwriting-in-260-crore-sojo-infotel-ncd-issue/82050.html"
+   }
+  },
+  {
+   "id": "bf20261030sunpharmaassamophthalmicp",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Regulators halt Sun Pharma eye-drop production at Assam plant",
+    "over1": false,
+    "project": "Assam ophthalmic plant halt",
+    "repeat": true,
+    "severity": "very_serious",
+    "stage": "operational",
+    "summary": "CDSCO and Assam drugs controller ordered manufacturing, sale and distribution of ophthalmic products stopped after quality-system failures and recall of 332 batches; follows 2025 US FDA Halol action.",
+    "sym": "SUNPHARMA",
+    "ts": 1793341800000,
+    "type": "violation",
+    "url": "https://arynews.tv/india-orders-sun-pharma-to-halt-eye-care-drug-production-at-assam-plant"
+   }
+  },
+  {
+   "id": "bf20261106ongcmori5wellblowout",
+   "data": {
+    "amount": 0,
+    "by": "agent",
+    "cut": 0,
+    "headline": "Regulator seeks Rs 36 crore compensation for Mori-5 blowout",
+    "over1": false,
+    "project": "Mori-5 well blowout",
+    "repeat": false,
+    "severity": "very_serious",
+    "stage": "announced",
+    "summary": "Andhra Pradesh's pollution board issued a show-cause notice proposing environmental compensation over the January gas blowout and fire at the Mori-5 well, having earlier halted production there.",
+    "sym": "ONGC",
+    "ts": 1793946600000,
+    "type": "violation",
+    "url": "https://indianpsu.com/?p=41971"
+   }
+  },
+  {
+   "id": "emx5nlj37k051",
+   "data": {
+    "amount": 6500,
+    "by": "ai",
+    "cut": 0,
+    "headline": "NTPC begins ₹6,500 crore, 1,200 MW Rajasthan solar park construction",
+    "over1": false,
+    "owner": "u_QjiFWyWQwPSMhf_czfQF0Q",
+    "project": "1,200 MW solar park in Rajasthan",
+    "repeat": false,
+    "severity": "minor",
+    "stage": "construction",
+    "summary": "NTPC has started construction of a 1,200 MW solar park in Rajasthan with a ₹6,500 crore investment, expected to run by 2028.",
+    "sym": "NTPC",
+    "ts": 1796187393763,
+    "type": "green_investment"
+   }
+  }
+ ]
+}
