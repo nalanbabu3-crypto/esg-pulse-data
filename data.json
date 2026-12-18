@@ -1,268 +1,7 @@
 {
- "asof": "2026-12-17T15:30:00+05:30",
- "market": {
-  "asof": "2026-12-17T15:30:00+05:30",
-  "index": {
-   "chg": -0.03,
-   "v": 25660.25
-  },
-  "items": {
-   "ADANIENT": {
-    "chg": -0.92,
-    "p": 2401.7,
-    "prev": 2424
-   },
-   "ADANIPORTS": {
-    "chg": -0.27,
-    "p": 1832.2,
-    "prev": 1837.16
-   },
-   "APOLLOHOSP": {
-    "chg": 0.1,
-    "p": 9575.5,
-    "prev": 9565.93
-   },
-   "ASIANPAINT": {
-    "chg": -0.93,
-    "p": 2559.4,
-    "prev": 2583.43
-   },
-   "AXISBANK": {
-    "chg": -0.72,
-    "p": 1429.7,
-    "prev": 1440.07
-   },
-   "BAJAJ-AUTO": {
-    "chg": -1.61,
-    "p": 10311,
-    "prev": 10479.72
-   },
-   "BAJAJFINSV": {
-    "chg": -0.93,
-    "p": 1855,
-    "prev": 1872.41
-   },
-   "BAJFINANCE": {
-    "chg": -0.61,
-    "p": 1072.6,
-    "prev": 1079.18
-   },
-   "BEL": {
-    "chg": -0.05,
-    "p": 423,
-    "prev": 423.21
-   },
-   "BHARTIARTL": {
-    "chg": 0.85,
-    "p": 2038,
-    "prev": 2020.82
-   },
-   "BSE": {
-    "chg": -2.11,
-    "p": 3953,
-    "prev": 4038.21
-   },
-   "CIPLA": {
-    "chg": 0.8,
-    "p": 1520.5,
-    "prev": 1508.43
-   },
-   "COALINDIA": {
-    "chg": 1.33,
-    "p": 387.3,
-    "prev": 382.22
-   },
-   "DRREDDY": {
-    "chg": 1.76,
-    "p": 1395.1,
-    "prev": 1370.97
-   },
-   "EICHERMOT": {
-    "chg": -0.88,
-    "p": 8356,
-    "prev": 8430.19
-   },
-   "ETERNAL": {
-    "chg": 1.33,
-    "p": 412.35,
-    "prev": 406.94
-   },
-   "GRASIM": {
-    "chg": -0.93,
-    "p": 3107.8,
-    "prev": 3136.97
-   },
-   "HCLTECH": {
-    "chg": -1.95,
-    "p": 1433.5,
-    "prev": 1462.01
-   },
-   "HDFCBANK": {
-    "chg": -0.17,
-    "p": 877.5,
-    "prev": 878.99
-   },
-   "HDFCLIFE": {
-    "chg": -1.41,
-    "p": 604,
-    "prev": 612.64
-   },
-   "HINDALCO": {
-    "chg": -1.17,
-    "p": 914.15,
-    "prev": 924.97
-   },
-   "HINDUNILVR": {
-    "chg": -0.37,
-    "p": 2167,
-    "prev": 2175.05
-   },
-   "ICICIBANK": {
-    "chg": 1.6,
-    "p": 1659.5,
-    "prev": 1633.37
-   },
-   "INDIGO": {
-    "chg": -1.55,
-    "p": 5710,
-    "prev": 5799.9
-   },
-   "INFY": {
-    "chg": -2.89,
-    "p": 1095.2,
-    "prev": 1127.79
-   },
-   "ITC": {
-    "chg": 1.91,
-    "p": 304.4,
-    "prev": 298.69
-   },
-   "JIOFIN": {
-    "chg": 0.31,
-    "p": 211.2,
-    "prev": 210.55
-   },
-   "JSWSTEEL": {
-    "chg": -0.01,
-    "p": 1312.4,
-    "prev": 1312.53
-   },
-   "KOTAKBANK": {
-    "chg": 0.37,
-    "p": 518.9,
-    "prev": 516.99
-   },
-   "LT": {
-    "chg": 0,
-    "p": 4290,
-    "prev": 4290
-   },
-   "M&M": {
-    "chg": 0.09,
-    "p": 3492.4,
-    "prev": 3489.26
-   },
-   "MARUTI": {
-    "chg": -0.68,
-    "p": 13507,
-    "prev": 13599.48
-   },
-   "MAXHEALTH": {
-    "chg": 1.85,
-    "p": 1127,
-    "prev": 1106.53
-   },
-   "NESTLEIND": {
-    "chg": -0.99,
-    "p": 1302,
-    "prev": 1315.02
-   },
-   "NTPC": {
-    "chg": -0.19,
-    "p": 318,
-    "prev": 318.61
-   },
-   "ONGC": {
-    "chg": 0.46,
-    "p": 215.5,
-    "prev": 214.51
-   },
-   "POWERGRID": {
-    "chg": 1.1,
-    "p": 267.05,
-    "prev": 264.14
-   },
-   "RELIANCE": {
-    "chg": 0.32,
-    "p": 1244,
-    "prev": 1240.03
-   },
-   "SBILIFE": {
-    "chg": 0.47,
-    "p": 1812.5,
-    "prev": 1804.02
-   },
-   "SBIN": {
-    "chg": 0.82,
-    "p": 1082.8,
-    "prev": 1073.99
-   },
-   "SHRIRAMFIN": {
-    "chg": -1.84,
-    "p": 871.6,
-    "prev": 887.94
-   },
-   "SUNPHARMA": {
-    "chg": -0.45,
-    "p": 2075,
-    "prev": 2084.38
-   },
-   "TATACONSUM": {
-    "chg": -0.34,
-    "p": 1149,
-    "prev": 1152.92
-   },
-   "TATASTEEL": {
-    "chg": -0.09,
-    "p": 162.11,
-    "prev": 162.26
-   },
-   "TCS": {
-    "chg": -2.62,
-    "p": 2495,
-    "prev": 2562.13
-   },
-   "TECHM": {
-    "chg": -1.43,
-    "p": 931.5,
-    "prev": 945.01
-   },
-   "TITAN": {
-    "chg": -0.83,
-    "p": 4694.6,
-    "prev": 4733.89
-   },
-   "TMPV": {
-    "chg": -1.34,
-    "p": 254,
-    "prev": 257.45
-   },
-   "TRENT": {
-    "chg": 2.08,
-    "p": 3221,
-    "prev": 3155.37
-   },
-   "ULTRACEMCO": {
-    "chg": 0.5,
-    "p": 12050,
-    "prev": 11990.05
-   }
-  },
-  "source": "INDmoney"
- },
+ "asof": "2026-12-18T15:30:00+05:30",
  "events": [
   {
-   "id": "agt20261214drreddygstpenalty",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -278,10 +17,10 @@
     "ts": 1797229800000,
     "type": "violation",
     "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_14122026162909_SE_intimation_GST_Penalty__signed.pdf"
-   }
+   },
+   "id": "agt20261214drreddygstpenalty"
   },
   {
-   "id": "bf20260701maxhealthincometaxpenalty",
    "data": {
     "amount": 0.33,
     "by": "agent",
@@ -297,10 +36,10 @@
     "ts": 1782887400000,
     "type": "violation",
     "url": "https://scanx.trade/stock-market-news/companies/max-healthcare-institute-penalised-11-33-lakh-by-income-tax-department/44040484"
-   }
+   },
+   "id": "bf20260701maxhealthincometaxpenalty"
   },
   {
-   "id": "bf20260702coalindiajalaun600mwsolar",
    "data": {
     "amount": 2831,
     "by": "agent",
@@ -316,10 +55,10 @@
     "ts": 1782973800000,
     "type": "green_investment",
     "url": "https://www.outlookbusiness.com/news/coal-india-bags-2831-cr-solar-power-project"
-   }
+   },
+   "id": "bf20260702coalindiajalaun600mwsolar"
   },
   {
-   "id": "bf20260703jswsteelrayalaseemagreen",
    "data": {
     "amount": 16350,
     "by": "agent",
@@ -335,10 +74,10 @@
     "ts": 1783060200000,
     "type": "green_investment",
     "url": "https://www.aist.org/jsw-steel-commences-steel-plant-project"
-   }
+   },
+   "id": "bf20260703jswsteelrayalaseemagreen"
   },
   {
-   "id": "bf20260708marutikharkhodabattery",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -354,10 +93,10 @@
     "ts": 1783492200000,
     "type": "emission_cut",
     "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/july/maruti-suzuki-strengthens-green-energy-push-with-battery-energy-storage-system-at-kharkhoda-plant"
-   }
+   },
+   "id": "bf20260708marutikharkhodabattery"
   },
   {
-   "id": "bf20260713grasimsprngenergyacqui",
    "data": {
     "amount": 17200,
     "by": "agent",
@@ -373,10 +112,10 @@
     "ts": 1783924200000,
     "type": "green_investment",
     "url": "https://www.businesstoday.in/industry/story/aditya-birla-group-strikes-rs17200-crore-deal-to-buy-shells-sprng-energy-542660-2026-07-13"
-   }
+   },
+   "id": "bf20260713grasimsprngenergyacqui"
   },
   {
-   "id": "bf20260714titanincometaxunderre",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -392,10 +131,10 @@
     "ts": 1784010600000,
     "type": "violation",
     "url": "https://a2ztaxcorp.net/?p=34963"
-   }
+   },
+   "id": "bf20260714titanincometaxunderre"
   },
   {
-   "id": "bf20260721tatasteelhisarnalowcarbon",
    "data": {
     "amount": 7000,
     "by": "agent",
@@ -411,10 +150,10 @@
     "ts": 1784615400000,
     "type": "green_investment",
     "url": "https://www.kotakneo.com/news/stocks/tata-steel-10000-crore-jharkhand-hisarna-low-carbon-steel-2028/"
-   }
+   },
+   "id": "bf20260721tatasteelhisarnalowcarbon"
   },
   {
-   "id": "bf20260723ntpcapngelharitamrit",
    "data": {
     "amount": 0.2878,
     "by": "agent",
@@ -430,10 +169,10 @@
     "ts": 1784788200000,
     "type": "green_investment",
     "url": "https://www.businesstoday.in/markets/stocks/story/ntpc-green-energy-q1-earnings-key-details-on-financial-show-and-expansion-plan-544635-2026-07-23"
-   }
+   },
+   "id": "bf20260723ntpcapngelharitamrit"
   },
   {
-   "id": "bf20260724bhartiartldotsubscriberver",
    "data": {
     "amount": 0.0206,
     "by": "agent",
@@ -449,10 +188,10 @@
     "ts": 1784874600000,
     "type": "violation",
     "url": "https://www.psuconnect.in/corporate-news/airtel-to-pay-2-06-lakh-dot-penalty-over-subscriber-verification-norms"
-   }
+   },
+   "id": "bf20260724bhartiartldotsubscriberver"
   },
   {
-   "id": "bf20260727infyfranceworkingtim",
    "data": {
     "amount": 2,
     "by": "agent",
@@ -468,10 +207,10 @@
     "ts": 1785133800000,
     "type": "violation",
     "url": "https://www.businesstoday.in/amp/markets/stocks/story/infosys-fined-eu175000-by-french-authority-over-employee-time-tracking-system-says-no-material-business-impact-545394-2026-07-27"
-   }
+   },
+   "id": "bf20260727infyfranceworkingtim"
   },
   {
-   "id": "bf20260806belre100manufacturi",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -487,10 +226,10 @@
     "ts": 1785997800000,
     "type": "emission_cut",
     "url": "https://www.psuconnect.in/psu-news/bel-achieves-re100-all-manufacturing-now-runs-on-renewable-energy"
-   }
+   },
+   "id": "bf20260806belre100manufacturi"
   },
   {
-   "id": "bf20260806indigoccpadarkpatterns",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -506,10 +245,10 @@
     "ts": 1785997800000,
     "type": "violation",
     "url": "https://www.business-standard.com/industry/news/ccpa-fines-indigo-zepto-bookmyshow-dark-patterns-quick-commerce-penalty-126080600580_1.html"
-   }
+   },
+   "id": "bf20260806indigoccpadarkpatterns"
   },
   {
-   "id": "bf20260810marutiagriwastebiogasp",
    "data": {
     "amount": 561,
     "by": "agent",
@@ -525,10 +264,10 @@
     "ts": 1786343400000,
     "type": "green_investment",
     "url": "https://en.channeliam.com/2026/08/10/maruti-suzuki-biogas-plants-investment-india/"
-   }
+   },
+   "id": "bf20260810marutiagriwastebiogasp"
   },
   {
-   "id": "bf20260811eternalblinkitmaladdark",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -544,10 +283,10 @@
     "ts": 1786429800000,
     "type": "violation",
     "url": "https://www.businesstoday.in/india/story/expired-food-products-cockroaches-rusty-racks-licence-of-blinkit-store-suspended-in-mumbai-after-inspection-548421-2026-08-11"
-   }
+   },
+   "id": "bf20260811eternalblinkitmaladdark"
   },
   {
-   "id": "bf20260812ultracemcosolarishorizon65",
    "data": {
     "amount": 27.75,
     "by": "agent",
@@ -563,10 +302,10 @@
     "ts": 1786516200000,
     "type": "green_investment",
     "url": "https://www.businesstoday.in/latest/corporate/story/ultratech-cement-to-acquire-26-stake-in-solar-power-spv-for-rs27-75-crore-548868-2026-08-12"
-   }
+   },
+   "id": "bf20260812ultracemcosolarishorizon65"
   },
   {
-   "id": "bf20260814eternalmaharashtradarks",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -582,10 +321,10 @@
     "ts": 1786689000000,
     "type": "violation",
     "url": "https://inc42.com/buzz/maharashtra-fda-suspends-licences-of-14-dark-stores-of-blinkit-zepto-instamart/"
-   }
+   },
+   "id": "bf20260814eternalmaharashtradarks"
   },
   {
-   "id": "bf20260821powergridbarmerhvdctransm",
    "data": {
     "amount": 26000,
     "by": "agent",
@@ -601,10 +340,10 @@
     "ts": 1787293800000,
     "type": "green_investment",
     "url": "https://www.sahi.com/news/powergrid-secures-26-000-crore-contract-order-book-set-to-reach-2-2-trillion-2195-PE1_COR"
-   }
+   },
+   "id": "bf20260821powergridbarmerhvdctransm"
   },
   {
-   "id": "bf20260821tmpvrbifemacompoundi",
    "data": {
     "amount": 0.02,
     "by": "agent",
@@ -620,10 +359,10 @@
     "ts": 1787293800000,
     "type": "violation",
     "url": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_21082026201336_NSEBSERBICompounding.pdf"
-   }
+   },
+   "id": "bf20260821tmpvrbifemacompoundi"
   },
   {
-   "id": "bf20260822hindunilvrnaagstprofiteeri",
    "data": {
     "amount": 383.35,
     "by": "agent",
@@ -639,10 +378,10 @@
     "ts": 1787380200000,
     "type": "violation",
     "url": "https://studycafe.in/hindustan-unilever-held-guilty-of-gst-profiteering-by-national-anti-profiteering-authority-426642.html"
-   }
+   },
+   "id": "bf20260822hindunilvrnaagstprofiteeri"
   },
   {
-   "id": "bf20260825bhartiartldotsubscriberver",
    "data": {
     "amount": 0.0105,
     "by": "agent",
@@ -658,10 +397,10 @@
     "ts": 1787639400000,
     "type": "violation",
     "url": "https://www.psuconnect.in/corporate-news/airtel-gets-1-05-lakh-dot-penalty-for-subscriber-verification-norms-violation"
-   }
+   },
+   "id": "bf20260825bhartiartldotsubscriberver"
   },
   {
-   "id": "bf20260826hcltechhcltechscope12de",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -677,10 +416,10 @@
     "ts": 1787725800000,
     "type": "emission_cut",
     "url": "https://www.hcltech.com/sustainability/sustainability-report-2025-26"
-   }
+   },
+   "id": "bf20260826hcltechhcltechscope12de"
   },
   {
-   "id": "bf20260829nestleindradiancekacaptiv",
    "data": {
     "amount": 7.61,
     "by": "agent",
@@ -696,10 +435,10 @@
     "ts": 1787985000000,
     "type": "green_investment",
     "url": "https://solarquarter.com/2026/08/29/nestle-india-to-acquire-26-stake-in-radiance-renewables-solar-power-entity/"
-   }
+   },
+   "id": "bf20260829nestleindradiancekacaptiv"
   },
   {
-   "id": "bf20260902eternalblinkitakolastor",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -715,10 +454,10 @@
     "ts": 1788330600000,
     "type": "violation",
     "url": "https://www.businesstoday.in/india/story/poor-storage-no-regular-cleaning-schedule-tukaram-mundhes-fda-suspends-akola-blinkit-operators-license-552704-2026-09-02"
-   }
+   },
+   "id": "bf20260902eternalblinkitakolastor"
   },
   {
-   "id": "bf20260902mmswarajpunjab42mw",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -734,10 +473,10 @@
     "ts": 1788330600000,
     "type": "emission_cut",
     "url": "https://www.mahindra.com/news-room/press-release/en/swaraj-tractors-and-mahindra-susten-commission-one-of-punjabs-largest-group-captive-solar-projects"
-   }
+   },
+   "id": "bf20260902mmswarajpunjab42mw"
   },
   {
-   "id": "bf20260918nestleindfssaiinfantnutri",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -753,10 +492,10 @@
     "ts": 1789713000000,
     "type": "violation",
     "url": "https://www.businesstoday.in/india/story/nestle-faces-fssai-crackdown-over-over-baby-food-formula-claims-what-the-regulator-found-556416-2026-09-18"
-   }
+   },
+   "id": "bf20260918nestleindfssaiinfantnutri"
   },
   {
-   "id": "bf20260924marutimanufacturingdec",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -772,10 +511,10 @@
     "ts": 1790231400000,
     "type": "emission_cut",
     "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/september/maruti-suzuki-commissions-its-first-green-hydrogen-plant-at-its-manesar-facility-in-haryana"
-   }
+   },
+   "id": "bf20260924marutimanufacturingdec"
   },
   {
-   "id": "bf20260930shriramfinincometaxpenalty",
    "data": {
     "amount": 67.9,
     "by": "agent",
@@ -791,10 +530,10 @@
     "ts": 1790749800000,
     "type": "violation",
     "url": "https://nsearchives.nseindia.com/corporate/Mathew_30092026193113_NSEBSEReg30PenaltySept302026.pdf"
-   }
+   },
+   "id": "bf20260930shriramfinincometaxpenalty"
   },
   {
-   "id": "bf20261001bhartiartldotsubscriberver",
    "data": {
     "amount": 0.0863,
     "by": "agent",
@@ -810,10 +549,10 @@
     "ts": 1790836200000,
     "type": "violation",
     "url": "https://www.psuconnect.in/corporate-news/bharti-airtel-faces-8-63-lakh-dot-penalty-over-subscriber-verification-norms"
-   }
+   },
+   "id": "bf20261001bhartiartldotsubscriberver"
   },
   {
-   "id": "bf20261002relianceandhrapradeshcom",
    "data": {
     "amount": 100000,
     "by": "agent",
@@ -829,10 +568,10 @@
     "ts": 1790922600000,
     "type": "green_investment",
     "url": "https://www.businesstoday.in/latest/corporate/story/reliance-plans-rs1-lakh-crore-cbg-investment-in-andhra-pradesh-eyes-3-lakh-jobs-559243-2026-10-02"
-   }
+   },
+   "id": "bf20261002relianceandhrapradeshcom"
   },
   {
-   "id": "bf20261008hindalcobayminettealumin",
    "data": {
     "amount": 44000,
     "by": "agent",
@@ -848,10 +587,10 @@
     "ts": 1791441000000,
     "type": "green_investment",
     "url": "https://news.metal.com/newscontent/104145535-novelis-produces-first-aluminum-coil-at-5b-alabama-recycling-plant"
-   }
+   },
+   "id": "bf20261008hindalcobayminettealumin"
   },
   {
-   "id": "bf20261028axisbanksojoinfotelncdce",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -867,10 +606,10 @@
     "ts": 1793169000000,
     "type": "violation",
     "url": "https://www.moneylife.in/article/sebi-censures-axis-capital-for-guarantee-disguised-as-underwriting-in-260-crore-sojo-infotel-ncd-issue/82050.html"
-   }
+   },
+   "id": "bf20261028axisbanksojoinfotelncdce"
   },
   {
-   "id": "bf20261030sunpharmaassamophthalmicp",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -886,10 +625,10 @@
     "ts": 1793341800000,
     "type": "violation",
     "url": "https://arynews.tv/india-orders-sun-pharma-to-halt-eye-care-drug-production-at-assam-plant"
-   }
+   },
+   "id": "bf20261030sunpharmaassamophthalmicp"
   },
   {
-   "id": "bf20261106ongcmori5wellblowout",
    "data": {
     "amount": 0,
     "by": "agent",
@@ -905,10 +644,10 @@
     "ts": 1793946600000,
     "type": "violation",
     "url": "https://indianpsu.com/?p=41971"
-   }
+   },
+   "id": "bf20261106ongcmori5wellblowout"
   },
   {
-   "id": "emx5nlj37k051",
    "data": {
     "amount": 6500,
     "by": "ai",
@@ -924,7 +663,268 @@
     "sym": "NTPC",
     "ts": 1796187393763,
     "type": "green_investment"
-   }
+   },
+   "id": "emx5nlj37k051"
   }
- ]
+ ],
+ "market": {
+  "asof": "2026-12-18T15:30:00+05:30",
+  "index": {
+   "chg": 0.27,
+   "v": 25728.55
+  },
+  "items": {
+   "ADANIENT": {
+    "chg": -0.66,
+    "p": 2385.8,
+    "prev": 2401.65
+   },
+   "ADANIPORTS": {
+    "chg": -0.37,
+    "p": 1825.4,
+    "prev": 1832.18
+   },
+   "APOLLOHOSP": {
+    "chg": 0.55,
+    "p": 9628.0,
+    "prev": 9575.34
+   },
+   "ASIANPAINT": {
+    "chg": -0.89,
+    "p": 2536.7,
+    "prev": 2559.48
+   },
+   "AXISBANK": {
+    "chg": -1.7,
+    "p": 1405.4,
+    "prev": 1429.7
+   },
+   "BAJAJ-AUTO": {
+    "chg": 0.39,
+    "p": 10351.0,
+    "prev": 10310.79
+   },
+   "BAJAJFINSV": {
+    "chg": 0.27,
+    "p": 1860.1,
+    "prev": 1855.09
+   },
+   "BAJFINANCE": {
+    "chg": 1.44,
+    "p": 1088.0,
+    "prev": 1072.56
+   },
+   "BEL": {
+    "chg": -0.9,
+    "p": 419.2,
+    "prev": 423.01
+   },
+   "BHARTIARTL": {
+    "chg": -1.75,
+    "p": 2002.4,
+    "prev": 2038.07
+   },
+   "BSE": {
+    "chg": 9.21,
+    "p": 4317.1,
+    "prev": 3953.03
+   },
+   "CIPLA": {
+    "chg": 4.54,
+    "p": 1589.5,
+    "prev": 1520.47
+   },
+   "COALINDIA": {
+    "chg": 0.22,
+    "p": 388.15,
+    "prev": 387.3
+   },
+   "DRREDDY": {
+    "chg": -0.67,
+    "p": 1385.7,
+    "prev": 1395.05
+   },
+   "EICHERMOT": {
+    "chg": 0.66,
+    "p": 8411.0,
+    "prev": 8355.85
+   },
+   "ETERNAL": {
+    "chg": -0.51,
+    "p": 410.25,
+    "prev": 412.35
+   },
+   "GRASIM": {
+    "chg": 0.93,
+    "p": 3136.8,
+    "prev": 3107.9
+   },
+   "HCLTECH": {
+    "chg": 0.88,
+    "p": 1446.1,
+    "prev": 1433.49
+   },
+   "HDFCBANK": {
+    "chg": -0.12,
+    "p": 876.45,
+    "prev": 877.5
+   },
+   "HDFCLIFE": {
+    "chg": -1.21,
+    "p": 596.7,
+    "prev": 604.01
+   },
+   "HINDALCO": {
+    "chg": 1.25,
+    "p": 925.6,
+    "prev": 914.17
+   },
+   "HINDUNILVR": {
+    "chg": 0.49,
+    "p": 2177.6,
+    "prev": 2166.98
+   },
+   "ICICIBANK": {
+    "chg": -1.4,
+    "p": 1636.3,
+    "prev": 1659.53
+   },
+   "INDIGO": {
+    "chg": -2.24,
+    "p": 5582.0,
+    "prev": 5709.9
+   },
+   "INFY": {
+    "chg": 0.34,
+    "p": 1098.9,
+    "prev": 1095.18
+   },
+   "ITC": {
+    "chg": 0.2,
+    "p": 305.0,
+    "prev": 304.39
+   },
+   "JIOFIN": {
+    "chg": -0.51,
+    "p": 210.12,
+    "prev": 211.2
+   },
+   "JSWSTEEL": {
+    "chg": 0.99,
+    "p": 1325.4,
+    "prev": 1312.41
+   },
+   "KOTAKBANK": {
+    "chg": 0.38,
+    "p": 520.85,
+    "prev": 518.88
+   },
+   "LT": {
+    "chg": 0.81,
+    "p": 4324.8,
+    "prev": 4290.05
+   },
+   "M&M": {
+    "chg": -0.87,
+    "p": 3462.0,
+    "prev": 3492.38
+   },
+   "MARUTI": {
+    "chg": 0.51,
+    "p": 13576.0,
+    "prev": 13507.11
+   },
+   "MAXHEALTH": {
+    "chg": 1.41,
+    "p": 1142.9,
+    "prev": 1127.01
+   },
+   "NESTLEIND": {
+    "chg": 1.24,
+    "p": 1318.1,
+    "prev": 1301.96
+   },
+   "NTPC": {
+    "chg": 1.43,
+    "p": 322.55,
+    "prev": 318.0
+   },
+   "ONGC": {
+    "chg": 0.7,
+    "p": 217.0,
+    "prev": 215.49
+   },
+   "POWERGRID": {
+    "chg": -0.24,
+    "p": 266.4,
+    "prev": 267.04
+   },
+   "RELIANCE": {
+    "chg": 0.16,
+    "p": 1246.0,
+    "prev": 1244.01
+   },
+   "SBILIFE": {
+    "chg": -0.15,
+    "p": 1809.7,
+    "prev": 1812.42
+   },
+   "SBIN": {
+    "chg": 2.7,
+    "p": 1112.0,
+    "prev": 1082.77
+   },
+   "SHRIRAMFIN": {
+    "chg": 2.0,
+    "p": 889.0,
+    "prev": 871.57
+   },
+   "SUNPHARMA": {
+    "chg": 4.62,
+    "p": 2170.8,
+    "prev": 2074.94
+   },
+   "TATACONSUM": {
+    "chg": 1.5,
+    "p": 1166.2,
+    "prev": 1148.97
+   },
+   "TATASTEEL": {
+    "chg": 0.57,
+    "p": 163.04,
+    "prev": 162.12
+   },
+   "TCS": {
+    "chg": 1.8,
+    "p": 2540.0,
+    "prev": 2495.09
+   },
+   "TECHM": {
+    "chg": 3.15,
+    "p": 960.8,
+    "prev": 931.46
+   },
+   "TITAN": {
+    "chg": -0.68,
+    "p": 4662.6,
+    "prev": 4694.52
+   },
+   "TMPV": {
+    "chg": 1.22,
+    "p": 257.1,
+    "prev": 254.0
+   },
+   "TRENT": {
+    "chg": -0.78,
+    "p": 3195.9,
+    "prev": 3221.02
+   },
+   "ULTRACEMCO": {
+    "chg": 0.57,
+    "p": 12119.0,
+    "prev": 12050.31
+   }
+  },
+  "source": "INDmoney"
+ }
 }
