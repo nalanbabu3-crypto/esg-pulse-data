@@ -1,6 +1,6 @@
 {
- "version": 2,
- "bytes": 845252,
- "sha256": "8728455f47376270369de3aea3b302c1d3143527609922fbb9d634962e5e07bb",
- "notes": "Top 1000 companies, activity peer groups, real capex"
+ "version": 3,
+ "bytes": 859986,
+ "sha256": "9239f49aa2f4e1ef3f634b9da7dfbb5a7389a54c395643a77bbe0a1344349d27",
+ "notes": "Company logos, 713 of 1000"
 }
