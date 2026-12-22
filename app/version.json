@@ -1,6 +1,6 @@
 {
- "version": 3,
- "bytes": 859986,
- "sha256": "9239f49aa2f4e1ef3f634b9da7dfbb5a7389a54c395643a77bbe0a1344349d27",
- "notes": "Company logos, 713 of 1000"
+ "version": 4,
+ "bytes": 858512,
+ "sha256": "5bda37b2e4a8b787aa2614d1a48b925fc7032b849c6e000e4fa83b6971b8ffdb",
+ "notes": "Logos, and a sector-colour fix"
 }
