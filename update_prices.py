@@ -134,10 +134,20 @@ def check(quotes, index, symbols, old_date):
         bad.append(f"no usable quote for {len(missing)} symbol(s) "
                    f"(delisted, renamed, or typo?): {', '.join(missing[:8])}")
 
+    # Across a thousand symbols a handful will have stopped trading (delisted,
+    # merged, renamed), so their last Bhavcopy entry is old. Take the newest date
+    # as the trading day and tolerate a few stragglers rather than refusing the
+    # whole update; refuse only if a large share are behind, which would mean the
+    # feed itself is stale rather than a few names being dead.
     dates = {q["date"] for q in quotes.values()}
-    if len(dates) > 1:
-        bad.append(f"quotes span several dates: {sorted(dates)}")
     day = sorted(dates)[-1] if dates else None
+    behind = [s for s, q in quotes.items() if q["date"] != day]
+    if quotes and len(behind) > max(5, 0.02 * len(quotes)):
+        bad.append(f"{len(behind)} of {len(quotes)} symbols are not on {day}: "
+                   f"{', '.join(sorted(behind)[:8])}")
+    elif behind:
+        print(f"  note: {len(behind)} symbol(s) last traded before {day}, "
+              f"kept at their last close: {', '.join(sorted(behind))}")
 
     if day and index.get("date") and index["date"] != day:
         bad.append(f"index date {index['date']} != quote date {day}")
