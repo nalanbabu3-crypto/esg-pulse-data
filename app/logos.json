@@ -1,0 +1,3567 @@
+{
+ "360ONE": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.360.one/assets/icons/360-one-brand-logo-black.svg"
+ },
+ "3MINDIA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.3mindia.in/3m_theme_assets/themes/3MTheme/assets/images/unicorn/3M_Bookmark_Icon_180x180.png"
+ },
+ "63MOONS": {
+  "method": "header-img",
+  "px": 96,
+  "source": "https://www.63moons.com/assets/img/63Moons-logo.png"
+ },
+ "AARTIDRUGS": {
+  "method": "icon-link",
+  "px": 323,
+  "source": "https://www.aartidrugs.com/assets/images/favicon.png"
+ },
+ "AARTIPHARM": {
+  "method": "apple-touch-icon",
+  "px": 37,
+  "source": "https://www.aartipharmalabs.com/wp-content/uploads/2026/02/favicon.png"
+ },
+ "ABB": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://www.abb.co.in/favicon.ico"
+ },
+ "ABCAPITAL": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.adityabirlacapital.com/dist/ABCCorp/assets/images/favicon.ico"
+ },
+ "ABDL": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.abdindia.com/favicon.ico?favicon.2cww-1h131yw7.ico"
+ },
+ "ABFRL": {
+  "method": "apple-touch-icon",
+  "px": 49,
+  "source": "https://www.abfrl.com/wp-content/uploads/2023/12/Favicon.png"
+ },
+ "ABLBL": {
+  "method": "apple-touch-icon",
+  "px": 49,
+  "source": "https://www.ablbl.in/wp-content/uploads/2023/12/Favicon.png"
+ },
+ "ABREL": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.adityabirlarealestate.com/assets/images/logo.svg"
+ },
+ "ABSLAMC": {
+  "method": "header-img",
+  "px": 192,
+  "source": "https://mutualfund.adityabirlacapital.com/-/media/192x65.png?extension=webp&amp;extension=webp"
+ },
+ "ACC": {
+  "method": "header-img",
+  "px": 1080,
+  "source": "https://www.acclimited.com/-/media/Project/ACC-Limited/Common/icons/ACC-Footer-1.ashx"
+ },
+ "ACE": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.ace-cranes.com/public/front/images/favicon.ico"
+ },
+ "ACI": {
+  "method": "apple-touch-icon",
+  "px": 269,
+  "source": "https://www.archeanchemicals.com/wp-content/uploads/2026/08/archean-favicon-512-300x300.png"
+ },
+ "ACUTAAS": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.acutaas.com/favicon.ico"
+ },
+ "ADANIENT": {
+  "method": "header-img",
+  "px": 242,
+  "source": "https://www.adanienterprises.com/-/media/project/enterprisesv1/logo/adani-logo.svg"
+ },
+ "ADANIGREEN": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://www.adanigreenenergy.com/favicon.ico"
+ },
+ "ADANIPORTS": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://www.adaniports.com/favicon.ico"
+ },
+ "ADVENZYMES": {
+  "method": "apple-touch-icon",
+  "px": 164,
+  "source": "https://www.advancedenzymes.com/wp-content/uploads/2018/07/cropped-AE.icon_-180x180.png"
+ },
+ "AEGISLOG": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://aegisindia.com/wp-content/uploads/2026/11/cropped-aegis-fav-180x180.png"
+ },
+ "AEQUS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.aequs.com/wp-content/uploads/2025/06/cropped-Aequs-Lines-01-180x180.jpg"
+ },
+ "AETHER": {
+  "method": "icon-link",
+  "px": 64,
+  "source": "https://aether.co.in/wp-content/themes/aether/favicon.ico"
+ },
+ "AGI": {
+  "method": "apple-touch-icon",
+  "px": 150,
+  "source": "https://agigreenpac.com/wp-content/uploads/2021/10/AGI-Greenpak-Logo-Final.png"
+ },
+ "AHLUCONT": {
+  "method": "header-img",
+  "px": 216,
+  "source": "https://www.acilnet.com/wp-content/themes/acil/images/logo.png"
+ },
+ "AIIL": {
+  "method": "icon-link",
+  "px": 159,
+  "source": "https://www.authum.com/images/favicon.png"
+ },
+ "AJANTPHARM": {
+  "method": "icon-link",
+  "px": 40,
+  "source": "https://www.ajantapharma.com/assets/frontend/images/favicon.png"
+ },
+ "AJMERA": {
+  "method": "apple-touch-icon",
+  "px": 56,
+  "source": "https://ajmera.com/images/apple-touch-icon-57x57.png"
+ },
+ "AKUMS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.akums.in/wp-content/uploads/2024/10/cropped-cropped-favicon-1-180x180.png"
+ },
+ "ALIVUS": {
+  "method": "apple-touch-icon",
+  "px": 134,
+  "source": "https://alivus.b-cdn.net/wp-content/uploads/2025/01/cropped-fab_icon-180x180.png"
+ },
+ "ALKEM": {
+  "method": "header-img",
+  "px": 152,
+  "source": "https://www.alkemlabs.com/assets/images/logo.png"
+ },
+ "ALKYLAMINE": {
+  "method": "header-img",
+  "px": 175,
+  "source": "https://alkylamines.com/wp-content/themes/alkylamines/assets/images/logo.png"
+ },
+ "ALOKINDS": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.alokind.com/assets/img/favicon.ico"
+ },
+ "AMBER": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.ambergroupindia.com/wp-content/uploads/2025/02/cropped-Amber-Logo-Favicon-180x180.png"
+ },
+ "AMBUJACEM": {
+  "method": "header-img",
+  "px": 1146,
+  "source": "https://www.ambujacement.com/-/media/Project/AmbujaLimited/Common/Logo/Ambuja-Footer-1.ashx"
+ },
+ "ANANDRATHI": {
+  "method": "favicon",
+  "px": 128,
+  "source": "https://www.anandrathiwealth.in/favicon.ico"
+ },
+ "ANANTRAJ": {
+  "method": "header-img",
+  "px": 3154,
+  "source": "https://anantrajlimited.com/assets/footer-logo-1.png"
+ },
+ "ANGELONE": {
+  "method": "icon-link",
+  "px": 96,
+  "source": "https://www.angelone.in/favicon.ico?4c954757134ac408"
+ },
+ "ANTHEM": {
+  "method": "header-img",
+  "px": 1200,
+  "source": "https://anthembio.com/wp-content/uploads/2026/02/Anthem-1.webp"
+ },
+ "ANUP": {
+  "method": "apple-touch-icon",
+  "px": 300,
+  "source": "https://www.anupengg.com/wp-content/uploads/2018/05/logo_abuo-300x300.png"
+ },
+ "ANURAS": {
+  "method": "header-img",
+  "px": 234,
+  "source": "https://www.anupamrasayan.com/_next/static/media/center1.095444e1.svg"
+ },
+ "APARINDS": {
+  "method": "apple-touch-icon",
+  "px": 166,
+  "source": "https://apar.com/apple-touch-icon.png"
+ },
+ "APLAPOLLO": {
+  "method": "icon-link",
+  "px": 31,
+  "source": "https://aplapollo.com/favicon.ico?favicon.1ppm3opj3hoyt.ico"
+ },
+ "APLLTD": {
+  "method": "apple-touch-icon",
+  "px": 172,
+  "source": "https://alembicpharmaceuticals.com/apple-icon-180x180.png"
+ },
+ "APOLLO": {
+  "method": "header-img",
+  "px": 1412,
+  "source": "https://www.apollo-micro.com/assets/ams-logo.png"
+ },
+ "APOLLOHOSP": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.apollohospitals.com/themes/custom/apollo/assets/svg/apollo-logo.svg"
+ },
+ "APOLLOTYRE": {
+  "method": "header-img",
+  "px": 187,
+  "source": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/brand-identity/atl-logo_transparent_208x80_textonly.png"
+ },
+ "APTUS": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://www.aptusindia.com/wp-content/uploads/2022/01/aptus-india-favicon.png"
+ },
+ "ARE&M": {
+  "method": "icon-link",
+  "px": 31,
+  "source": "https://www.amararajaeandm.com/images/fav-icon.png"
+ },
+ "ARKADE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://arkade.in/wp-content/uploads/2026/12/cropped-Untitled-Design-1-180x180.jpg"
+ },
+ "ARTEMISMED": {
+  "method": "header-img",
+  "px": 247,
+  "source": "https://www.artemishospitals.com/newhtml/images/logo/artemis-logo1.png"
+ },
+ "ARVIND": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.arvind.com/themes/custom/arvind_custom/favicon.ico"
+ },
+ "ARVINDFASN": {
+  "method": "header-img",
+  "px": 132,
+  "source": "https://www.arvindfashions.com/wp-content/uploads/2023/01/arrow-new-logo.jpg"
+ },
+ "ARVSMART": {
+  "method": "header-img",
+  "px": 194,
+  "source": "https://www.arvindsmartspaces.com/wp-content/uploads/2022/08/arvind-logo.png"
+ },
+ "ASAHIINDIA": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://www.aisglass.com/wp-content/uploads/2020/06/favicon.png"
+ },
+ "ASHAPURMIN": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://www.ashapura.com/images/webclip.jpg"
+ },
+ "ASHIANA": {
+  "method": "header-img",
+  "px": 198,
+  "source": "https://www.ashianahousing.com/assets/images/logo.jpg"
+ },
+ "ASHOKA": {
+  "method": "header-img",
+  "px": 398,
+  "source": "https://www.ashokabuildcon.com/images/ashoka-buildcon-limited-logo.png"
+ },
+ "ASHOKLEY": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.ashokleyland.com/pwa/img/FE/favicon.ico"
+ },
+ "ASKAUTOLTD": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://askbrake.com/wp-content/uploads/2022/08/cropped-cropped-ASK-LOGO-1-180x180.png"
+ },
+ "ASTERDM": {
+  "method": "header-img",
+  "px": 240,
+  "source": "https://www.asterqualitycare.com/storage/cms/brands/01KWBQ4K0RDJ6HJKMG3688AP3Z.svg"
+ },
+ "ASTRAMICRO": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://astramwp.com/wp-content/uploads/2023/04/cropped-Frame-1-180x180.png"
+ },
+ "ASTRAZEN": {
+  "method": "apple-touch-icon",
+  "px": 57,
+  "source": "https://www.astrazeneca.com/etc/designs/az/img/favicons/icon-apple-touch-icon.png"
+ },
+ "ATGL": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.adanigas.com/Images/AdaniGas/favicon-32x32.png"
+ },
+ "AUBANK": {
+  "method": "apple-touch-icon",
+  "px": 926,
+  "source": "https://www.au.bank.in/favicon.ico"
+ },
+ "AURIONPRO": {
+  "method": "apple-touch-icon",
+  "px": 174,
+  "source": "https://www.aurionpro.com/wp-content/uploads/2026/04/cropped-site-icon-180x180.png"
+ },
+ "AUROPHARMA": {
+  "method": "header-img",
+  "px": 3086,
+  "source": "https://www.aurobindo.com/images/logo.webp"
+ },
+ "AVALON": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://www.avalontec.com/wp-content/uploads/2021/11/avalon-logo.png"
+ },
+ "AVANTIFEED": {
+  "method": "apple-touch-icon",
+  "px": 237,
+  "source": "https://avantifeeds.com/v2/wp-content/uploads/2021/05/Favicon_avanti.svg"
+ },
+ "AVL": {
+  "method": "icon-link",
+  "px": 225,
+  "source": "https://adityavision.in/images/Logo/aditya.jpg#joomlaImage://local-images/Logo/aditya.jpg?width=225&height=225"
+ },
+ "AWFIS": {
+  "method": "header-img",
+  "px": 95,
+  "source": "https://www.awfis.com/images/logo_black.png"
+ },
+ "AWL": {
+  "method": "header-img",
+  "px": 174,
+  "source": "https://www.awl.in/wp-content/uploads/2025/05/AWL_Agri_Business_Logo_COLOUR_RGB-2.png"
+ },
+ "AXISCADES": {
+  "method": "apple-touch-icon",
+  "px": 45,
+  "source": "https://www.axiscades.com/wp-content/uploads/2025/10/fav-1.png"
+ },
+ "AZAD": {
+  "method": "apple-touch-icon",
+  "px": 179,
+  "source": "https://azad.in/wp-content/uploads/2025/10/cropped-azad_favicon-180x180.png"
+ },
+ "BAJAJCON": {
+  "method": "header-img",
+  "px": 275,
+  "source": "https://bajajconsumercare.com/assets/images/logo3.png"
+ },
+ "BAJAJELEC": {
+  "method": "apple-touch-icon",
+  "px": 71,
+  "source": "https://www.bajajelectricals.com/cdn/shop/files/favicon-icon.jpg?crop=center&height=180&v=1719477569&width=180"
+ },
+ "BAJAJHFL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.bajajhousingfinance.in/documents/37350/13113820/favicon/c503a26b-ae00-cd64-f325-a8c00ce71ff9"
+ },
+ "BAJFINANCE": {
+  "method": "header-img",
+  "px": 126,
+  "source": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/OG-thumbnail?scl=1&amp;fmt=png-alpha"
+ },
+ "BALAMINES": {
+  "method": "header-img",
+  "px": 187,
+  "source": "https://www.balajiamines.com/wp-content/uploads/2015/10/balaji_logo.png"
+ },
+ "BALKRISIND": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.bkt-tires.com/wp-content/themes/wsk-theme/favicon/apple-icon-180x180.png"
+ },
+ "BALMLAWRIE": {
+  "method": "header-img",
+  "px": 157,
+  "source": "https://www.balmerlawrie.com/main/images/bl-small.png"
+ },
+ "BALUFORGE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://cdn.prod.website-files.com/699c482821a0275a4b7c253a/6aa14cd19a7f952aa62f07f3_69cd07043036ef868de548e2_fav.png"
+ },
+ "BANCOINDIA": {
+  "method": "apple-touch-icon",
+  "px": 139,
+  "source": "https://bancoindia.com/wp-content/themes/banco/assets/images/apple-touch-icon.png"
+ },
+ "BANDHANBNK": {
+  "method": "header-img",
+  "px": 281,
+  "source": "https://www.bandhan.bank.in/sites/default/files/2026-08/BBL-logo.png"
+ },
+ "BANKBARODA": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://bankofbaroda.bank.in/-/media/project/bob/shared/favicon/favicon.png"
+ },
+ "BANSALWIRE": {
+  "method": "apple-touch-icon",
+  "px": 241,
+  "source": "https://bansalwire.com/wp-content/uploads/2024/03/Bansal-Wire-Logo-300x300.png"
+ },
+ "BBL": {
+  "method": "apple-touch-icon",
+  "px": 168,
+  "source": "https://www.bharatbijlee.com/wp-content/themes/BBL%20Themes/assets/images/favicons/apple-icon-180x180.png"
+ },
+ "BBOX": {
+  "method": "icon-link",
+  "px": 30,
+  "source": "https://bbnscdn.azureedge.net/cms/images/home/favicon.png"
+ },
+ "BECTORFOOD": {
+  "method": "header-img",
+  "px": 280,
+  "source": "https://www.bectorfoods.com/content/images/logo.jpg"
+ },
+ "BELRISE": {
+  "method": "header-img",
+  "px": 1863,
+  "source": "https://belriseindustries.com/assets/site/images/bellogo.png"
+ },
+ "BEML": {
+  "method": "apple-touch-icon",
+  "px": 60,
+  "source": "https://www.bemlindia.in/wp-content/uploads/2025/02/FAV_icon-150x150-1.png"
+ },
+ "BERGEPAINT": {
+  "method": "header-img",
+  "px": 220,
+  "source": "https://images.bergerpaints.com/2026-07/navbigimg.png?VersionId=jbBE.iAnHKpQw5ypzcktJBl6zRtG8MuY&amp;format=webp&amp;width=640&amp;quality=75"
+ },
+ "BFUTILITIE": {
+  "method": "apple-touch-icon",
+  "px": 47,
+  "source": "https://bfutilities.com/assets/img/apple-touch-icon.png"
+ },
+ "BHAGCHEM": {
+  "method": "apple-touch-icon",
+  "px": 60,
+  "source": "https://www.bhagirad.com/wp-content/uploads/2026/02/fav60.png"
+ },
+ "BHARATFORG": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.bharatforge.com/favicon.ico"
+ },
+ "BHARATRAS": {
+  "method": "icon-link",
+  "px": 135,
+  "source": "https://www.bharatgroup.co.in/images/icon.png"
+ },
+ "BHARTIARTL": {
+  "method": "apple-touch-icon",
+  "px": 31,
+  "source": "https://assets.airtel.in/static-assets/new-home/img/favicon.ico"
+ },
+ "BHARTIHEXA": {
+  "method": "header-img",
+  "px": 240,
+  "source": "https://assets.airtel.in/static-assets/airtel-5g/img/svg/logo_icon.svg"
+ },
+ "BHEL": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.bhel.com/sites/default/files/favicon-32x32.png"
+ },
+ "BIKAJI": {
+  "method": "header-img",
+  "px": 134,
+  "source": "https://www.bikaji.com/pub/media/logo1.png"
+ },
+ "BIRLACORPN": {
+  "method": "header-img",
+  "px": 175,
+  "source": "https://birlacorporation.com/images/birla-logo.jpg"
+ },
+ "BLACKBUCK": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://s3.ap-south-1.amazonaws.com/blackbuck.com/images/webclip.svg"
+ },
+ "BLS": {
+  "method": "header-img",
+  "px": 823,
+  "source": "https://blsinternational.com//assets/images/bls-logo.png"
+ },
+ "BLUEJET": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://bluejethealthcare.com/wp-content/uploads/2023/03/cropped-Frame-11-180x180.png"
+ },
+ "BLUESTARCO": {
+  "method": "header-img",
+  "px": 399,
+  "source": "https://resources.bluestarindia.com/Blue_Star_Built_on_Trust_Normal_1_fbb4a9bbbc.png"
+ },
+ "BOMDYEING": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.bombaydyeing.com/favicon.ico"
+ },
+ "BOROLTD": {
+  "method": "header-img",
+  "px": 230,
+  "source": "https://www.borosil.com/site/assets/files/1052/borosil_div_logo.jpg"
+ },
+ "BOSCHLTD": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.bosch.in/media/tech/tech_images/apple-touch-icon.png"
+ },
+ "BRIGADE": {
+  "method": "header-img",
+  "px": 254,
+  "source": "https://d1di04ifehjy6m.cloudfront.net/media/filer_public/8f/24/8f248f87-e2ef-46f8-952b-ff2a3b2fdf9e/89x102_-_full_logo.svg"
+ },
+ "BRITANNIA": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.britannia.co.in/images/logo.svg"
+ },
+ "BSE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.bseindia.com/apple-touch-icon.png"
+ },
+ "BSOFT": {
+  "method": "header-img",
+  "px": 603,
+  "source": "https://www.birlasoft.com/themes/custom/birlasoft/images/birlasoft.webp"
+ },
+ "CAMLINFINE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.camlinfs.com/wp-content/uploads/2024/04/cropped-logo-corporate-1-180x180.png"
+ },
+ "CANBK": {
+  "method": "apple-touch-icon",
+  "px": 452,
+  "source": "https://www.canarabank.bank.in/documents/20126/33915/fevicon.png/666e26af-cafc-b26d-eb4b-a33d3417c5ba"
+ },
+ "CANFINHOME": {
+  "method": "header-img",
+  "px": 180,
+  "source": "https://www.canfinhomes.com/assets/images/Canfin_Color_logo.jpg"
+ },
+ "CANHLIFE": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.canarahsbclife.com/content/dam/chli/homepage/image/canara-hsbc-life-insurance-logo.svg"
+ },
+ "CAPILLARY": {
+  "method": "header-img",
+  "px": 2560,
+  "source": "https://www.capillarytech.com/wp-content/uploads/2024/06/Loyalty_Logo_Reversed-scaled.webp"
+ },
+ "CAPLIPOINT": {
+  "method": "header-img",
+  "px": 200,
+  "source": "https://www.caplinpoint.net/wp-content/uploads/2021/11/CS-Logo.png"
+ },
+ "CARBORUNIV": {
+  "method": "header-img",
+  "px": 99,
+  "source": "https://www.cumi-murugappa.com/wp-content/themes/CUMI/images/murugappa-logo.png"
+ },
+ "CARERATING": {
+  "method": "header-img",
+  "px": 250,
+  "source": "https://www.careratings.com/assets/images/care-edge-logo.svg"
+ },
+ "CARTRADE": {
+  "method": "header-img",
+  "px": 243,
+  "source": "https://www.cartradetech.com/images/olx-logo.jpg"
+ },
+ "CASTROLIND": {
+  "method": "apple-touch-icon",
+  "px": 228,
+  "source": "https://www.castrol.com/apps/settings/wcm/designs/refresh/castrol/images/reignite/favicon.svg"
+ },
+ "CCL": {
+  "method": "header-img",
+  "px": 121,
+  "source": "https://www.cclproducts.com/wp-content/themes/twentytwentyone/assets/images/Logo.png"
+ },
+ "CDSL": {
+  "method": "header-img",
+  "px": 267,
+  "source": "https://www.cdslindia.com/IncludesNew/images/Home/group-compani-logo-1.png"
+ },
+ "CEATLTD": {
+  "method": "header-img",
+  "px": 254,
+  "source": "https://www.ceat.com/content/dam/ceat/ceat-revemp/icons/h-home-logo.svg"
+ },
+ "CEIGALL": {
+  "method": "apple-touch-icon",
+  "px": 98,
+  "source": "https://ceigall.com/wp-content/uploads/2024/12/favicon.png"
+ },
+ "CELLO": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://corporate.celloworld.com/wp-content/themes/corporate_celloworld/images/favicon.ico"
+ },
+ "CEMPRO": {
+  "method": "header-img",
+  "px": 230,
+  "source": "https://www.cemindia.co.in/wp-content/themes/itd/images/logo_stable.jpg"
+ },
+ "CENTRALBK": {
+  "method": "header-img",
+  "px": 252,
+  "source": "https://www.centralbank.bank.in/sites/default/files/cbi-logo.jpg"
+ },
+ "CENTURYPLY": {
+  "method": "icon-link",
+  "px": 51,
+  "source": "https://www.centuryply.com/favicon.ico"
+ },
+ "CERA": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.cera-india.com/sites/default/files/2021-08/Cera_logo_for_Our_Brands.svg"
+ },
+ "CESC": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.cesc.co.in/favicon.ico?favicon.16ziqhj4g0lhi.ico"
+ },
+ "CGCL": {
+  "method": "apple-touch-icon",
+  "px": 1080,
+  "source": "https://www.capriloans.in/favicon.webp"
+ },
+ "CGPOWER": {
+  "method": "apple-touch-icon",
+  "px": 94,
+  "source": "https://www.cgglobal.com/Fav-png-circle.png"
+ },
+ "CHALET": {
+  "method": "apple-touch-icon",
+  "px": 37,
+  "source": "https://www.chalethotels.com/wordpress/wp-content/uploads/2021/08/favicon.png"
+ },
+ "CHEMPLASTS": {
+  "method": "header-img",
+  "px": 94,
+  "source": "https://www.chemplastsanmar.com/images/sanmar-logo.jpg"
+ },
+ "CHOICEIN": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://choiceindia.com:443/_next/static/media/logo-v-2.0_-gu-gcoo00g.svg"
+ },
+ "CHOLAFIN": {
+  "method": "apple-touch-icon",
+  "px": 57,
+  "source": "https://www.cholamandalam.com/apple-touch-icon.png"
+ },
+ "CHOLAHLDNG": {
+  "method": "header-img",
+  "px": 999,
+  "source": "https://www.cholafhl.com/images/cholafhl_logo.jpg"
+ },
+ "CIEINDIA": {
+  "method": "apple-touch-icon",
+  "px": 535,
+  "source": "https://www.cie-india.com/cie-logo.png"
+ },
+ "CLEAN": {
+  "method": "apple-touch-icon",
+  "px": 438,
+  "source": "https://cleanscience.co.in/wp-content/uploads/2023/07/Logo.jpg"
+ },
+ "CMSINFO": {
+  "method": "icon-link",
+  "px": 133,
+  "source": "https://www.cms.com/assets/templates/img/favicon.webp"
+ },
+ "COALINDIA": {
+  "method": "apple-touch-icon",
+  "px": 1208,
+  "source": "https://www.coalindia.in/static/images/apple-touch-icon.eb21df3a651c.png"
+ },
+ "COCHINSHIP": {
+  "method": "favicon",
+  "px": 64,
+  "source": "https://cochinshipyard.in/favicon.ico"
+ },
+ "COFORGE": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://logo-s3.s3.us-east-1.amazonaws.com/Chameleon/homepage/Plus-icon.svg"
+ },
+ "COHANCE": {
+  "method": "apple-touch-icon",
+  "px": 61,
+  "source": "https://www.cohance.com/wp-content/uploads/2025/05/favicon.png"
+ },
+ "CONCORDBIO": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://concordbiotech.com/wp-content/uploads/2025/01/favicon.png"
+ },
+ "CORONA": {
+  "method": "apple-touch-icon",
+  "px": 100,
+  "source": "https://www.coronaremedies.com/wp-content/uploads/2022/05/new-logo-google.png"
+ },
+ "CRAMC": {
+  "method": "apple-touch-icon",
+  "px": 1551,
+  "source": "https://www.canararobeco.com/wp-content/uploads/2026/09/Favicon-Dark-logo.png"
+ },
+ "CREDITACC": {
+  "method": "header-img",
+  "px": 519,
+  "source": "https://www.creditaccessgrameen.in/wp-content/themes/creditaccessgrameen/assets//images/logo.png"
+ },
+ "CRISIL": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.crisil.com/content/dam/crisil/crisil-homepage-logo/32-x-32.png"
+ },
+ "CRIZAC": {
+  "method": "icon-link",
+  "px": 540,
+  "source": "https://www.crizac.com/assets/img/user/favicon_crizac_lgo.png"
+ },
+ "CROMPTON": {
+  "method": "header-img",
+  "px": 144,
+  "source": "https://www.crompton.com/taprlogo.gif"
+ },
+ "CSBBANK": {
+  "method": "header-img",
+  "px": 227,
+  "source": "https://www.csb.bank.in/themes/custom/csb/images/CSB_Website_Logo_New.jpg"
+ },
+ "CUMMINSIND": {
+  "method": "icon-link",
+  "px": 30,
+  "source": "https://www.cummins.com/themes/custom/cummins/favicon.ico"
+ },
+ "CUPID": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://i0.wp.com/www.cupidlimited.com/wp-content/uploads/2025/09/Cupid-Icon.png?fit=180%2C180&#038;ssl=1"
+ },
+ "CYIENTDLM": {
+  "method": "header-img",
+  "px": 707,
+  "source": "https://www.cyientdlm.com/images/CyientDLM.png?width=715&amp;height=406&amp;name=CyientDLM.png"
+ },
+ "DABUR": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.dabur.com/static/images/apple-touch-icon.png"
+ },
+ "DATAMATICS": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.datamatics.com/hubfs/Website_logo-2020/TruBot-3.svg"
+ },
+ "DATAPATTNS": {
+  "method": "header-img",
+  "px": 221,
+  "source": "https://www.datapatternsindia.com/images/logo.png"
+ },
+ "DBCORP": {
+  "method": "header-img",
+  "px": 243,
+  "source": "https://www.dbcorpltd.com/img/dainik-logo.png"
+ },
+ "DBL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://dilipbuildcon.com/wp-content/uploads/2023/09/cropped-cropped-DBL_logo-V2-1-1-180x180.png"
+ },
+ "DCAL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.imdcal.com/templates/yootheme_dcal/apple-touch-icon.png"
+ },
+ "DCBBANK": {
+  "method": "header-img",
+  "px": 1200,
+  "source": "https://www.dcb.bank.in/images/dcb-social.webp"
+ },
+ "DCMSHRIRAM": {
+  "method": "apple-touch-icon",
+  "px": 166,
+  "source": "https://www.dcmshriram.com/images/favicon/apple-icon-180x180.png"
+ },
+ "DEEPAKNTR": {
+  "method": "header-img",
+  "px": 600,
+  "source": "https://deepak-website-prd.s3.ap-south-1.amazonaws.com/wp-content/uploads/2023/09/deepak-group-logo.png"
+ },
+ "DEEPINDS": {
+  "method": "header-img",
+  "px": 86,
+  "source": "https://www.deepindustries.com/images/logo-round.png"
+ },
+ "DELHIVERY": {
+  "method": "icon-link",
+  "px": 128,
+  "source": "https://www.delhivery.com/favicon.png"
+ },
+ "DEVYANI": {
+  "method": "icon-link",
+  "px": 45,
+  "source": "https://dil-rjcorp.com/wp-content/themes/devyani/assets/images/dil-rjcorp-icon.png"
+ },
+ "DHANUKA": {
+  "method": "header-img",
+  "px": 134,
+  "source": "https://www.dhanuka.com/assets/imgs/dhanukalogo.png"
+ },
+ "DIACABS": {
+  "method": "apple-touch-icon",
+  "px": 170,
+  "source": "https://dicabs.com/wp-content/uploads/2026/03/cropped-favicon-180x180.png"
+ },
+ "DIVISLAB": {
+  "method": "apple-touch-icon",
+  "px": 200,
+  "source": "https://www.divislabs.com/wp-content/uploads/2025/07/Divis-Logo.svg"
+ },
+ "DIXON": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://www.dixoninfo.com/favicon.ico"
+ },
+ "DLF": {
+  "method": "header-img",
+  "px": 860,
+  "source": "https://www.dlf.in/images/DLF_Logo@300x-8.png"
+ },
+ "DODLA": {
+  "method": "apple-touch-icon",
+  "px": 500,
+  "source": "https://dodladairy.com/wp-content/uploads/2023/10/logo.png"
+ },
+ "DOMS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://domsindia.com/wp-content/uploads/2023/08/cropped-fevcon-180x180.png"
+ },
+ "DPABHUSHAN": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.dpjewellers.com/favicon.ico?favicon.01sf5h5fbd-94.ico"
+ },
+ "DRREDDY": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.drreddys.com/favicon.ico"
+ },
+ "DYNAMATECH": {
+  "method": "icon-link",
+  "px": 346,
+  "source": "https://www.dynamatics.com/assets/images/logo-stick.png"
+ },
+ "EASEMYTRIP": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://www.easemytrip.com/easemytrip-fav.svg"
+ },
+ "ECLERX": {
+  "method": "apple-touch-icon",
+  "px": 89,
+  "source": "https://cdn-ilfbigk.nitrocdn.com/ZQEhZVkobfBzKqVoOfmTlTmFZdbpbNKY/assets/images/optimized/rev-dfb3115/eclerx.com/wp-content/uploads/2025/09/e-Logo-97x97-1.png"
+ },
+ "EFCIL": {
+  "method": "apple-touch-icon",
+  "px": 200,
+  "source": "https://efclimited.in/wp-content/uploads/2024/08/Fevicon-icon.png"
+ },
+ "EIDPARRY": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://eidparry.com/wp-content/assets/2023/07/cropped-parrys-logo-1-180x180.jpg"
+ },
+ "EIEL": {
+  "method": "apple-touch-icon",
+  "px": 154,
+  "source": "https://static.wixstatic.com/media/2514a1_5ea2c635a2b540c894f2329cf29a6c2d%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/2514a1_5ea2c635a2b540c894f2329cf29a6c2d%7Emv2.png"
+ },
+ "ELECTCAST": {
+  "method": "icon-link",
+  "px": 36,
+  "source": "https://www.electrosteel.com/images/favicon.png"
+ },
+ "ELGIEQUIP": {
+  "method": "apple-touch-icon",
+  "px": 64,
+  "source": "https://www.elgi.com/in/wp-content/uploads/2019/10/ELGi-favicon.jpg"
+ },
+ "ELLEN": {
+  "method": "header-img",
+  "px": 680,
+  "source": "https://ellenbarrie.com/wp-content/uploads/2025/02/Result.webp"
+ },
+ "EMAMILTD": {
+  "method": "apple-touch-icon",
+  "px": 48,
+  "source": "https://www.emamiltd.in/wp-content/uploads/2026/12/10230255/favicon.png"
+ },
+ "EMBDL": {
+  "method": "apple-touch-icon",
+  "px": 158,
+  "source": "https://embassyindia.com/wp-content/uploads/2026/01/cropped-favicon-180x180.png"
+ },
+ "EMIL": {
+  "method": "icon-link",
+  "px": 26,
+  "source": "https://www.electronicsmartindia.com/img/favicon.png"
+ },
+ "EMSLIMITED": {
+  "method": "header-img",
+  "px": 191,
+  "source": "https://ems.co.in/home/images/logo.png"
+ },
+ "EMUDHRA": {
+  "method": "icon-link",
+  "px": 101,
+  "source": "https://emudhra.com/images/favicon.png"
+ },
+ "ENDURANCE": {
+  "method": "header-img",
+  "px": 162,
+  "source": "https://www.endurancegroup.com/wp-content/uploads/2022/11/logo.png"
+ },
+ "ENTERO": {
+  "method": "header-img",
+  "px": 240,
+  "source": "https://www.enterohealthcare.com/images/logo.png"
+ },
+ "EPACK": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://epackdurable.com/wp-content/uploads/2025/07/cropped-android-chrome-512x512-1-180x180.png"
+ },
+ "EQUITASBNK": {
+  "method": "icon-link",
+  "px": 192,
+  "source": "https://equitas.bank.in/strapi-dev/uploads/favicon_46c37d5b6c.png"
+ },
+ "ERIS": {
+  "method": "icon-link",
+  "px": 509,
+  "source": "https://www.eris.co.in/assets/eris_favicon-DX0HzUP1.png"
+ },
+ "ESABINDIA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://esabindia.com/themes/EsabDefault/images/favicon/apple-touch-icon.png"
+ },
+ "ESCORTS": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.escortskubota.com/favicon.ico"
+ },
+ "ETERNAL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.eternal.com/apple-touch-icon.png"
+ },
+ "ETHOSLTD": {
+  "method": "icon-link",
+  "px": 23,
+  "source": "https://cdn-media.ethoswatches.com/media/favicon/stores/1/favicon-32x32.png"
+ },
+ "EXIDEIND": {
+  "method": "header-img",
+  "px": 94,
+  "source": "https://docs.exideindustries.com/images/exide-care-logo2.png"
+ },
+ "FACT": {
+  "method": "header-img",
+  "px": 207,
+  "source": "https://fact.co.in/images/logo.png"
+ },
+ "FCL": {
+  "method": "apple-touch-icon",
+  "px": 512,
+  "source": "https://cdn-eabjc.nitrocdn.com/rCdgrlUBjjGUfYxigisYPvtYXUkMZGiN/assets/images/optimized/rev-bdb3242/fineotex.com/wp-content/uploads/2023/11/fav.png"
+ },
+ "FDC": {
+  "method": "icon-link",
+  "px": 120,
+  "source": "https://www.fdcindia.com/images/favicon.png"
+ },
+ "FIEMIND": {
+  "method": "header-img",
+  "px": 248,
+  "source": "https://www.fiemindustries.com/images/logo.svg"
+ },
+ "FINCABLES": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.finolex.com/images/Finolex_logo_header.svg"
+ },
+ "FINEORG": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.fineorganics.com/wp-content/uploads/2023/05/cropped-Leafmark-180x180.jpg"
+ },
+ "FINPIPE": {
+  "method": "header-img",
+  "px": 278,
+  "source": "https://www.finolexpipes.com/site/templates/assets/images/homepage/finolex-logo.webp"
+ },
+ "FIRSTCRY": {
+  "method": "header-img",
+  "px": 113,
+  "source": "https://cdn.fcglcdn.com/brainbees/images/n/fc_logo.png"
+ },
+ "FISCHER": {
+  "method": "apple-touch-icon",
+  "px": 531,
+  "source": "https://fischermv.com/wp-content/uploads/2024/04/1-1536x1536.png"
+ },
+ "FLAIR": {
+  "method": "header-img",
+  "px": 199,
+  "source": "https://www.flairworld.in/images/logo.webp"
+ },
+ "FLUOROCHEM": {
+  "method": "header-img",
+  "px": 147,
+  "source": "https://gfl.co.in/assets/images/new_logo.png"
+ },
+ "FORCEMOT": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.forcemotors.com/wp-content/uploads/2025/02/cropped-favicon-180x180.png"
+ },
+ "FORTIS": {
+  "method": "header-img",
+  "px": 254,
+  "source": "https://www.fortishealthcare.com/themes/custom/fortis/logo.png"
+ },
+ "FSL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://cdn.prod.website-files.com/6a229f2468ade1fcdeba3c6b/6a22a4152e2acfbd6df8e3eb_favicon-252.png"
+ },
+ "GABRIEL": {
+  "method": "apple-touch-icon",
+  "px": 172,
+  "source": "https://www.anandgroupindia.com/wp-content/uploads/fbrfg/apple-touch-icon.png"
+ },
+ "GAEL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.ambujagroup.com/assets/img/favicon/apple-touch-icon.webp"
+ },
+ "GALAXYSURF": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://galaxysurfactants.com/favicon.ico"
+ },
+ "GALLANTT": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://gallantt.com/assets/home/gallantt-group-of-industries.svg"
+ },
+ "GANESHHOU": {
+  "method": "icon-link",
+  "px": 30,
+  "source": "https://ganeshhousing.com/assets/images/favicon.png"
+ },
+ "GARFIBRES": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.garwarefibres.com/themes/custom/garware/app/images/garware_logo.svg"
+ },
+ "GATEWAY": {
+  "method": "header-img",
+  "px": 176,
+  "source": "https://www.gatewaydistriparks.com/images/logo.png"
+ },
+ "GENUSPOWER": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://genuspower.com/wp-content/uploads/2022/07/genus-favicon.png"
+ },
+ "GICRE": {
+  "method": "header-img",
+  "px": 337,
+  "source": "https://www.gicre.in/templates/gic/images/gic-logo-new-2.png"
+ },
+ "GILLETTE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://in.pg.com/assets/favicons/apple-touch-icon.png"
+ },
+ "GLAND": {
+  "method": "header-img",
+  "px": 713,
+  "source": "https://glandpharma.com/images/header_logo.webp"
+ },
+ "GLAXO": {
+  "method": "apple-touch-icon",
+  "px": 152,
+  "source": "https://india-pharma.gsk.com:443/nuxtassets/img/favicons/apple-touch-icon-152x152.png"
+ },
+ "GLENMARK": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://glenmarkpharma.com/wp-content/uploads/2025/09/cropped-favicon-180x180.jpg"
+ },
+ "GLOBUSSPR": {
+  "method": "header-img",
+  "px": 137,
+  "source": "https://www.globusspirits.com/images/logo_top.png"
+ },
+ "GMRAIRPORT": {
+  "method": "icon-link",
+  "px": 42,
+  "source": "https://www.gmraero.com/favicon.ico"
+ },
+ "GMRP&UI": {
+  "method": "icon-link",
+  "px": 42,
+  "source": "https://www.gmrpowerurbaninfra.com/favicon.ico"
+ },
+ "GODFRYPHLP": {
+  "method": "header-img",
+  "px": 106,
+  "source": "https://www.godfreyphillips.co.in/public/frontend/images/gpi-logo.png"
+ },
+ "GODREJAGRO": {
+  "method": "icon-link",
+  "px": 384,
+  "source": "https://www.godrejagrovet.com/_next/static/media/favicon.13h5nsdoi9xyc.png"
+ },
+ "GODREJCP": {
+  "method": "icon-link",
+  "px": 384,
+  "source": "https://www.godrejcp.com/_next/static/media/favicon.13h5nsdoi9xyc.png"
+ },
+ "GODREJIND": {
+  "method": "icon-link",
+  "px": 384,
+  "source": "https://www.godrejindustries.com/_next/static/media/favicon.13h5nsdoi9xyc.png"
+ },
+ "GODREJPROP": {
+  "method": "apple-touch-icon",
+  "px": 174,
+  "source": "https://www.godrejproperties.com/new-favicon/favicon-icon-180x180-v6.png"
+ },
+ "GOKEX": {
+  "method": "apple-touch-icon",
+  "px": 38,
+  "source": "https://www.gokaldasexports.com/img/logo-second-2.png"
+ },
+ "GOODLUCK": {
+  "method": "header-img",
+  "px": 237,
+  "source": "https://www.goodluckindia.com/assets/img/logo/logo-white.png"
+ },
+ "GOPAL": {
+  "method": "header-img",
+  "px": 4505,
+  "source": "https://www.gopalnamkeen.com/front/assets/images/logo.png"
+ },
+ "GPPL": {
+  "method": "apple-touch-icon",
+  "px": 124,
+  "source": "https://www.apmterminals.com/favicons/apple-touch-icon.png"
+ },
+ "GRANULES": {
+  "method": "apple-touch-icon",
+  "px": 1605,
+  "source": "https://www.granulesindia.com/assets/logo.png"
+ },
+ "GRASIM": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.grasim.com/images/favicon/apple-icon-180x180.png"
+ },
+ "GREAVESCOT": {
+  "method": "apple-touch-icon",
+  "px": 146,
+  "source": "https://greavescotton.com/wp-content/uploads/2023/05/cropped-site-favicon-180x180.png"
+ },
+ "GREENLAM": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.greenlamindustries.com/wp-content/uploads/2026/02/cropped-logo-180x180.jpg"
+ },
+ "GREENPANEL": {
+  "method": "icon-link",
+  "px": 76,
+  "source": "https://www.greenpanel.com/images/favicon.png"
+ },
+ "GREENPLY": {
+  "method": "header-img",
+  "px": 228,
+  "source": "https://www.greenply.com/assets/images/logo.svg"
+ },
+ "GRINFRA": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://www.grinfra.com/wp-content/uploads/2023/07/favicon.png"
+ },
+ "GRSE": {
+  "method": "apple-touch-icon",
+  "px": 110,
+  "source": "https://grse.in/i0.wp.com/grse.in/wp-content/uploads/2022/04/logo-newb875.png?fit=124%2C105&amp;ssl=1"
+ },
+ "GRWRHITECH": {
+  "method": "icon-link",
+  "px": 54,
+  "source": "https://www.garwarehitechfilms.com/front_assets/home/image/favicon.png"
+ },
+ "GSFC": {
+  "method": "header-img",
+  "px": 61,
+  "source": "https://www.gsfclimited.com/Content/images/logo-1-new.png"
+ },
+ "GUFICBIO": {
+  "method": "icon-link",
+  "px": 246,
+  "source": "https://www.gufic.com/images/logo.png"
+ },
+ "GUJALKALI": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://gacl.com/wp-content/uploads/2023/12/cropped-GACL-SIte-logo-final-180x180.png"
+ },
+ "GUJTHEM": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.gtbl.in/pwa/icons/icon-180-180.png"
+ },
+ "GULFOILLUB": {
+  "method": "header-img",
+  "px": 2884,
+  "source": "https://assets.gulfoilltd.com/gulfindia/files/Gulf_Logo.png?VersionId=BDJ6L1YpteaZuq6hTAuqVwpM2J5Rk448"
+ },
+ "GVT&D": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.gevernova.com/themes/custom/ge_vernova_unified/favicon.ico"
+ },
+ "HAL": {
+  "method": "icon-link",
+  "px": 174,
+  "source": "https://www.hal-india.co.in/assets/images/favicon.png"
+ },
+ "HAPPSTMNDS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.happiestminds.com/wp-content/uploads/2025/11/cropped-favicon-Happiest-Minds-180x180.png"
+ },
+ "HARSHA": {
+  "method": "header-img",
+  "px": 2921,
+  "source": "https://www.harshaengineers.com/images/Harsha_logo.png"
+ },
+ "HATSUN": {
+  "method": "header-img",
+  "px": 480,
+  "source": "https://www.hap.in/images/hap-logo.png"
+ },
+ "HAVELLS": {
+  "method": "icon-link",
+  "px": 25,
+  "source": "https://havells.com/media/favicon/stores/1/favicon.png"
+ },
+ "HCC": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://hccindia.com/uploads//favicon.ico"
+ },
+ "HCG": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.hcghospitals.com/themes/custom/hcg/images/hcg-group-logo.svg"
+ },
+ "HCLTECH": {
+  "method": "icon-link",
+  "px": 180,
+  "source": "https://hcltech.imgix.net/sites/default/files/apple-touch/apple-touch-icon-180x180.png"
+ },
+ "HDFCLIFE": {
+  "method": "icon-link",
+  "px": 2000,
+  "source": "https://www.hdfclife.com/content/dam/hdfclifeinsurancecompany/favicon.png"
+ },
+ "HEG": {
+  "method": "apple-touch-icon",
+  "px": 59,
+  "source": "https://heg-limited.com/wp-content/uploads/2018/02/Tab-Icon.jpg"
+ },
+ "HEMIPROP": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.hpil.co.in/wp-content/uploads/2022/06/cropped-hemilogo10-180x180.png"
+ },
+ "HERITGFOOD": {
+  "method": "header-img",
+  "px": 335,
+  "source": "https://www.heritagefoods.in/static/images/logo.png"
+ },
+ "HEROMOTOCO": {
+  "method": "header-img",
+  "px": 255,
+  "source": "https://www.heromotocorp.com/content/dam/hero-aem-website/brand/logo/logo.svg"
+ },
+ "HFCL": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://cdn.prod.website-files.com/69e0036b695965871f0524aa/69e0036b695965871f0525fe_webclip.jpg"
+ },
+ "HGINFRA": {
+  "method": "icon-link",
+  "px": 57,
+  "source": "https://assets-sites.cloudbac.com/org/f4b20ddc-cd49-4dc5-a5cb-a0e6a0d75694/64208bfdf57f30152b95bf82cc630d6cacbfe4883e7769af911ff56702817757"
+ },
+ "HIKAL": {
+  "method": "apple-touch-icon",
+  "px": 60,
+  "source": "https://www.hikal.com/public/front_assets/images/favicon.png"
+ },
+ "HINDALCO": {
+  "method": "header-img",
+  "px": 117,
+  "source": "https://www.hindalco.com/Upload/Images/thumbnail/logo.webp"
+ },
+ "HINDUNILVR": {
+  "method": "favicon",
+  "px": 48,
+  "source": "https://www.hul.co.in/favicon.ico"
+ },
+ "HINDZINC": {
+  "method": "header-img",
+  "px": 251,
+  "source": "https://www.hzlindia.com/_next/static/media/hzl-logo.0is6pfdvii6o5.svg"
+ },
+ "HLEGLAS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.hleglascoat.com/wp-content/uploads/2025/02/cropped-favicon-icon-180x180.png"
+ },
+ "HNDFDS": {
+  "method": "header-img",
+  "px": 80,
+  "source": "https://www.hindustanfoodslimited.com/images/logo/vanity-1.png"
+ },
+ "HOMEFIRST": {
+  "method": "icon-link",
+  "px": 96,
+  "source": "https://homefirst-website-prod-mum.s3.ap-south-1.amazonaws.com/assets/images/favicon.png"
+ },
+ "HONAUT": {
+  "method": "header-img",
+  "px": 240,
+  "source": "https://www.honeywell.com/content/dam/honcorp/us-en/common-assets/logos/hon-honeywell-technologies-logo-mini.png"
+ },
+ "HPL": {
+  "method": "apple-touch-icon",
+  "px": 176,
+  "source": "https://www.hplindia.com/wp-content/uploads/2023/07/cropped-HPL-favicon-180x180.png"
+ },
+ "HSCL": {
+  "method": "header-img",
+  "px": 234,
+  "source": "https://www.himadri.com/assets/imgs/logo/logo.svg"
+ },
+ "HUDCO": {
+  "method": "icon-link",
+  "px": 466,
+  "source": "https://www.hudco.org.in/images/favicon.jpg"
+ },
+ "ICICIAMC": {
+  "method": "apple-touch-icon",
+  "px": 255,
+  "source": "https://www.icicipruamc.com/iciciPruLogo.svg"
+ },
+ "ICICIBANK": {
+  "method": "apple-touch-icon",
+  "px": 40,
+  "source": "https://www.icici.bank.in/favicon.ico"
+ },
+ "ICICIGI": {
+  "method": "favicon",
+  "px": 48,
+  "source": "https://www.icicilombard.com/favicon.ico"
+ },
+ "ICIL": {
+  "method": "header-img",
+  "px": 300,
+  "source": "https://www.indocount.com/assets/images/layout/indo-count-logo.png"
+ },
+ "IDEA": {
+  "method": "header-img",
+  "px": 214,
+  "source": "https://www.myvi.in/documents/106724/1272016/Vi-logored-60X60.svg"
+ },
+ "IDFCFIRSTB": {
+  "method": "header-img",
+  "px": 235,
+  "source": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/images/n1/New-Idfc-header-logo.png"
+ },
+ "IEX": {
+  "method": "icon-link",
+  "px": 82,
+  "source": "https://www.iexindia.com/favicon.ico"
+ },
+ "IFBIND": {
+  "method": "header-img",
+  "px": 130,
+  "source": "https://www.ifbindustries.com/images/logo.png"
+ },
+ "IIFL": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.iifl.com/themes/custom/iifl_finance/favicon.ico"
+ },
+ "IIFLCAPS": {
+  "method": "icon-link",
+  "px": 122,
+  "source": "https://www.iiflcapital.com/favicon.png"
+ },
+ "IKS": {
+  "method": "apple-touch-icon",
+  "px": 314,
+  "source": "https://fe560eec.delivery.rocketcdn.me/wp-content/uploads/2026/06/iks-favicon.webp"
+ },
+ "IMAGICAA": {
+  "method": "header-img",
+  "px": 121,
+  "source": "https://www.imagicaaworld.com/footer/iconone.svg"
+ },
+ "IMFA": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.imfa.in/_next/static/media/imfa-logo.ce2aef33.svg"
+ },
+ "INDGN": {
+  "method": "icon-link",
+  "px": 64,
+  "source": "https://www.indegene.com/icon.png?icon.0_tsgkr19y9r5.png"
+ },
+ "INDIAGLYCO": {
+  "method": "header-img",
+  "px": 347,
+  "source": "https://www.indiaglycols.com/wp-content/uploads/2023/03/banner-logo.png"
+ },
+ "INDIAMART": {
+  "method": "header-img",
+  "px": 252,
+  "source": "https://www.livekeeping.com/assets/images/SquareLogo.svg"
+ },
+ "INDIASHLTR": {
+  "method": "favicon",
+  "px": 29,
+  "source": "https://www.indiashelter.in/favicon.ico"
+ },
+ "INDIGO": {
+  "method": "favicon",
+  "px": 48,
+  "source": "https://www.goindigo.in/favicon.ico"
+ },
+ "INDIGOPNTS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://indigopaints.com/wp-content/uploads/2026/01/cropped-indigo-paints-favicon-180x180.png"
+ },
+ "INDOSTAR": {
+  "method": "header-img",
+  "px": 103,
+  "source": "https://www.indostarcapital.com/assets/images/logo/logo.webp"
+ },
+ "INDRAMEDCO": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.apollohospitals.com/themes/custom/apollo/assets/svg/apollo-logo.svg"
+ },
+ "INDUSINDBK": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.indusind.bank.in/etc/clientlibs/indusind-platform/assets/img/brand/favicon-180x180.png"
+ },
+ "INDUSTOWER": {
+  "method": "icon-link",
+  "px": 128,
+  "source": "https://www.industowers.com/wp-content/uploads/2026/11/favicon.png"
+ },
+ "INNOVACAP": {
+  "method": "apple-touch-icon",
+  "px": 512,
+  "source": "https://www.innovacaptab.com/assets/img/innova-new-logo.gif"
+ },
+ "INOXGREEN": {
+  "method": "icon-link",
+  "px": 146,
+  "source": "https://www.inoxgreen.com/img/favicon.png"
+ },
+ "INOXWIND": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://inoxwind.com/assets/images/inoxwindlogo.svg"
+ },
+ "INTELLECT": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://intellectdesign.com/wp-content/uploads/2025/10/fav.png"
+ },
+ "INTERARCH": {
+  "method": "header-img",
+  "px": 160,
+  "source": "https://www.interarchbuildings.com/frontend/images/logo.png"
+ },
+ "IOB": {
+  "method": "apple-touch-icon",
+  "px": 74,
+  "source": "https://www.iob.bank.in/documents/20117/34247/iob-favicon/6fbbedc9-a8f7-9403-4738-e3ea62b6865d"
+ },
+ "IOLCP": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.iolcp.com/images/favicon/apple-touch-icon.png"
+ },
+ "IONEXCHANG": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://ionexchangeglobal.com/favicon.ico"
+ },
+ "IPCALAB": {
+  "method": "header-img",
+  "px": 228,
+  "source": "https://www.ipca.com/wp-content/uploads/2019/12/brands-icon.svg"
+ },
+ "IRB": {
+  "method": "header-img",
+  "px": 1238,
+  "source": "https://www.irb.co.in/home/wp-content/uploads/2025/10/IRB-logo-with-Tagline_1.jpg"
+ },
+ "IRCON": {
+  "method": "header-img",
+  "px": 300,
+  "source": "https://www.ircon.org/sites/default/files/inline-images/irconLogo.png"
+ },
+ "IREDA": {
+  "method": "header-img",
+  "px": 394,
+  "source": "https://www.ireda.in/IredaWebPortal/images/iredaLogoNew.jpg"
+ },
+ "ISGEC": {
+  "method": "header-img",
+  "px": 253,
+  "source": "https://www.isgec.com/images/logo.png"
+ },
+ "ITC": {
+  "method": "header-img",
+  "px": 109,
+  "source": "https://s7ap1.scene7.com/is/image/itcportalprod/ITC-Logo-Updated?fmt=webp-alpha"
+ },
+ "ITDC": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://itdc.co.in/wp-content/uploads/2024/02/cropped-Tagline-1-180x180.png"
+ },
+ "IXIGO": {
+  "method": "apple-touch-icon",
+  "px": 192,
+  "source": "https://images.ixigo.com/image/upload/w_192/pwa/660b7bdaa01e5d285ab94e0a2c391945-pnzmg.png"
+ },
+ "JAIBALAJI": {
+  "method": "apple-touch-icon",
+  "px": 163,
+  "source": "https://jaibalajigroup.com/wp-content/uploads/2021/03/cropped-jbg-logo-png-1-180x180.png"
+ },
+ "JAMNAAUTO": {
+  "method": "header-img",
+  "px": 215,
+  "source": "https://www.jaispring.com/assets/images/jai-logo-2.png"
+ },
+ "JASH": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://jashindia.com/wp-content/uploads/2021/10/cropped-01_Origional-Jash-Logo-180x180.png"
+ },
+ "JBCHEPHARM": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://jbpharma.com/wp-content/uploads/2022/05/cropped-favicon-1-180x180.png"
+ },
+ "JBMA": {
+  "method": "apple-touch-icon",
+  "px": 152,
+  "source": "https://www.jbmgroup.com/wp-content/themes/jbm-group/images/apple-touch-icon-152x152.png"
+ },
+ "JINDALSAW": {
+  "method": "apple-touch-icon",
+  "px": 120,
+  "source": "https://jindalsaw.com/wp-content/uploads/2025/03/favicon.jpg"
+ },
+ "JINDALSTEL": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.jindalsteel.in/favicon.ico"
+ },
+ "JINDWORLD": {
+  "method": "header-img",
+  "px": 150,
+  "source": "https://www.jindaltextiles.com/img/logo.jpg"
+ },
+ "JIOFIN": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.jfs.in/docs/cms/assets/jfs/svg-og/jfslogofinal-stg.svg"
+ },
+ "JISLJALEQS": {
+  "method": "apple-touch-icon",
+  "px": 173,
+  "source": "https://www.jains.com/assets/images/favicons/apple-touch-icon.png"
+ },
+ "JKCEMENT": {
+  "method": "icon-link",
+  "px": 95,
+  "source": "https://www.jkcement.com/wp-content/themes/jkcement/images/favicon_EPm1633434837.png"
+ },
+ "JKIL": {
+  "method": "icon-link",
+  "px": 44,
+  "source": "https://www.jkumar.com/favicon.ico?favicon.a27667b8.ico"
+ },
+ "JKTYRE": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://dwzytf8fljslz.cloudfront.net/favicon_04514799a1.ico"
+ },
+ "JLHL": {
+  "method": "apple-touch-icon",
+  "px": 37,
+  "source": "https://www.jupiterhospital.com/wp-content/uploads/2022/12/favicon.png"
+ },
+ "JMFINANCIL": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.jmfl.com/Content/assets/images/jmfl-logo.svg"
+ },
+ "JPPOWER": {
+  "method": "apple-touch-icon",
+  "px": 212,
+  "source": "https://www.jppowerventures.com/wp-content/uploads/2013/10/logo.jpg"
+ },
+ "JSFB": {
+  "method": "header-img",
+  "px": 276,
+  "source": "https://www.jana.bank.in/images/janalogo.png"
+ },
+ "JSL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.jindalstainless.com/wp-content/uploads/2020/10/cropped-Favicon-180x180.png"
+ },
+ "JSWENERGY": {
+  "method": "header-img",
+  "px": 218,
+  "source": "https://www.jsw.in/wp-content/themes/JSWGroup/images/JSW_Group_Logo.png"
+ },
+ "JSWHL": {
+  "method": "apple-touch-icon",
+  "px": 188,
+  "source": "https://www.jswholdings.in/sites/all/themes/jsw_theme/images/apple-touch-icon.png"
+ },
+ "JSWINFRA": {
+  "method": "icon-link",
+  "px": 80,
+  "source": "https://www.jswinfrastructure.in/wp-content/themes/jswinfratheme/images/80x80.png"
+ },
+ "JSWSTEEL": {
+  "method": "header-img",
+  "px": 218,
+  "source": "https://www.jsw.in/wp-content/themes/JSWGroup/images/JSW_Group_Logo.png"
+ },
+ "JTEKTINDIA": {
+  "method": "header-img",
+  "px": 151,
+  "source": "https://www.jtekt.co.in/JtektWeb/Images/logo.png"
+ },
+ "JUBLINGREA": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://jubilantingrevia.com/favicon.png"
+ },
+ "JUBLPHARMA": {
+  "method": "header-img",
+  "px": 116,
+  "source": "https://www.jubilantpharmova.com/images/jubl-pharmova-logo.png"
+ },
+ "JWL": {
+  "method": "header-img",
+  "px": 280,
+  "source": "https://jupiterwagons.com/wp-content/themes/Jupiter/images/jwl_newlogo.png"
+ },
+ "JYOTHYLAB": {
+  "method": "header-img",
+  "px": 361,
+  "source": "https://www.jyothylabs.com/wp-content/themes/twentynineteen-child/images/logo.png"
+ },
+ "JYOTICNC": {
+  "method": "apple-touch-icon",
+  "px": 48,
+  "source": "https://jyoti.co.in/wp-content/uploads/2021/11/favicon.png"
+ },
+ "KAJARIACER": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.kajariaceramics.com/images/favicon.png"
+ },
+ "KALYANKJIL": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.kalyanjewellers.net/images/kalyan_logo.svg"
+ },
+ "KAYNES": {
+  "method": "header-img",
+  "px": 567,
+  "source": "https://www.kaynestechnology.co.in/img/KaynesLogoNew.png"
+ },
+ "KDDL": {
+  "method": "apple-touch-icon",
+  "px": 62,
+  "source": "https://www.kddl.com/wp-content/uploads/2020/02/KDDL_favicon_64-x-64.png"
+ },
+ "KEC": {
+  "method": "header-img",
+  "px": 194,
+  "source": "https://www.kecrpg.com/public//uploads/kec_logo_71abd3eda5.png"
+ },
+ "KEI": {
+  "method": "apple-touch-icon",
+  "px": 96,
+  "source": "https://www.kei-ind.com/wp-content/uploads/2023/09/favicon-1.ico"
+ },
+ "KFINTECH": {
+  "method": "apple-touch-icon",
+  "px": 154,
+  "source": "https://www.kfintech.com/new-assets/favicons/apple-touch-icon.png"
+ },
+ "KIMS": {
+  "method": "apple-touch-icon",
+  "px": 512,
+  "source": "https://www.kimshospitals.com/_nuxt/icons/icon_512x512.17c981.png"
+ },
+ "KIRIINDUS": {
+  "method": "apple-touch-icon",
+  "px": 172,
+  "source": "https://kiriindustries.com/wp-content/uploads/2026/06/cropped-icon-180x180.png"
+ },
+ "KIRLOSENG": {
+  "method": "apple-touch-icon",
+  "px": 30,
+  "source": "https://www.kirloskaroilengines.com/documents/6887317/6887954/favicon.png/0f11f9b3-1760-53d2-a43b-b9db8c39443a"
+ },
+ "KIRLOSIND": {
+  "method": "header-img",
+  "px": 1295,
+  "source": "https://www.kirloskarindustries.com/image/layout_set_logo?img_id=6819286&amp;t=1797861072872"
+ },
+ "KIRLPNU": {
+  "method": "apple-touch-icon",
+  "px": 30,
+  "source": "https://www.kirloskarpneumatic.com/documents/3010307/3014682/iman+favicon/11e4b2a4-fa1a-c670-3eb9-d7a68acc9e2f"
+ },
+ "KITEX": {
+  "method": "header-img",
+  "px": 306,
+  "source": "https://www.kitexgarments.com/wp-content/uploads/2014/11/logohome.png"
+ },
+ "KKCL": {
+  "method": "header-img",
+  "px": 1125,
+  "source": "https://www.kewalkiran.com/assets/img/logo.png"
+ },
+ "KNRCON": {
+  "method": "header-img",
+  "px": 242,
+  "source": "https://www.knrcl.com/images/logo1.png"
+ },
+ "KOLTEPATIL": {
+  "method": "header-img",
+  "px": 130,
+  "source": "https://www.koltepatil.com/assets/dist/images/logo.jpg"
+ },
+ "KOTAKBANK": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.kotak.bank.in/content/dam/Kotak/svg-icons/kotak-header-logo.svg"
+ },
+ "KPEL": {
+  "method": "icon-link",
+  "px": 192,
+  "source": "https://kpenergy.in/assets/images/icons/icon.png"
+ },
+ "KPIGREEN": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.kpigreenenergy.com/assets/images/favicon/favicon.png"
+ },
+ "KPIL": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://www.kalpataruprojects.com/favicon.ico"
+ },
+ "KPRMILL": {
+  "method": "header-img",
+  "px": 262,
+  "source": "https://www.kprmilllimited.com/assets/images/header-logo.png"
+ },
+ "KRBL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://krblrice.com/wp-content/uploads/2024/08/cropped-krbl_fav-180x180.png"
+ },
+ "KRISHANA": {
+  "method": "header-img",
+  "px": 2150,
+  "source": "https://www.krishnaphoschem.com/img/logo/logo.png"
+ },
+ "KRN": {
+  "method": "apple-touch-icon",
+  "px": 300,
+  "source": "https://krnheatexchanger.com/wp-content/uploads/2025/09/LOGO-KRN-NEW-scaled-removebg-preview-300x300.png"
+ },
+ "KSB": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.ksb.com/_node/apple-touch-icon.png?v=2"
+ },
+ "KSCL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.kaveriseeds.in/wp-content/uploads/2021/02/cropped-kaveri_logo-180x180.png"
+ },
+ "KTKBANK": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://d3sdkw7nvdnqts.cloudfront.net/s3fs-public/KBL-star-favicon.svg"
+ },
+ "LALPATHLAB": {
+  "method": "header-img",
+  "px": 1246,
+  "source": "https://media.lalpathlabs.com/media/logo.webp"
+ },
+ "LEMONTREE": {
+  "method": "header-img",
+  "px": 454,
+  "source": "https://www.lemontreehotels.com/assets/front/end/img/Keys_Select_Logo-Copy.png"
+ },
+ "LGBBROSLTD": {
+  "method": "apple-touch-icon",
+  "px": 172,
+  "source": "https://lgb.co.in/wp-content/uploads/2021/08/cropped-android-chrome-512x512-1-180x180.png"
+ },
+ "LGEINDIA": {
+  "method": "apple-touch-icon",
+  "px": 57,
+  "source": "https://www.lg.com/us/static-resources/favicons/57x57.png"
+ },
+ "LICHSGFIN": {
+  "method": "apple-touch-icon",
+  "px": 500,
+  "source": "https://www.lichousing.com/images/apple-touch-icon.png"
+ },
+ "LICI": {
+  "method": "icon-link",
+  "px": 400,
+  "source": "https://www.licindia.in/o/lic-theme/images/lic_logo.png"
+ },
+ "LINDEINDIA": {
+  "method": "apple-touch-icon",
+  "px": 64,
+  "source": "https://assets.linde.com/-/media/shared/favicon/apple-touch-icon-64x64.png?r=9626e16d64"
+ },
+ "LLOYDSENGG": {
+  "method": "apple-touch-icon",
+  "px": 40,
+  "source": "https://lloydsengg.in/wp-content/uploads/2024/02/Untitled-design.png"
+ },
+ "LLOYDSENT": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.lloydsenterprises.in/wp-content/uploads/2023/10/cropped-lloydenterprises-logo-180x180.png"
+ },
+ "LLOYDSME": {
+  "method": "apple-touch-icon",
+  "px": 177,
+  "source": "https://lloyds.in/wp-content/uploads/2025/03/cropped-lloyds-metals-logo-4-180x180.png"
+ },
+ "LMW": {
+  "method": "header-img",
+  "px": 66,
+  "source": "https://www.lmwglobal.com/images/lmw-logo.png"
+ },
+ "LODHA": {
+  "method": "icon-link",
+  "px": 27,
+  "source": "https://www.lodhagroup.com/sites/default/files/favicon-lodha.png"
+ },
+ "LTF": {
+  "method": "icon-link",
+  "px": 24,
+  "source": "https://www.ltfinance.com/images/default-source/favicon/favicon.png"
+ },
+ "LTFOODS": {
+  "method": "icon-link",
+  "px": 50,
+  "source": "https://ltfoods.com/assets/images/favicon.ico"
+ },
+ "LUMAXIND": {
+  "method": "header-img",
+  "px": 254,
+  "source": "https://www.lumaxworld.in/images/main-logo.svg"
+ },
+ "LUMAXTECH": {
+  "method": "header-img",
+  "px": 254,
+  "source": "https://www.lumaxworld.in/images/main-logo.svg"
+ },
+ "LUXIND": {
+  "method": "header-img",
+  "px": 500,
+  "source": "https://www.luxinnerwear.com/assets/logo.png"
+ },
+ "LXCHEM": {
+  "method": "header-img",
+  "px": 66,
+  "source": "https://www.laxmi.com/images/logo.png"
+ },
+ "M&M": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.mahindra.com/sites/default/files/favicon.png"
+ },
+ "M&MFIN": {
+  "method": "icon-link",
+  "px": 88,
+  "source": "https://www.mahindrafinance.com/wp-content/themes/mahindrafinance/images/mahindra-finance-fevicon-50.png"
+ },
+ "MAHABANK": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://bankofmaharashtra.bank.in/projectfiles/bomlayoutcontainer/default/images/logo/logo-white.svg"
+ },
+ "MAHLIFE": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.mahindralifespaces.com/favicon.ico?favicon.3__1prve55luh.ico"
+ },
+ "MAHLOG": {
+  "method": "apple-touch-icon",
+  "px": 163,
+  "source": "https://mahindralogistics.com/wp-content/uploads/2025/04/cropped-Icon-512-1-180x180.png"
+ },
+ "MANAPPURAM": {
+  "method": "header-img",
+  "px": 267,
+  "source": "https://www.manappuram.com/themes/custom/mfl_bootstrap/MFL-logo.png"
+ },
+ "MANINDS": {
+  "method": "apple-touch-icon",
+  "px": 300,
+  "source": "https://mangroup.com/wp-content/uploads/2025/09/cropped-LOGO-Man-Industries-1-300x300.jpg"
+ },
+ "MANINFRA": {
+  "method": "apple-touch-icon",
+  "px": 64,
+  "source": "https://www.maninfra.com/wp-content/uploads/2022/12/logo-micl.png"
+ },
+ "MANKIND": {
+  "method": "header-img",
+  "px": 252,
+  "source": "https://www.mankindpharma.com/wp-content/themes/mankind/assets/images/logos/logo.svg"
+ },
+ "MANORAMA": {
+  "method": "icon-link",
+  "px": 49,
+  "source": "https://www.manoramagroup.co.in/img/favicon.png"
+ },
+ "MANYAVAR": {
+  "method": "apple-touch-icon",
+  "px": 86,
+  "source": "https://www.vedantfashions.com/wp-content/uploads/2024/06/Screenshot-2024-06-12-145605.png"
+ },
+ "MAPMYINDIA": {
+  "method": "icon-link",
+  "px": 64,
+  "source": "https://www.mapmyindia.com/images/favicon.ico"
+ },
+ "MARATHON": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://marathon.in/wp-content/uploads/2018/12/marathon_realty.png"
+ },
+ "MARICO": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://marico.com/favicon.ico"
+ },
+ "MASFIN": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://mas.co.in/wp-content/uploads/cropped-mas-favicon-180x180.png"
+ },
+ "MAXESTATES": {
+  "method": "apple-touch-icon",
+  "px": 64,
+  "source": "https://maxestates.in/wp-content/uploads/2023/07/favicon.png"
+ },
+ "MBAPL": {
+  "method": "header-img",
+  "px": 2150,
+  "source": "https://www.mbapl.com/img/logo/logo.png"
+ },
+ "MCLOUD": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://magellanic-cloud.com/wp-content/uploads/2026/10/cropped-mcl-logo-180x180.png"
+ },
+ "MEDANTA": {
+  "method": "header-img",
+  "px": 255,
+  "source": "https://www.medanta.org/assets_revamp/images/icons/black-logo.svg"
+ },
+ "MEDIASSIST": {
+  "method": "header-img",
+  "px": 582,
+  "source": "https://www.mediassist.in/assets/images/subsidiaries/mayfairwecare-logo.png"
+ },
+ "MEDPLUS": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.medplusindia.com/images/medplus_logo.svg"
+ },
+ "MEESHO": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://investor.meesho.com/favicon.ico"
+ },
+ "METROBRAND": {
+  "method": "apple-touch-icon",
+  "px": 87,
+  "source": "https://metrobrands.com/wp-content/uploads/2021/01/Untitled-1.png"
+ },
+ "METROPOLIS": {
+  "method": "apple-touch-icon",
+  "px": 30,
+  "source": "https://www.metropolisindia.com/apple-touch-icon.png"
+ },
+ "MFSL": {
+  "method": "header-img",
+  "px": 248,
+  "source": "https://www.maxfinancialservices.com/static/images/max-finance-logo.png"
+ },
+ "MHRIL": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.clubmahindra.com/themes/prospect/assets/images/logo-new-black.svg"
+ },
+ "MIDHANI": {
+  "method": "apple-touch-icon",
+  "px": 159,
+  "source": "https://midhani-india.in/WordPress-content/uploads/2019/02/Midhani_Logo-with-tm.png"
+ },
+ "MIDWESTLTD": {
+  "method": "apple-touch-icon",
+  "px": 511,
+  "source": "https://midwest.in/icons/icon-512x512.png?v=dae4f19d30a2b9ae587721232daf0c66"
+ },
+ "MOIL": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.moil.nic.in/_next/static/media/moilLogoNew.08auznn3wy0wf.svg"
+ },
+ "MOSCHIP": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://moschip.com/wp-content/uploads/2026/06/cropped-cropped-MosChip-Logo_Round_Color_PNG-180x180.webp"
+ },
+ "MOTHERSON": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.motherson.com/apple-touch-icon.png?v=2"
+ },
+ "MOTILALOFS": {
+  "method": "favicon",
+  "px": 252,
+  "source": "https://www.motilaloswal.com/favicon.ico"
+ },
+ "MPHASIS": {
+  "method": "header-img",
+  "px": 444,
+  "source": "https://www.mphasis.com/content/dam/mphasis-com/global/logo/mphasis-logo.png"
+ },
+ "MPSLTD": {
+  "method": "apple-touch-icon",
+  "px": 192,
+  "source": "https://d12ux7ql5zx5ks.cloudfront.net/wp-content/uploads/2018/08/17141536/cropped-mps-3-192x192_7308a1cd849b310567529456d493a3b9.png"
+ },
+ "MRF": {
+  "method": "header-img",
+  "px": 138,
+  "source": "https://www.mrftyres.com/images/mrf-logo.png"
+ },
+ "MSTCLTD": {
+  "method": "icon-link",
+  "px": 1000,
+  "source": "https://www.mstcindia.co.in/assets/img/logo.jpg"
+ },
+ "MSUMI": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.mswil.motherson.com/apple-touch-icon.png?v=2"
+ },
+ "MTARTECH": {
+  "method": "apple-touch-icon",
+  "px": 177,
+  "source": "https://mtar.in/wp-content/uploads/2025/07/cropped-cropped-MTAR-Logo-icon-180x180-1-180x180.png"
+ },
+ "MUTHOOTFIN": {
+  "method": "header-img",
+  "px": 274,
+  "source": "https://cdn.muthootfinance.com/sites/default/files/files/logo_0.webp"
+ },
+ "MUTHOOTMF": {
+  "method": "apple-touch-icon",
+  "px": 115,
+  "source": "https://www.muthootmicrofin.com/wp-content/uploads/2019/12/Logo.png"
+ },
+ "NACLIND": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://naclind.com/wp-content/uploads/2026/02/cropped-NACLIND.NS-f82f7476-180x180.png"
+ },
+ "NAM-INDIA": {
+  "method": "icon-link",
+  "px": 46,
+  "source": "https://mf.nipponindiaim.com/SiteCollectionImages/SiteImages/favicon.ico"
+ },
+ "NATCOPHARM": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.natcopharma.co.in/favicon.ico"
+ },
+ "NAUKRI": {
+  "method": "header-img",
+  "px": 135,
+  "source": "https://www.infoedge.in/img/logo.gif"
+ },
+ "NAVA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.navalimited.com/wp-content/uploads/2023/12/cropped-V-from-Logo-1-1-180x180.png"
+ },
+ "NAVNETEDUL": {
+  "method": "header-img",
+  "px": 178,
+  "source": "https://navneet.com/wp-content/uploads/2018/03/Navneet-Logo-Name_2-1.png"
+ },
+ "NBCC": {
+  "method": "icon-link",
+  "px": 91,
+  "source": "https://www.nbccindia.in/images/favicon.ico"
+ },
+ "NCC": {
+  "method": "icon-link",
+  "px": 64,
+  "source": "https://www.ncclimited.com/favicon.ico"
+ },
+ "NEOGEN": {
+  "method": "header-img",
+  "px": 231,
+  "source": "https://neogenchem.com/wp-content/uploads/Latest-Logo-NCL.png"
+ },
+ "NESCO": {
+  "method": "apple-touch-icon",
+  "px": 141,
+  "source": "https://www.nesco.in/resources/images/logo.png"
+ },
+ "NETWEB": {
+  "method": "header-img",
+  "px": 7838,
+  "source": "https://www.netwebindia.com/img/logo/logo.png"
+ },
+ "NETWORK18": {
+  "method": "header-img",
+  "px": 1625,
+  "source": "https://www.nw18.com/images/Navbar/Network18logo_W.png"
+ },
+ "NEULANDLAB": {
+  "method": "apple-touch-icon",
+  "px": 56,
+  "source": "https://www.neulandlabs.com/images/favicon.png"
+ },
+ "NEWGEN": {
+  "method": "apple-touch-icon",
+  "px": 174,
+  "source": "https://newgensoft.com/wp-content/uploads/2026/06/cropped-cropped-Newgen-Icon-270x270-1-180x180.png"
+ },
+ "NFL": {
+  "method": "apple-touch-icon",
+  "px": 110,
+  "source": "https://www.nationalfertilizers.com/wp-content/uploads/2023/04/favicon.ico"
+ },
+ "NH": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.narayanahealth.org/favicon.ico"
+ },
+ "NHPC": {
+  "method": "header-img",
+  "px": 796,
+  "source": "https://www.nhpcindia.com/assests/pzi_public/profile/NHPC_Logo_PNG_File.png"
+ },
+ "NIACL": {
+  "method": "header-img",
+  "px": 576,
+  "source": "https://www.newindia.co.in/assets/images/Emblem.webp"
+ },
+ "NIITMTS": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.niit.com/en/learning-outsourcing/wp-content/themes/niit/assets/images/niit-logo.svg"
+ },
+ "NIVABUPA": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.nivabupa.com/svgs/niva-bupa-logo.svg"
+ },
+ "NMDC": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://www.nmdc.co.in/favicon.ico"
+ },
+ "NPST": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.npstx.com/wp-content/themes/npstx/assets/dist/favicon/apple-icon-180x180.png"
+ },
+ "NSIL": {
+  "method": "icon-link",
+  "px": 69,
+  "source": "https://www.nalwasons.com/images/fevicon.png"
+ },
+ "NTPC": {
+  "method": "header-img",
+  "px": 128,
+  "source": "https://ntpc.co.in/themes/ntpc/images/logo.png"
+ },
+ "NTPCGREEN": {
+  "method": "header-img",
+  "px": 457,
+  "source": "https://www.ngel.in/public/ntpc-gel/images/NTPC-Green-Logo.png"
+ },
+ "NUVOCO": {
+  "method": "apple-touch-icon",
+  "px": 174,
+  "source": "https://www.nuvoco.com/apple-touch-icon.png"
+ },
+ "NYKAA": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://www.nykaa.com/favicon.ico"
+ },
+ "OBEROIRLTY": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.oberoirealty.com/themes/oberoirealty/images/logo.svg"
+ },
+ "OFSS": {
+  "method": "header-img",
+  "px": 252,
+  "source": "https://s201.q4cdn.com/971593819/files/design/logo-oracle.svg"
+ },
+ "OIL": {
+  "method": "header-img",
+  "px": 379,
+  "source": "https://www.oil-india.com/themes/oilindia/images/Newlogo.svg"
+ },
+ "OLAELEC": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://cdn.olaelectric.com/sites/evdp/pages/home/dark_black_logo.svg"
+ },
+ "OLECTRA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.olectra.com/apple-touch-icon.png"
+ },
+ "ONESOURCE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.onesourcecdmo.com/wp-content/uploads/2024/09/cropped-favicon-180x180.png"
+ },
+ "ONGC": {
+  "method": "header-img",
+  "px": 321,
+  "source": "https://www.ongcindia.com/documents/77751/2132071/ongcLogo.jpg"
+ },
+ "ORCHPHARMA": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://cdn.prod.website-files.com/699e98052fb5d427d7dd325f/69e3a51ad1cf1b950cd7aaea_Fevicon%2064x64.png"
+ },
+ "ORIENTELEC": {
+  "method": "header-img",
+  "px": 250,
+  "source": "https://orientelectric.com/cdn/shop/files/Orient_Logo_2x_906fb550-c200-42e5-b9e7-f6375c0bcdab.png?v=1669052969"
+ },
+ "ORISSAMINE": {
+  "method": "header-img",
+  "px": 133,
+  "source": "https://birdgroup.co.in/wp-content/themes/twentyseventeen/images/logo_rinl.jpg"
+ },
+ "ORKLAINDIA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.orklaindia.com/wp-content/themes/orklaindia/assets/favicon/apple-touch-icon.png?v=0.1.0"
+ },
+ "PACEDIGITK": {
+  "method": "header-img",
+  "px": 1583,
+  "source": "https://www.pacedigitek.com/assets/img/logo.png"
+ },
+ "PAGEIND": {
+  "method": "header-img",
+  "px": 1341,
+  "source": "https://www.jockey.in/cdn/shop/files/JOCKEY_150TH_LOGO_2.webp?v=1775798814&amp;width=200"
+ },
+ "PARADEEP": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.paradeepphosphates.com/frontend/images/favicon/apple-icon-180x180.png"
+ },
+ "PARAGMILK": {
+  "method": "header-img",
+  "px": 45,
+  "source": "https://www.paragmilkfoods.com/images/logo.png"
+ },
+ "PARAS": {
+  "method": "icon-link",
+  "px": 24,
+  "source": "https://parasdefence.com/assets/image/logo/favicon.png"
+ },
+ "PARKHOTELS": {
+  "method": "header-img",
+  "px": 246,
+  "source": "https://www.theparkhotels.com/images/site-specific/park-corporate-logo.svg"
+ },
+ "PATANJALI": {
+  "method": "icon-link",
+  "px": 28,
+  "source": "https://www.patanjalifoods.com/wp-content/themes/patanjali/images/ic_p.png"
+ },
+ "PATELENG": {
+  "method": "header-img",
+  "px": 133,
+  "source": "https://www.pateleng.com/images/logo.png"
+ },
+ "PAYTM": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://paytm.com/favicon.ico"
+ },
+ "PCJEWELLER": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.pcjeweller.com/favicon.ico"
+ },
+ "PDSL": {
+  "method": "apple-touch-icon",
+  "px": 54,
+  "source": "https://pdsltd.com/wp-content/uploads/2025/10/favicon.png"
+ },
+ "PERSISTENT": {
+  "method": "header-img",
+  "px": 226,
+  "source": "https://www.persistent.com/wp-content/plugins/answer-engine/includes/User/assets/images/ai-search-anim-3.gif"
+ },
+ "PETRONET": {
+  "method": "apple-touch-icon",
+  "px": 694,
+  "source": "https://www.petronetlng.in/documents/699827/0/petronet-fevicon.png/4e0d1226-43fe-c5e2-96ae-4dd06d11a4f8"
+ },
+ "PFC": {
+  "method": "apple-touch-icon",
+  "px": 161,
+  "source": "http://www.pfcindia.co.in/logo192.png"
+ },
+ "PFIZER": {
+  "method": "icon-link",
+  "px": 216,
+  "source": "https://www.pfizerltd.co.in/favicon_20609896.ico"
+ },
+ "PGHH": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://in.pg.com/assets/favicons/apple-touch-icon.png"
+ },
+ "PGHL": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.pghealthindia.com/static/images/favicon.ico"
+ },
+ "PGIL": {
+  "method": "apple-touch-icon",
+  "px": 174,
+  "source": "https://www.pearlglobal.com/wp-content/uploads/2021/08/cropped-site-identity-180x180.png"
+ },
+ "PICCADIL": {
+  "method": "header-img",
+  "px": 204,
+  "source": "https://www.piccadily.com/themes/piccadily/images/Logo-01.svg"
+ },
+ "PIDILITIND": {
+  "method": "header-img",
+  "px": 1052,
+  "source": "https://assets.pidilite.com/is/image/pidilite/pidilite-logo-1?ts=1717678989820&dpr=off"
+ },
+ "PIIND": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.piindustries.com/wp-content/uploads/2026/01/cropped-PI-logo-RGB-scaled-1-180x180.jpg"
+ },
+ "PNGJL": {
+  "method": "header-img",
+  "px": 240,
+  "source": "https://www.pngjewellers.com/cdn/shop/files/Frame_193_1.png?v=1774582683&width=240"
+ },
+ "POCL": {
+  "method": "apple-touch-icon",
+  "px": 44,
+  "source": "https://pocl.com/wp-content/uploads/2023/12/P_pocl_icon.png"
+ },
+ "POLICYBZR": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.pbfintech.in/images/logopb.svg"
+ },
+ "POLYCAB": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://polycab.com/apple-touch-icon.png"
+ },
+ "POLYMED": {
+  "method": "apple-touch-icon",
+  "px": 176,
+  "source": "https://www.polymedicure.com/wp-content/uploads/2023/11/cropped-favion-180x180.png"
+ },
+ "POONAWALLA": {
+  "method": "apple-touch-icon",
+  "px": 202,
+  "source": "https://poonawallafincorp.com:443/o/pfl-favicon/favicon.4da4c909ae152811b1f8dc710f7f5c195f86d854.ico"
+ },
+ "POWERINDIA": {
+  "method": "apple-touch-icon",
+  "px": 179,
+  "source": "https://www.hitachienergy.com/etc.clientlibs/pg/clientlibs/clientlib-site/resources/apple-touch-icon-180x180.png"
+ },
+ "POWERMECH": {
+  "method": "apple-touch-icon",
+  "px": 516,
+  "source": "https://powermechprojects.com/wp-content/uploads/2022/08/Logo-2-3.png"
+ },
+ "PRABHA": {
+  "method": "apple-touch-icon",
+  "px": 1028,
+  "source": "https://prabhaenergy.com/wp-content/uploads/2024/06/favicon-180x180-1.png"
+ },
+ "PRAJIND": {
+  "method": "header-img",
+  "px": 90,
+  "source": "https://www.praj.net/wp-content/themes/Praj/assets/images/logo.png"
+ },
+ "PRAKASH": {
+  "method": "apple-touch-icon",
+  "px": 178,
+  "source": "https://sp-ao.shortpixel.ai/client/to_auto,q_glossy,ret_img,w_180,h_180/https://prakash.com/wp-content/uploads/2018/04/cropped-favicon1-180x180.png"
+ },
+ "PREMEXPLN": {
+  "method": "header-img",
+  "px": 433,
+  "source": "https://www.pelgel.com/images/pel-logo.png"
+ },
+ "PREMIERENE": {
+  "method": "apple-touch-icon",
+  "px": 156,
+  "source": "https://cdn.prod.website-files.com/6a9fd7ce911b41e911fa6dab/6afd89db3a4350cd9b3ebd47_fav-icon.png"
+ },
+ "PRESTIGE": {
+  "method": "apple-touch-icon",
+  "px": 176,
+  "source": "https://d1t2fddy6amcvs.cloudfront.net/favicon/apple-icon-180x180.png"
+ },
+ "PRICOLLTD": {
+  "method": "apple-touch-icon",
+  "px": 164,
+  "source": "https://pricol.com/wp-content/uploads/2023/01/cropped-logo-1-180x180.png"
+ },
+ "PRIVISCL": {
+  "method": "header-img",
+  "px": 1119,
+  "source": "https://www.privi.com/images/temp_logo_updated.png"
+ },
+ "PROTEAN": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.proteantech.in/apple-touch-icon.png"
+ },
+ "PRUDENT": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.prudentcorporate.com/img/PruLogo.svg"
+ },
+ "PSPPROJECT": {
+  "method": "header-img",
+  "px": 169,
+  "source": "https://www.pspprojects.com/wp-content/uploads/2022/06/new-logo.png"
+ },
+ "PTC": {
+  "method": "apple-touch-icon",
+  "px": 28,
+  "source": "https://www.ptcindia.com/wp-content/uploads/2019/04/ptc_logo_30X30.png"
+ },
+ "PTCIL": {
+  "method": "header-img",
+  "px": 299,
+  "source": "https://www.ptcil.com/images/logo.png"
+ },
+ "RADICO": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://radicokhaitan.com/wp-content/themes/radico-khaitan/images/favicon//apple-icon-180x180.png"
+ },
+ "RAIN": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.rain-industries.com/images/apple-icon-180x180.png"
+ },
+ "RAINBOW": {
+  "method": "header-img",
+  "px": 2182,
+  "source": "https://www.rainbowhospitals.in/images/rainbowhospitals.png"
+ },
+ "RAJESHEXPO": {
+  "method": "header-img",
+  "px": 100,
+  "source": "https://rajeshindia-production.s3.amazonaws.com/uploads/special_content/image/32/Rajesh_Exports_Logo.png"
+ },
+ "RALLIS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.rallis.com/assets/img/favicon/apple-touch-icon.png"
+ },
+ "RAMCOCEM": {
+  "method": "icon-link",
+  "px": 2174,
+  "source": "https://ramcocements.in/cms/uploads/TRCL_Corporate_Logo_JPG_5616293717.jpg"
+ },
+ "RAMCOIND": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.ramcoindltd.com/assets/img/brand/apple-touch-icon.png?v=283c3bf984"
+ },
+ "RAMRAT": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.rrshramik.com/wp-content/themes/centric-pro/images/favicon.ico"
+ },
+ "RATEGAIN": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://rategain.com/wp-content/uploads/2025/11/cropped-RateGain-Logo-refresh_Favicon-02-180x180.png"
+ },
+ "RAYMOND": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.raymond.in/favicon.ico"
+ },
+ "RAYMONDLSL": {
+  "method": "header-img",
+  "px": 843,
+  "source": "https://www.raymondlifestyle.com/themes/theme2/images/Raymond_Lifestyle_Limited_Logo.png"
+ },
+ "RAYMONDREL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://raymondrealty.in/favicon/apple-icon-180x180.png"
+ },
+ "RBA": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://www.burgerking.in/home-logo.ico"
+ },
+ "RBLBANK": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.rbl.bank.in/themes/custom/rbl_bank/favicon.ico"
+ },
+ "REDINGTON": {
+  "method": "apple-touch-icon",
+  "px": 145,
+  "source": "https://redingtongroup.com/wp-content/uploads/2023/01/fav.png"
+ },
+ "REDTAPE": {
+  "method": "icon-link",
+  "px": 30,
+  "source": "https://redtape.com/cdn/shop/files/favicon.png?crop=center&height=32&v=1707325671&width=32"
+ },
+ "REFEX": {
+  "method": "icon-link",
+  "px": 119,
+  "source": "https://www.refex.co.in/wp-content/uploads/2024/07/Refex-Site-Icon-1.png"
+ },
+ "RELAXO": {
+  "method": "header-img",
+  "px": 2177,
+  "source": "https://cdn.shopify.com/s/files/1/0673/0003/2740/files/Sparx_New_Logo_17-08-2026.jpg?v=1791550655"
+ },
+ "RELIANCE": {
+  "method": "header-img",
+  "px": 500,
+  "source": "https://rilstaticasset.akamaized.net/sites/default/files/images/ril-logo-social_media.jpg"
+ },
+ "RELIGARE": {
+  "method": "apple-touch-icon",
+  "px": 255,
+  "source": "https://cdn.prod.website-files.com/66ab5208ecc61810760ef8d7/69aa7ea524c0f75cf767aaea_RELIGARE%20(1).png"
+ },
+ "RELINFRA": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "http://www.rinfra.com/o/Reliance-Infrastructure-Theme-Live/images/favicon.ico"
+ },
+ "RENUKA": {
+  "method": "apple-touch-icon",
+  "px": 164,
+  "source": "https://renukasugars.com/wp-content/uploads/2024/04/cropped-android-chrome-512x512-1-180x180.png"
+ },
+ "RESPONIND": {
+  "method": "icon-link",
+  "px": 50,
+  "source": "https://www.responsiveindustries.com/icon.png?icon.2cb51c29.png"
+ },
+ "RHIM": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.rhimagnesitaindia.com/images/favicon.png"
+ },
+ "RKFORGE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://ramkrishnaforgings.com/wp-content/uploads/2024/03/cropped-fav-icon-180x180.jpg"
+ },
+ "ROLEXRINGS": {
+  "method": "header-img",
+  "px": 158,
+  "source": "https://www.rolexrings.com/wp-content/themes/rolexrolled/images/logo.jpg"
+ },
+ "ROSSARI": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.rossari.com/wp-content/uploads/2026/02/cropped-rossari-180x180.png"
+ },
+ "ROUTE": {
+  "method": "icon-link",
+  "px": 60,
+  "source": "https://routemobile.com/wp-content/themes/routemobileweb18/images/favicon.png"
+ },
+ "RPEL": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.rammingmass.com/svg/logo.svg"
+ },
+ "RPGLIFE": {
+  "method": "icon-link",
+  "px": 191,
+  "source": "https://www.rpglifesciences.com/icon.png?icon.1265o5owdi42x.png"
+ },
+ "RPOWER": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "http://www.reliancepower.co.in/o/Reliance-Power-Theme-Live/images/favicon.ico"
+ },
+ "RPSGVENT": {
+  "method": "icon-link",
+  "px": 31,
+  "source": "https://www.rpsgventuresltd.com/assets/images/index.png"
+ },
+ "RRKABEL": {
+  "method": "apple-touch-icon",
+  "px": 192,
+  "source": "https://www.rrkabel.com/wp-content/uploads/2026/10/cropped-rr-favicon.webp"
+ },
+ "RSYSTEMS": {
+  "method": "apple-touch-icon",
+  "px": 500,
+  "source": "https://media.rsystems.com/wp-content/uploads/2026/05/RSI_Symbol_full-color-tr.png"
+ },
+ "RTNINDIA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.rattanindia.com/wp-content/uploads/2021/04/cropped-RattanIndia-Enterprises-Logo-250-pixels-180x180.png"
+ },
+ "RTNPOWER": {
+  "method": "icon-link",
+  "px": 58,
+  "source": "https://www.rattanindiapower.com/wp-content/themes/rattanindia/images/favicon.png"
+ },
+ "RUBICON": {
+  "method": "header-img",
+  "px": 718,
+  "source": "https://www.rubicon.co.in/img/new-rubicon/logo2.png"
+ },
+ "RUSTOMJEE": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.rustomjee.com/assets/shared/meta/apple-icons/180x180.png"
+ },
+ "SAATVIKGL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.saatvikgroup.com/apple-icon.png?apple-icon.0z81b9s2kb8v4.png"
+ },
+ "SAFARI": {
+  "method": "header-img",
+  "px": 160,
+  "source": "https://safaribags.com/cdn/shop/files/safari_logo_160x.png?v=1701758679"
+ },
+ "SAGILITY": {
+  "method": "apple-touch-icon",
+  "px": 178,
+  "source": "https://sagility.com/wp-content/uploads/2026/01/sagility-icon-blue.png?w=180"
+ },
+ "SAILIFE": {
+  "method": "apple-touch-icon",
+  "px": 299,
+  "source": "https://sailife.com/wp-content/uploads/2025/08/sai-favicon-300x300.webp"
+ },
+ "SAMHI": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://samhi.co.in/wp-content/uploads/2025/06/Favicon-32x32-1.png"
+ },
+ "SAMMAANCAP": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://www.sammaancapital.com/documents/278097/282190/brand_logo/87b5c828-81af-9df6-63d1-35492ee81280"
+ },
+ "SANATHAN": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.sanathan.com/apple-touch-icon-180x180.png"
+ },
+ "SANDUMA": {
+  "method": "header-img",
+  "px": 150,
+  "source": "https://www.sandurgroup.com/images/logo/logo-2.png"
+ },
+ "SANOFI": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.sanofi.com/icons/favicon-180x180.png"
+ },
+ "SANOFICONR": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.sanofi.com/icons/favicon-180x180.png"
+ },
+ "SANSERA": {
+  "method": "apple-touch-icon",
+  "px": 370,
+  "source": "https://sansera.in/wp-content/uploads/2021/06/apple-touch-icon-76x76-1-370x370.png"
+ },
+ "SARDAEN": {
+  "method": "header-img",
+  "px": 269,
+  "source": "https://www.seml.co.in/images/sardalogo.jpg"
+ },
+ "SAREGAMA": {
+  "method": "apple-touch-icon",
+  "px": 74,
+  "source": "https://r.saregama.com/resources/images/favicon.png"
+ },
+ "SBCL": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://www.shivalikbimetals.com/images/fav.ico"
+ },
+ "SBICARD": {
+  "method": "icon-link",
+  "px": 144,
+  "source": "https://www.sbicard.com/sbi-card-en/assets/media/images/favicon.ico"
+ },
+ "SCI": {
+  "method": "header-img",
+  "px": 180,
+  "source": "https://www.shipindia.com/assets/images/logo.png"
+ },
+ "SENCO": {
+  "method": "header-img",
+  "px": 2343,
+  "source": "https://www.sencogold.com/storage/logo/yoyiQzY8yAO8nXXSX9Vm228tM7SCkdGiTsCWTHTm.png"
+ },
+ "SENORES": {
+  "method": "apple-touch-icon",
+  "px": 465,
+  "source": "https://senorespharma.com/wp-content/uploads/2024/07/Senores-Phramaceuticals.png"
+ },
+ "SFL": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.sheelafoam.com/favicon.ico"
+ },
+ "SGMART": {
+  "method": "icon-link",
+  "px": 116,
+  "source": "https://www.sgmart.co.in/favicon.ico?favicon.1khfyiad3-dv5.ico"
+ },
+ "SHAILY": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://shaily.com/favicons/apple-touch-icon.png"
+ },
+ "SHAKTIPUMP": {
+  "method": "apple-touch-icon",
+  "px": 176,
+  "source": "https://shaktipumps.com/wp-content/uploads/2025/08/cropped-favicon-180x180.webp?v=2"
+ },
+ "SHANTIGEAR": {
+  "method": "apple-touch-icon",
+  "px": 31,
+  "source": "https://www.shanthigears.com/wp-content/uploads/2018/08/favicon.png"
+ },
+ "SHARDACROP": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://shardacropchem.com/wp-content/uploads/2025/05/cropped-logo-180x180.jpg"
+ },
+ "SHARDAMOTR": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.shardamotor.com/wp-content/themes/sharda/images/favicon.ico"
+ },
+ "SHAREINDIA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.shareindia.com/wp-content/uploads/2023/11/cropped-favicon1-1-180x180.png"
+ },
+ "SHILCTECH": {
+  "method": "header-img",
+  "px": 272,
+  "source": "https://shilchar.com/images/logo.svg"
+ },
+ "SHK": {
+  "method": "apple-touch-icon",
+  "px": 229,
+  "source": "https://keva.co.in/wp-content/uploads/2022/07/keva-logo-blue-color.svg"
+ },
+ "SHREECEM": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.shreecement.com/public/front_assets/images/apple-touch-icon.png"
+ },
+ "SHYAMMETL": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://www.shyammetalics.com/favicon.ico"
+ },
+ "SIEMENS": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://www.siemens.com/_static/favicon.svg"
+ },
+ "SIGNATURE": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.signatureglobal.in/images/sg-logo-main.svg"
+ },
+ "SIS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.sisindia.com/wp-content/uploads/2022/12/cropped-fav-180x180.jpg"
+ },
+ "SIYSIL": {
+  "method": "icon-link",
+  "px": 24,
+  "source": "https://www.siyaram.com/assets/images/favicon.png"
+ },
+ "SKFINDIA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.skf.com/apple-touch-icon.png"
+ },
+ "SKIPPER": {
+  "method": "icon-link",
+  "px": 30,
+  "source": "https://www.skipperlimited.com/favicon.png"
+ },
+ "SKYGOLD": {
+  "method": "apple-touch-icon",
+  "px": 146,
+  "source": "https://skygold.co.in/wp-content/uploads/2025/12/cropped-Skygold-1-180x180.png"
+ },
+ "SMARTWORKS": {
+  "method": "icon-link",
+  "px": 30,
+  "source": "https://www.smartworksoffice.com/images/favicon.png"
+ },
+ "SMLMAH": {
+  "method": "header-img",
+  "px": 774,
+  "source": "https://smlmahindra.com/front/images/SML Mahindra Logo 1.png"
+ },
+ "SOBHA": {
+  "method": "apple-touch-icon",
+  "px": 300,
+  "source": "https://www.sobha.com/wp-content/uploads/2024/11/SOBHA-S-Element-300x300.png"
+ },
+ "SOLARINDS": {
+  "method": "icon-link",
+  "px": 50,
+  "source": "https://www.solargroup.com/img/favicon.png"
+ },
+ "SONACOMS": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://sonacomstar.com/img/favicon.png"
+ },
+ "SONATSOFTW": {
+  "method": "header-img",
+  "px": 470,
+  "source": "https://www.sonata-software.com/brand/sonata-blk-logo.png"
+ },
+ "SOUTHBANK": {
+  "method": "header-img",
+  "px": 199,
+  "source": "https://www.southindianbank.bank.in/images/logo.png"
+ },
+ "SPARC": {
+  "method": "header-img",
+  "px": 240,
+  "source": "https://sparc.life/wp-content/uploads/2023/06/Sparc-Logo-1-1.svg"
+ },
+ "SPLPETRO": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://supremepetrochem.com/wp-content/uploads/2023/01/cropped-fev-icon-180x180.png"
+ },
+ "SSWL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.sswlindia.com/apple-icon.png?apple-icon.2136kqqrlu12p.png"
+ },
+ "STAR": {
+  "method": "header-img",
+  "px": 248,
+  "source": "https://www.strides.com/Upload/Images/thumbnail/Strides-logo-black.svg"
+ },
+ "STARCEMENT": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.starcement.co.in/star-cement-logo.svg"
+ },
+ "STARHEALTH": {
+  "method": "header-img",
+  "px": 191,
+  "source": "https://d28c6jni2fmamz.cloudfront.net/star_health_new_logo_Blue_6a4457e498.svg"
+ },
+ "STLTECH": {
+  "method": "apple-touch-icon",
+  "px": 300,
+  "source": "https://stl.tech/wp-content/uploads/2022/10/favicon-300x300.png"
+ },
+ "STYLAMIND": {
+  "method": "header-img",
+  "px": 1746,
+  "source": "https://www.stylam.com/assets/front/img/Stylam-LOGO.png"
+ },
+ "STYRENIX": {
+  "method": "header-img",
+  "px": 270,
+  "source": "https://styrenix.com/wp-content/uploads/2023/01/lg-2.png"
+ },
+ "SUBROS": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://www.subros.com/public/frontend/images/subros_icon.svg"
+ },
+ "SUMICHEM": {
+  "method": "icon-link",
+  "px": 43,
+  "source": "https://www.sumichem.co.in/images/favicon.png"
+ },
+ "SUNDARMFIN": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://sundaramfinance.in/favicon.ico"
+ },
+ "SUNDRMFAST": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://www.sundram.com/favicon.ico"
+ },
+ "SUNDROP": {
+  "method": "header-img",
+  "px": 787,
+  "source": "https://www.sundropbrands.com/img/Sundrop_logo.png"
+ },
+ "SUNFLAG": {
+  "method": "apple-touch-icon",
+  "px": 162,
+  "source": "https://sunflagsteel.com/wp-content/uploads/2023/11/11_1-5.png"
+ },
+ "SUNPHARMA": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://www.sunpharma.com/favicon.ico"
+ },
+ "SUPRAJIT": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://suprajit.com/wp-content/uploads/2024/07/cropped-Logos-02-180x180.png"
+ },
+ "SUPREMEIND": {
+  "method": "header-img",
+  "px": 208,
+  "source": "https://www.supreme.co.in/dist/img/logo.png"
+ },
+ "SUPRIYA": {
+  "method": "header-img",
+  "px": 185,
+  "source": "https://www.supriyalifescience.com/assets/images/logo/logo.png"
+ },
+ "SURYAROSNI": {
+  "method": "icon-link",
+  "px": 64,
+  "source": "https://www.surya.co.in/favicon.ico?favicon.0jtn_n2jx5_e1.ico"
+ },
+ "SUVEN": {
+  "method": "header-img",
+  "px": 200,
+  "source": "https://www.suven.com/images/logo.png"
+ },
+ "SUZLON": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.suzlon.com/favicon/apple-touch-icon.png"
+ },
+ "SWANCORP": {
+  "method": "apple-touch-icon",
+  "px": 300,
+  "source": "https://www.swan.co.in/wp-content/uploads/2025/09/favicon-swan-300x300.png"
+ },
+ "SYMPHONY": {
+  "method": "apple-touch-icon",
+  "px": 64,
+  "source": "https://symphonylimited.com/wp-content/uploads/2021/12/favicon.png"
+ },
+ "SYNGENE": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.syngeneintl.com/wp-content/uploads/2020/08/syngene-logo-1.svg"
+ },
+ "SYRMA": {
+  "method": "apple-touch-icon",
+  "px": 54,
+  "source": "https://syrmasgs.com/wp-content/uploads/2023/11/fav.png"
+ },
+ "TANLA": {
+  "method": "apple-touch-icon",
+  "px": 256,
+  "source": "https://cdn.prod.website-files.com/65a4d6e71551dd4dd97a2ac6/65c3a05ced063f6f4d7303e3_Vector.jpg"
+ },
+ "TARC": {
+  "method": "header-img",
+  "px": 1020,
+  "source": "https://www.tarc.in/images/tarc-logo-sun.png"
+ },
+ "TARIL": {
+  "method": "header-img",
+  "px": 120,
+  "source": "https://webcms.transformerindia.com/uploads/New_logo_png_Taril_1_5561438630.png"
+ },
+ "TATACHEM": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.tatachemicals.com/assets/common/meta/apple-icon-180x180.png"
+ },
+ "TATACONSUM": {
+  "method": "header-img",
+  "px": 600,
+  "source": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/tata-soulfull-logo-new.png"
+ },
+ "TATAELXSI": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.tataelxsi.com/favicon-48x48.png"
+ },
+ "TATATECH": {
+  "method": "apple-touch-icon",
+  "px": 41,
+  "source": "https://ttlwebassets.tatatechnologies.com/app/uploads/2022/09/21145519/site-icon.png"
+ },
+ "TATVA": {
+  "method": "apple-touch-icon",
+  "px": 179,
+  "source": "https://www.tatvachintan.com/apple-icon-180x180.png"
+ },
+ "TCI": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://tcil.com/apple-icon.png?8ba1b4e3ec7d4dd7"
+ },
+ "TCS": {
+  "method": "favicon",
+  "px": 48,
+  "source": "https://www.tcs.com/favicon.ico"
+ },
+ "TDPOWERSYS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://static.wixstatic.com/media/83abf4_b9a8ccfb675c4f3193a2d4cf9353dc1e%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/83abf4_b9a8ccfb675c4f3193a2d4cf9353dc1e%7Emv2.png"
+ },
+ "TECHM": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.techmahindra.com/themes/custom/techm/favicon/apple-touch-icon.png"
+ },
+ "TEGA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.tegaindustries.com/apple-touch-icon.png"
+ },
+ "TEJASNET": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.tejasnetworks.com/wp-content/uploads/2026/10/fav-tejas.png"
+ },
+ "TEXRAIL": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.texmaco.in/wp-content/uploads/2022/09/cropped-favicon-180x180.png"
+ },
+ "THANGAMAYL": {
+  "method": "header-img",
+  "px": 202,
+  "source": "https://www.thangamayil.com/pub/media/logo/default/logo_ecomblack_lg.png"
+ },
+ "THELEELA": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://theleelaassets.com/static/themes/custom/leela/images/leela-logo-ed7eb84b16f5.svg"
+ },
+ "THERMAX": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://tmx-drupal-global-prod-s3.s3.ap-south-1.amazonaws.com/favicon_thermax_new.ico"
+ },
+ "THOMASCOOK": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.thomascook.in/favicon.ico"
+ },
+ "THYROCARE": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://web-assets.thyrocare.com/thyrocare-consumer/_next/images/logo.svg?dim=384x384&amp;q=75"
+ },
+ "TI": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://tilind.com/wp-content/uploads/2022/02/cropped-Tilind-Industries-favicon-180x180.png"
+ },
+ "TIIL": {
+  "method": "apple-touch-icon",
+  "px": 120,
+  "source": "https://framerusercontent.com/images/bSK3MN1vF6Jq1V8diYHrGiKkoY.png"
+ },
+ "TIMKEN": {
+  "method": "header-img",
+  "px": 483,
+  "source": "https://www.timken.com/wp-content/uploads/2026/02/Timken_World_Logo_Corner_RGB-removebg.png"
+ },
+ "TIPSMUSIC": {
+  "method": "header-img",
+  "px": 113,
+  "source": "https://www.tips.in/assets/img/logo-light.png"
+ },
+ "TIRUMALCHM": {
+  "method": "apple-touch-icon",
+  "px": 29,
+  "source": "https://thirumalaichemicals.com/wp-content/uploads/2023/03/favicon.png"
+ },
+ "TITAN": {
+  "method": "header-img",
+  "px": 138,
+  "source": "https://www.titancompany.in/sites/default/files/logo.png"
+ },
+ "TMB": {
+  "method": "header-img",
+  "px": 244,
+  "source": "https://www.tmb.bank.in/themes/custom/tmb/images/logo.svg"
+ },
+ "TMCV": {
+  "method": "header-img",
+  "px": 233,
+  "source": "https://cv.tatamotors.com/assets/cv/files/2026-09/tata-logo-img.jpeg"
+ },
+ "TMPV": {
+  "method": "header-img",
+  "px": 204,
+  "source": "https://tata.cars/content/dam/tml/pv/general/tata-blue-small-logo.png"
+ },
+ "TORNTPHARM": {
+  "method": "icon-link",
+  "px": 48,
+  "source": "https://www.torrentpharma.com/icon.png"
+ },
+ "TRANSRAILL": {
+  "method": "apple-touch-icon",
+  "px": 32,
+  "source": "https://transrail.in/wp-content/uploads/2025/07/fav-icon.png"
+ },
+ "TRENT": {
+  "method": "header-img",
+  "px": 315,
+  "source": "https://trentlimited.com/cdn/shop/files/TRENT_LOGO_1_1090x_crop_top@2x.png?v=1723527862"
+ },
+ "TRIDENT": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://assets.tridentindia.com/favicon_32x32_1b05f460d9.png"
+ },
+ "TRITURBINE": {
+  "method": "apple-touch-icon",
+  "px": 171,
+  "source": "https://www.triveniturbines.com/wp-content/uploads/2023/10/cropped-favicon-180x180.png"
+ },
+ "TRIVENI": {
+  "method": "icon-link",
+  "px": 49,
+  "source": "https://www.trivenigroup.com/storage/images/fevicon.png"
+ },
+ "TRUALT": {
+  "method": "header-img",
+  "px": 180,
+  "source": "https://www.trualtbioenergy.com/public/assets/images/Landing page logo.svg"
+ },
+ "TSFINV": {
+  "method": "apple-touch-icon",
+  "px": 64,
+  "source": "https://tsfinvestments.com/wp-content/uploads/2024/02/Site-Logo-fav-icon-1.png"
+ },
+ "TTKPRESTIG": {
+  "method": "favicon",
+  "px": 32,
+  "source": "https://www.ttkprestige.com/favicon.ico"
+ },
+ "TTML": {
+  "method": "icon-link",
+  "px": 62,
+  "source": "https://www.tatatelebusiness.com/images/ttbs.ico"
+ },
+ "TVSMOTOR": {
+  "method": "icon-link",
+  "px": 42,
+  "source": "https://www.tvsmotor.com/assets/img/Tvsfavicon.png"
+ },
+ "TVSSCS": {
+  "method": "apple-touch-icon",
+  "px": 134,
+  "source": "https://www.tvsscs.com/wp-content/uploads/2025/08/TVS-SCS-Favicon-1-01.png"
+ },
+ "UBL": {
+  "method": "header-img",
+  "px": 270,
+  "source": "https://www.unitedbreweries.com/sites/united-breweries/files/united-breweries/united-breweries-blue-logo.png"
+ },
+ "UCOBANK": {
+  "method": "header-img",
+  "px": 96,
+  "source": "https://www.uco.bank.in/o/uco-liferay-theme/images/dummyicons/logo.png"
+ },
+ "UEL": {
+  "method": "header-img",
+  "px": 199,
+  "source": "https://www.ujaas.com/wp-content/uploads/2014/09/ujaas-logo.png"
+ },
+ "UFLEX": {
+  "method": "header-img",
+  "px": 420,
+  "source": "https://www.uflexltd.com/images/new/logo.png"
+ },
+ "UJJIVANSFB": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.ujjivansfb.bank.in/favicon.ico?favicon.1i64lx3clu_hc.ico"
+ },
+ "ULTRACEMCO": {
+  "method": "apple-touch-icon",
+  "px": 24,
+  "source": "https://www.ultratechcement.com/content/dam/ultratechcement/site-identity/Favicon32.ico"
+ },
+ "UNICHEMLAB": {
+  "method": "icon-link",
+  "px": 96,
+  "source": "https://www.unichemlabs.com/unichem-favicon-96.png"
+ },
+ "UNIMECH": {
+  "method": "header-img",
+  "px": 650,
+  "source": "https://www.unimechaerospace.com/unimech-logo-web1.png"
+ },
+ "UNIONBANK": {
+  "method": "header-img",
+  "px": 74,
+  "source": "https://www.unionbankofindia.bank.in/img/header/unionease.png"
+ },
+ "UNITDSPR": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.diageoindia.com/~/media/Images/D/Diageo-V2/Universal/icons/apple-touch-icon.png"
+ },
+ "UNOMINDA": {
+  "method": "header-img",
+  "px": 138,
+  "source": "https://www.unominda.com/images/logo.png"
+ },
+ "USHAMART": {
+  "method": "header-img",
+  "px": 250,
+  "source": "https://ushamartin.com/public/images/logo.png"
+ },
+ "UTIAMC": {
+  "method": "header-img",
+  "px": 133,
+  "source": "https://www.utimf.com/assets/images/logo.webp"
+ },
+ "UTLSOLAR": {
+  "method": "apple-touch-icon",
+  "px": 177,
+  "source": "https://www.utlsolarfujiyama.com/wp-content/uploads/2024/12/cropped-file-1-min-180x180.png"
+ },
+ "V2RETAIL": {
+  "method": "apple-touch-icon",
+  "px": 3224,
+  "source": "https://v2retail.com/wp-content/uploads/2024/10/V2-LOGO.png"
+ },
+ "VAIBHAVGBL": {
+  "method": "header-img",
+  "px": 204,
+  "source": "https://www.vaibhavglobal.com/assets/img/vgl_logo.png"
+ },
+ "VBL": {
+  "method": "apple-touch-icon",
+  "px": 247,
+  "source": "https://www.varunbeverages.com/wp-content/uploads/2025/11/vbl-favicon-1.png"
+ },
+ "VEEDOL": {
+  "method": "icon-link",
+  "px": 32,
+  "source": "https://www.veedolindia.com/sites/default/files/favicon.png"
+ },
+ "VENTIVE": {
+  "method": "apple-touch-icon",
+  "px": 77,
+  "source": "https://www.ventivehospitality.com/wp-content/uploads/2024/07/ventive-favicon.png"
+ },
+ "VIJAYA": {
+  "method": "favicon",
+  "px": 48,
+  "source": "https://www.vijayadiagnostic.com/favicon.ico"
+ },
+ "VIMTALABS": {
+  "method": "apple-touch-icon",
+  "px": 178,
+  "source": "https://vimta.com/wp-content/uploads/2026/07/cropped-Vimta-Favicon-Official-180x180.png"
+ },
+ "VINATIORGA": {
+  "method": "header-img",
+  "px": 600,
+  "source": "https://vinatiorganics.com/wp-content/uploads/2024/04/header-logo.webp"
+ },
+ "VIPIND": {
+  "method": "header-img",
+  "px": 92,
+  "source": "https://vipindustries.co.in/storage/settings/October2022/6pHoP4lwJVKhbiWZ4r4e.png"
+ },
+ "VISHNU": {
+  "method": "apple-touch-icon",
+  "px": 52,
+  "source": "https://vishnuchemicals.com/wp-content/uploads/2019/08/log-1.png"
+ },
+ "VMART": {
+  "method": "apple-touch-icon",
+  "px": 109,
+  "source": "https://www.vmart.co.in/wp-content/uploads/2022/07/logo.png"
+ },
+ "VMM": {
+  "method": "icon-link",
+  "px": 256,
+  "source": "https://aboutvishal.com/favicon.ico"
+ },
+ "VOLTAMP": {
+  "method": "header-img",
+  "px": 255,
+  "source": "https://www.voltamptransformers.com/assets/images/footer_logo.svg"
+ },
+ "VOLTAS": {
+  "method": "icon-link",
+  "px": 229,
+  "source": "https://www.voltas.in/favicon.ico"
+ },
+ "VRLLOG": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.vrlgroup.in/Images/application/app_logo.svg"
+ },
+ "VSTIND": {
+  "method": "icon-link",
+  "px": 30,
+  "source": "https://www.vsthyd.com/mainsite/images/favicon.ico"
+ },
+ "VSTTILLERS": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.vsttractors.com/wp-content/uploads/2024/09/cropped-3-e1726254284610-180x180.jpg"
+ },
+ "VTL": {
+  "method": "header-img",
+  "px": 447,
+  "source": "https://www.vardhman.com/images/logo.svg"
+ },
+ "WAAREEENER": {
+  "method": "favicon",
+  "px": 191,
+  "source": "https://www.waaree.com/favicon.ico"
+ },
+ "WAAREERTL": {
+  "method": "icon-link",
+  "px": 191,
+  "source": "https://www.waareertl.com/favicon.ico"
+ },
+ "WEBELSOLAR": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.websolenergy.com/wp-content/uploads/2025/10/cropped-Fevicon-01-180x180.png"
+ },
+ "WELCORP": {
+  "method": "apple-touch-icon",
+  "px": 29,
+  "source": "https://www.welspuncorp.com/favicon.ico?v=1.101"
+ },
+ "WELENT": {
+  "method": "header-img",
+  "px": 4260,
+  "source": "https://www.welspunenterprises.com/images/welspun-40-logo.webp"
+ },
+ "WELSPUNLIV": {
+  "method": "header-img",
+  "px": 256,
+  "source": "https://www.welspunliving.com/images/celebrate-logo.svg"
+ },
+ "WESTLIFE": {
+  "method": "apple-touch-icon",
+  "px": 2403,
+  "source": "https://www.westlife.co.in/wp-content/uploads/2024/07/Westlife-Logo-New-2-4.png"
+ },
+ "WEWORK": {
+  "method": "icon-link",
+  "px": 139,
+  "source": "https://wework.co.in:443/favicon.ico?favicon.2beih5abkowf7.ico"
+ },
+ "WIPRO": {
+  "method": "apple-touch-icon",
+  "px": 88,
+  "source": "https://www.wipro.com/content/dam/nexus/en/images/wipro_logo.png"
+ },
+ "WOCKPHARMA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.wockhardt.com/wp-content/uploads/2019/05/cropped-Wockhardt-favicon-180x180.png"
+ },
+ "WONDERLA": {
+  "method": "apple-touch-icon",
+  "px": 178,
+  "source": "https://www.wonderla.com/icons/apple-touch-icon.png"
+ },
+ "YATHARTH": {
+  "method": "header-img",
+  "px": 155,
+  "source": "https://www.yatharthhospitals.com/assets/newpage/images/logo.png"
+ },
+ "ZAGGLE": {
+  "method": "icon-link",
+  "px": 111,
+  "source": "https://www.zaggle.in/favicon.ico?favicon.fa74e389.ico"
+ },
+ "ZENSARTECH": {
+  "method": "header-img",
+  "px": 1200,
+  "source": "https://www.zensar.com/zensar-ai-digital-transformation-og.png"
+ },
+ "ZENTEC": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.zentechnologies.com/apple-touch-icon.png"
+ },
+ "ZFCVINDIA": {
+  "method": "apple-touch-icon",
+  "px": 200,
+  "source": "https://www.zf.com/master/media/toolbox/assets/img/zf_logo_blue_3c.png"
+ },
+ "ZOTA": {
+  "method": "apple-touch-icon",
+  "px": 180,
+  "source": "https://www.zotahealthcare.com/_next/static/media/apple-icon.1_lsv9h3-0bs5.png"
+ },
+ "ZYDUSWELL": {
+  "method": "apple-touch-icon",
+  "px": 28,
+  "source": "https://zyduswellness.com/wp-content/uploads/2026/08/Zydus-Favicon.png"
+ }
+}
