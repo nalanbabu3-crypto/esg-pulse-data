@@ -165,6 +165,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", default="data.json")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--print-market", action="store_true",
+                    help="also print the market document on its own, to hand "
+                         "to the artifact's db_write at path market/prices")
     args = ap.parse_args()
 
     with open(args.file) as f:
@@ -228,6 +231,14 @@ def main():
         json.dump(feed, f, separators=(",", ":"))
         f.write("\n")
     print(f"wrote {args.file} (asof {asof}, events untouched: {len(feed['events'])})")
+
+    if args.print_market:
+        with open("market.json", "w") as f:
+            json.dump(market, f, separators=(",", ":"))
+        print("wrote market.json (same content) for the artifact write")
+        print("----- BEGIN market/prices -----")
+        print(json.dumps(market, separators=(",", ":")))
+        print("----- END market/prices -----")
     return 0
 
 
