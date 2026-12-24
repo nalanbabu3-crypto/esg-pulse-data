@@ -123,6 +123,51 @@ def fetch_index(mcp, name="Nifty 50"):
     raise RuntimeError(f"index {name!r} not in snapshot")
 
 
+def repair(mcp, quotes, old_items):
+    """Fix the quotes that are odd for a known reason, and hold the rest.
+
+    Two known causes. NSE sometimes returns a block-deal row (series BL) whose
+    previous close is months old; the last ordinary row is the right one. And on
+    the ex-date of a bonus or split the previous close is unadjusted, so it is
+    multiplied by the factor NSE publishes. Anything still beyond MAX_MOVE keeps
+    its last good price for the day, so one share can never block the others.
+    Returns the symbols held."""
+    held = []
+    for s, q in quotes.items():
+        pc = q.get("pct_change")
+        if q.get("series") in (None, "EQ", "BE", "BZ") and (pc is None or abs(pc) <= MAX_MOVE):
+            continue
+        why = "no known reason"
+        try:
+            h = mcp.call("get_stock_history", {"symbol": s, "months": 1, "endDate": "today"})
+            rows = [r for r in h.get("data", []) if r.get("series") in ("EQ", "BE", "BZ")]
+            if rows:
+                r = rows[-1]
+                close, prev = r["close"], r["prevClose"]
+                ca = mcp.call("get_corporate_actions",
+                              {"symbol": s, "fromDate": r["date"], "toDate": r["date"]})
+                for a in ca.get("actions", []):
+                    f = a.get("adjustmentFactor") or 1
+                    if a.get("exDate") == r["date"] and f != 1:
+                        prev = round(prev * f, 2)
+                        why = a.get("purpose")
+                new = (close / prev - 1) * 100 if prev else 999
+                if close > 0 and abs(new) <= MAX_MOVE:
+                    if r["date"] == q["date"] or r["date"] >= max(x["date"] for x in rows):
+                        q.update(close=close, prev_close=prev, pct_change=new)
+                        print(f"  repaired {s}: {pc}% -> {new:.2f}% "
+                              f"({why if why != 'no known reason' else 'used the last ordinary trade row, ' + r['date']})")
+                        continue
+        except Exception as e:                      # noqa: BLE001
+            why = f"{type(e).__name__}: {e}"
+        old = old_items.get(s)
+        if old and old.get("p"):
+            q.update(close=old["p"], prev_close=old["prev"], pct_change=old["chg"])
+            held.append(s)
+            print(f"  held {s} at its last good price: {pc}% move not explained ({why})")
+    return held
+
+
 # ------------------------------------------------------------------- the checks
 
 def check(quotes, index, symbols, old_date):
@@ -130,7 +175,7 @@ def check(quotes, index, symbols, old_date):
     bad = []
 
     missing = [s for s in symbols if s not in quotes]
-    if missing:
+    if len(missing) > max(5, 0.02 * len(symbols)):
         bad.append(f"no usable quote for {len(missing)} symbol(s) "
                    f"(delisted, renamed, or typo?): {', '.join(missing[:8])}")
 
@@ -193,6 +238,7 @@ def main():
         mcp = Mcp(BHAVCOPY)
         quotes = fetch_quotes(mcp, symbols)
         index = fetch_index(mcp)
+        held = repair(mcp, quotes, market["items"])
     except (OSError, http.client.HTTPException, RuntimeError,
             ValueError, KeyError) as e:
         # OSError covers URLError, ConnectionResetError and RemoteDisconnected
@@ -204,6 +250,9 @@ def main():
           f"{index['close']} ({index['pctChange']:+}%) on {index['date']}")
 
     problems, day = check(quotes, index, symbols, old_date)
+    if len(held) > max(3, 0.01 * len(symbols)):
+        problems.append(f"{len(held)} shares moved more than {MAX_MOVE}% with no "
+                        f"explanation, which suggests the feed itself is wrong")
     if problems:
         print("\nSANITY CHECKS FAILED, nothing written:", file=sys.stderr)
         for p in problems:
@@ -218,6 +267,9 @@ def main():
     asof = f"{day}T15:30:00+05:30"
     moved = 0
     for s in symbols:
+        if s not in quotes:                     # delisted or renamed: keep the last price
+            print(f"  note: no quote for {s}; kept its last price")
+            continue
         q = quotes[s]
         new = {"chg": round(q["pct_change"], 2),
                "p": q["close"],
