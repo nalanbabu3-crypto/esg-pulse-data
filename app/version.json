@@ -1,6 +1,6 @@
 {
- "version": 4,
- "bytes": 858512,
- "sha256": "5bda37b2e4a8b787aa2614d1a48b925fc7032b849c6e000e4fa83b6971b8ffdb",
- "notes": "Logos, and a sector-colour fix"
+ "version": 5,
+ "bytes": 1219280,
+ "sha256": "ba44db16ca3e1d348b7ea025a77f715c58eb176202df8e6e129c7e6af307dd02",
+ "notes": "Three-year trends, downloads, corrected figures"
 }
